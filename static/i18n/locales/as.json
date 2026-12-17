@@ -1,0 +1,165 @@
+{
+  "app": {
+    "title": "TerraStats AI — জনসংখ্যা আৰু ভাষা বিশ্লেষণ",
+    "brand": "TerraStats AI",
+    "subtitle": "জনসংখ্যা আৰু ভাষা বুদ্ধিমত্তা প্লেটফৰ্ম"
+  },
+  "nav": {
+    "indiaLanguages": "ভাৰতীয় ভাষা",
+    "worldPopulation": "বিশ্ব জনসংখ্যা",
+    "selectLanguage": "ভাষা বাছনি কৰক"
+  },
+  "search": {
+    "recent": "শেহতীয়া:",
+    "placeholder": "যেনে, ভাৰতৰ শীৰ্ষ ৮ টা ভাষা দেখুৱাওক, ভাৰতৰ জনসংখ্যা, বা মহাৰাষ্ট্ৰত কোৱা ভাষাসমূহ...",
+    "runQuery": "প্ৰশ্ন চলাওক",
+    "suggestedLabel": "পৰামৰ্শিত প্ৰশ্ন:",
+    "samples": {
+      "topLanguages": "বক্তাৰ সংখ্যা অনুসৰি শীৰ্ষ ৭ টা ভাষা দেখুৱাওক",
+      "indiaPopulation": "ভাৰতৰ জনসংখ্যা দেখুৱাওক",
+      "topCountries": "সৰ্বাধিক জনসংখ্যাৰ শীৰ্ষ ১০ খন দেশ দেখুৱাওক",
+      "maharashtraLanguages": "মহাৰাষ্ট্ৰত কি কি ভাষা কোৱা হয়?",
+      "bhojpuriSpeakers": "ভোজপুৰী কিমান মানুহে কয়?"
+    }
+  },
+  "loading": {
+    "title": "উদ্দেশ্য বিশ্লেষণ আৰু ClickHouse ত অনুসন্ধান চলি আছে ...",
+    "subtitle": "Llama 3.2 এ তথ্য চিনাক্ত কৰি পেৰামিটাৰযুক্ত SQL চলাই আছে"
+  },
+  "meta": {
+    "domain": "ক্ষেত্ৰ",
+    "domainPopulation": "বিশ্ব জনসংখ্যা",
+    "domainLanguages": "ভাৰতীয় ভাষা",
+    "region": "অঞ্চল",
+    "extractedEntity": "চিনাক্তকৃত সত্তা",
+    "year": "বৰ্ষ"
+  },
+  "kpi": {
+    "totalCohortVolume": "মুঠ গোট পৰিমাণ",
+    "sumAcrossRows": "প্ৰাপ্ত শাৰীসমূহৰ যোগফল",
+    "combinedPopulation": "সম্মিলিত জনসংখ্যা",
+    "combinedSpeakers": "সম্মিলিত বক্তা",
+    "totalSuffix": "মুঠ {{value}}",
+    "topRankedLeader": "শীৰ্ষ স্থানপ্ৰাপ্ত",
+    "mostPopulated": "সৰ্বাধিক জনবহুল",
+    "topLanguage": "শীৰ্ষ ভাষা",
+    "cohortAverage": "গোট গড়",
+    "meanPerRecord": "প্ৰতি ৰেকৰ্ডত গড়",
+    "perEntrySuffix": "প্ৰতি তথ্যত {{value}}",
+    "datasetEngine": "ডেটাছেট আৰু ইঞ্জিন",
+    "clickhouseColumnar": "ClickHouse কলামনাৰ",
+    "worldBank2025": "বিশ্ব বেংক ২০২৫",
+    "census2011": "লোকপিয়ল ২০১১",
+    "recordsRetrieved_one": "{{count}} টা ৰেকৰ্ড পোৱা গ'ল",
+    "recordsRetrieved_other": "{{count}} টা ৰেকৰ্ড পোৱা গ'ল"
+  },
+  "hero": {
+    "badge": "প্ৰত্যক্ষ মিল",
+    "verifiedMetric": "সত্যাপিত পৰিসংখ্যা",
+    "nationalPopulationTitle": "{{country}} — ৰাষ্ট্ৰীয় জনসংখ্যা",
+    "totalSpeakersTitle": "{{language}} — মুঠ বক্তা ({{area}})",
+    "worldBankSubtitle": "বিশ্ব বেংক জনগাঁথনি ডেটাছেট ({{year}})",
+    "censusSubtitle": "ভাৰতৰ লোকপিয়ল ভাষিক ডেটাছেট ({{year}})"
+  },
+  "charts": {
+    "rankingBreakdown": "ৰেংকিং বিভাজন",
+    "absoluteVolume": "প্ৰকৃত পৰিমাণৰ তুলনা",
+    "horizontalBar": "অনুভূমিক বাৰ",
+    "columnBar": "স্তম্ভ বাৰ",
+    "proportionalDistribution": "আনুপাতিক বিতৰণ",
+    "shareWithinCohort": "প্ৰাপ্ত গোটৰ ভিতৰত অংশ (%)",
+    "topCountriesTitle": "জনসংখ্যা অনুসৰি শীৰ্ষ {{count}} খন দেশ",
+    "topLanguagesTitle": "শীৰ্ষ {{count}} টা ভাষা — {{area}}",
+    "worldBankSubtitle": "বিশ্ব বেংক ২০২৫ অনুমান (সাৰ্বভৌম ৰাষ্ট্ৰ)",
+    "censusSubtitle": "ভাৰতীয় লোকপিয়ল ২০১১ মাতৃভাষা বক্তাৰ সংখ্যা",
+    "populationLabel": "জনসংখ্যা",
+    "speakersLabel": "বক্তা"
+  },
+  "table": {
+    "detailedRecords": "বিস্তাৰিত তথ্য",
+    "filterPlaceholder": "শাৰী ফিল্টাৰ কৰক...",
+    "exportCsv": "CSV",
+    "rowCount": "{{total}} ৰ ভিতৰত {{filtered}}",
+    "headers": {
+      "rank": "স্থান",
+      "country": "দেশ",
+      "population2025": "জনসংখ্যা (২০২৫)",
+      "language": "ভাষা / মাতৃভাষা",
+      "speakers2011": "বক্তাৰ সংখ্যা (২০১১)",
+      "cohortShare": "গোটৰ অংশ"
+    }
+  },
+  "messages": {
+    "noRecords": "এই সত্তাৰ বাবে ClickHouse ত কোনো মিল থকা তথ্য পোৱা নগ'ল।",
+    "requestFailed": "অনুৰোধ বিফল হ'ল।",
+    "serverUnreachable": "FastAPI চাৰ্ভাৰৰ সৈতে সংযোগ স্থাপন কৰিব পৰা নগ'ল।",
+    "unknownTopic": "মই আপোনাক দেশৰ জনসংখ্যা আৰু ভাৰতীয় ভাষাৰ পৰিসংখ্যা অনুসন্ধান কৰাত সহায় কৰিব পাৰোঁ। কোনো দেশ, জনসংখ্যাৰ স্থান, ভাৰতীয় ভাষা বা ৰাজ্যৰ বিষয়ে সুধিবলৈ চেষ্টা কৰক।",
+    "emptyQuestion": "অনুগ্ৰহ কৰি এটা প্ৰশ্ন লিখক",
+    "limitRange": "অনুগ্ৰহ কৰি ১ ৰ পৰা ৫০ ৰ ভিতৰত ফলাফল অনুৰোধ কৰক",
+    "clarifyCountries": "আপুনি সৰ্বাধিক জনবহুল দেশ, আটাইতকৈ কম জনবহুল দেশ, নে কোনো নিৰ্দিষ্ট দেশৰ জনসংখ্যা চাব বিচাৰে?",
+    "clarifyLanguages": "আপুনি ভাৰতৰ সৰ্বাধিক কোৱা ভাষাসমূহ নে কোনো নিৰ্দিষ্ট ৰাজ্যত কোৱা ভাষাসমূহ চাব বিচাৰে?"
+  },
+  "entities": {
+    "languages": {
+      "HINDI": "হিন্দী",
+      "BENGALI": "বঙালী",
+      "MARATHI": "মাৰাঠী",
+      "TELUGU": "তেলেগু",
+      "TAMIL": "তামিল",
+      "GUJARATI": "গুজৰাটী",
+      "URDU": "উৰ্দু",
+      "KANNADA": "কন্নড়",
+      "ODIA": "ওড়িয়া",
+      "MALAYALAM": "মালয়ালম",
+      "PUNJABI": "পাঞ্জাবী",
+      "ASSAMESE": "অসমীয়া",
+      "MAITHILI": "মৈথিলী",
+      "SANTALI": "চাওঁতালি",
+      "KASHMIRI": "কাশ্মীৰী",
+      "NEPALI": "নেপালী",
+      "SINDHI": "সিন্ধী",
+      "KONKANI": "কোংকণী",
+      "DOGRI": "ডোগৰী",
+      "MANIPURI": "মণিপুৰী",
+      "BODO": "বড়ো",
+      "SANSKRIT": "সংস্কৃত",
+      "BHOJPURI": "ভোজপুৰী"
+    },
+    "areas": {
+      "INDIA": "ভাৰত",
+      "MAHARASHTRA": "মহাৰাষ্ট্ৰ",
+      "UTTAR PRADESH": "উত্তৰ প্ৰদেশ",
+      "BIHAR": "বিহাৰ",
+      "WEST BENGAL": "পশ্চিম বংগ",
+      "TAMIL NADU": "তামিলনাডু",
+      "KARNATAKA": "কৰ্ণাটক",
+      "GUJARAT": "গুজৰাট",
+      "RAJASTHAN": "ৰাজস্থান",
+      "ANDHRA PRADESH": "অন্ধ্ৰ প্ৰদেশ",
+      "MADHYA PRADESH": "মধ্য প্ৰদেশ",
+      "KERALA": "কেৰালা",
+      "ODISHA": "ওড়িশা",
+      "ASSAM": "অসম",
+      "PUNJAB": "পাঞ্জাব",
+      "DELHI": "দিল্লী"
+    },
+    "countries": {
+      "INDIA": "ভাৰত",
+      "CHINA": "চীন",
+      "UNITED STATES": "আমেৰিকা যুক্তৰাষ্ট্ৰ",
+      "INDONESIA": "ইণ্ডোনেছিয়া",
+      "PAKISTAN": "পাকিস্তান",
+      "NIGERIA": "নাইজেৰিয়া",
+      "BRAZIL": "ব্ৰাজিল",
+      "BANGLADESH": "বাংলাদেশ",
+      "RUSSIAN FEDERATION": "ৰাছিয়া",
+      "RUSSIA": "ৰাছিয়া",
+      "MEXICO": "মেক্সিকো",
+      "JAPAN": "জাপান",
+      "ETHIOPIA": "ইথিঅ'পিয়া",
+      "PHILIPPINES": "ফিলিপাইনছ",
+      "EGYPT": "ইজিপ্ত",
+      "VIETNAM": "ভিয়েটনাম"
+    }
+  }
+}

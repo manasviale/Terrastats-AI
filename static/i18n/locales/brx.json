@@ -1,0 +1,165 @@
+{
+  "app": {
+    "title": "TerraStats AI — सुबुं अनजिमा आरो राव बिजिरनाय",
+    "brand": "TerraStats AI",
+    "subtitle": "सुबुं अनजिमा आरो राव बुद्धिमत्ता प्लेटफर्म"
+  },
+  "nav": {
+    "indiaLanguages": "भारतनि रावफोर",
+    "worldPopulation": "मुलुगनि सुबुं अनजिमा",
+    "selectLanguage": "राव सायख'"
+  },
+  "search": {
+    "recent": "दानि:",
+    "placeholder": "जैरै, भारतनि गोजौसिन 8 रावफोरखौ दिन्थि, भारतनि सुबुं अनजिमा, एबा महाराष्ट्राव रायज्लायनाय रावफोर...",
+    "runQuery": "सोंलु सोलाय",
+    "suggestedLabel": "बोसननाय सोंलुफोर:",
+    "samples": {
+      "topLanguages": "रायज्लायग्राफोरनि अनजिमाजों गोजौसिन 7 रावफोरखौ दिन्थि",
+      "indiaPopulation": "भारतनि सुबुं अनजिमाखौ दिन्थि",
+      "topCountries": "बांसिन सुबुं अनजिमा थानाय गोजौसिन 10 हादरफोरखौ दिन्थि",
+      "maharashtraLanguages": "महाराष्ट्राव मा मा रावफोरखौ रायज्लायो?",
+      "bhojpuriSpeakers": "भोजपुरी रावखौ बेसेबां सुबुंफोरा रायज्लायो?"
+    }
+  },
+  "loading": {
+    "title": "थांखि बिजिरनाय आरो ClickHouse आव नागिरगासिनो दं ...",
+    "subtitle": "Llama 3.2 आ गुबै मुंफोरखौ दिहुनगासिनो दं आरो पेरामिटार SQL सोलायगासिनो दं"
+  },
+  "meta": {
+    "domain": "थावनि",
+    "domainPopulation": "मुलुगनि सुबुं अनजिमा",
+    "domainLanguages": "भारतनि रावफोर",
+    "region": "ओनसोल",
+    "extractedEntity": "दिहुनजानाय मुं",
+    "year": "बोसोर"
+  },
+  "kpi": {
+    "totalCohortVolume": "गासै हानजा अनजिमा",
+    "sumAcrossRows": "मोननाय सारिफोरनि दाजाबथाय",
+    "combinedPopulation": "जथाय सुबुं अनजिमा",
+    "combinedSpeakers": "जथाय रायज्लायग्राफोर",
+    "totalSuffix": "गासै {{value}}",
+    "topRankedLeader": "गोजौसिन थाखो",
+    "mostPopulated": "बांसिन सुबुं अनजिमा",
+    "topLanguage": "गोजौसिन राव",
+    "cohortAverage": "हानजा गड़",
+    "meanPerRecord": "मोनफ्रोम रेकर्डनि गड़",
+    "perEntrySuffix": "मोनफ्रोम रेकर्डआव {{value}}",
+    "datasetEngine": "डेटासेट आरो इनजिन",
+    "clickhouseColumnar": "ClickHouse कलमनार",
+    "worldBank2025": "मुलुग बेंक 2025",
+    "census2011": "सुबुं अनजिमा 2011",
+    "recordsRetrieved_one": "{{count}} रेकर्ड मोनबाय",
+    "recordsRetrieved_other": "{{count}} रेकर्डफोर मोनबाय"
+  },
+  "hero": {
+    "badge": "थोंजों गोरोबनाय",
+    "verifiedMetric": "थार अनजिमा",
+    "nationalPopulationTitle": "{{country}} — हादरारि सुबुं अनजिमा",
+    "totalSpeakersTitle": "{{language}} — गासै रायज्लायग्राफोर ({{area}})",
+    "worldBankSubtitle": "मुलुग बेंक सुबुं अनजिमा डेटासेट ({{year}})",
+    "censusSubtitle": "भारतनि सुबुं अनजिमा राव डेटासेट ({{year}})"
+  },
+  "charts": {
+    "rankingBreakdown": "थाखो बाहागो",
+    "absoluteVolume": "थार अनजिमा रुजुनाय",
+    "horizontalBar": "गोलाव बार",
+    "columnBar": "गोजौ बार",
+    "proportionalDistribution": "रुजुथाय बाहागो",
+    "shareWithinCohort": "मोननाय हानजानि बाहागो (%)",
+    "topCountriesTitle": "सुबुं अनजिमाजों गोजौसिन {{count}} हादरफोर",
+    "topLanguagesTitle": "गोजौसिन {{count}} रावफोर — {{area}}",
+    "worldBankSubtitle": "मुलुग बेंक 2025 साननाय (उदां हादरफोर)",
+    "censusSubtitle": "भारतनि सुबुं अनजिमा 2011 बिमा राव रायज्लायग्रा अनजिमा",
+    "populationLabel": "सुबुं अनजिमा",
+    "speakersLabel": "रायज्लायग्राफोर"
+  },
+  "table": {
+    "detailedRecords": "गुवारै रेकर्डफोर",
+    "filterPlaceholder": "सारिफोरखौ फिल्टार खालाम...",
+    "exportCsv": "CSV",
+    "rowCount": "{{total}} नि गेजेराव {{filtered}}",
+    "headers": {
+      "rank": "थाखो",
+      "country": "हादर",
+      "population2025": "सुबुं अनजिमा (2025)",
+      "language": "राव / बिमा राव",
+      "speakers2011": "रायज्लायग्रा अनजिमा (2011)",
+      "cohortShare": "हानजानि बाहागो"
+    }
+  },
+  "messages": {
+    "noRecords": "बे मुंनि थाखाय ClickHouse आव जेबो गोरोबनाय रेकर्ड मोनाखै।",
+    "requestFailed": "आरजआ फेलें जाबाय।",
+    "serverUnreachable": "FastAPI सार्भारजों जरायनो हायाखै।",
+    "unknownTopic": "आं नोंथांखौ हादरनि सुबुं अनजिमा आरो भारतनि रावफोरनि अनजिमा नागिरनायाव मदद खालामनो हायो। मोनसे हादर, सुबुं अनजिमा थाखो, भारतनि राव एबा रायजोनि सोमोन्दै सोंनो नाजा।",
+    "emptyQuestion": "अननानै मोनसे सोंलु लिर",
+    "limitRange": "अननानै 1 निफ्राय 50 फिथाइनि गेजेराव आरज खालाम",
+    "clarifyCountries": "नोंथाङा बांसिन सुबुं अनजिमा थानाय हादर, खमसिन सुबुं अनजिमा थानाय हादर, एबा मोनसे थि हादरनि सुबुं अनजिमाखौ नायनो सानो नामा?",
+    "clarifyLanguages": "नोंथाङा भारतनि बांसिन रायज्लायनाय रावफोरखौ एबा मोनसे थि रायजोआव रायज्लायनाय रावफोरखौ नायनो सानो नामा?"
+  },
+  "entities": {
+    "languages": {
+      "HINDI": "हिन्दी",
+      "BENGALI": "बंगाली",
+      "MARATHI": "मराठी",
+      "TELUGU": "तेलुगु",
+      "TAMIL": "तमिल",
+      "GUJARATI": "गुजराती",
+      "URDU": "उर्दू",
+      "KANNADA": "कन्नड़",
+      "ODIA": "ओड़िया",
+      "MALAYALAM": "मलयालम",
+      "PUNJABI": "पंजाबी",
+      "ASSAMESE": "असमिया",
+      "MAITHILI": "मैथिली",
+      "SANTALI": "संताली",
+      "KASHMIRI": "कश्मीरी",
+      "NEPALI": "नेपाली",
+      "SINDHI": "सिंधी",
+      "KONKANI": "कोंकणी",
+      "DOGRI": "डोगरी",
+      "MANIPURI": "मणिपुरी",
+      "BODO": "बोडो",
+      "SANSKRIT": "संस्कृत",
+      "BHOJPURI": "भोजपुरी"
+    },
+    "areas": {
+      "INDIA": "भारत",
+      "MAHARASHTRA": "महाराष्ट्र",
+      "UTTAR PRADESH": "उत्तर प्रदेश",
+      "BIHAR": "बिहार",
+      "WEST BENGAL": "पश्चिम बंगाल",
+      "TAMIL NADU": "तमिलनाडु",
+      "KARNATAKA": "कर्नाटक",
+      "GUJARAT": "गुजरात",
+      "RAJASTHAN": "राजस्थान",
+      "ANDHRA PRADESH": "आंध्र प्रदेश",
+      "MADHYA PRADESH": "मध्य प्रदेश",
+      "KERALA": "केरल",
+      "ODISHA": "ओडिशा",
+      "ASSAM": "असम",
+      "PUNJAB": "पंजाब",
+      "DELHI": "दिल्ली"
+    },
+    "countries": {
+      "INDIA": "भारत",
+      "CHINA": "चीन",
+      "UNITED STATES": "संयुक्त राज्य अमेरिका",
+      "INDONESIA": "इंडोनेशिया",
+      "PAKISTAN": "पाकिस्तान",
+      "NIGERIA": "नाइजीरिया",
+      "BRAZIL": "ब्राज़ील",
+      "BANGLADESH": "बांग्लादेश",
+      "RUSSIAN FEDERATION": "रूस",
+      "RUSSIA": "रूस",
+      "MEXICO": "मेक्सिको",
+      "JAPAN": "जापान",
+      "ETHIOPIA": "इथियोपिया",
+      "PHILIPPINES": "फिलीपींस",
+      "EGYPT": "मिस्र",
+      "VIETNAM": "वियतनाम"
+    }
+  }
+}

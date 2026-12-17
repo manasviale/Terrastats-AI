@@ -1,0 +1,165 @@
+{
+  "app": {
+    "title": "TerraStats AI — آبٲدی تہٕ زَبان تجزِیہٕ",
+    "brand": "TerraStats AI",
+    "subtitle": "آبٲدی تہٕ زَبان ذہانت پلیٹ فارم"
+  },
+  "nav": {
+    "indiaLanguages": "ہِندوستٲنؠ زَبانہٕ",
+    "worldPopulation": "دُنیاہٕچ آبٲدی",
+    "selectLanguage": "زَبان ژٲرِو"
+  },
+  "search": {
+    "recent": "حالیہ:",
+    "placeholder": "مِثال، ہِندوستانٕچ سرفہرست 8 زَبانہٕ ہٲوِو، ہِندوستانٕچ آبٲدی، یا مہاراشٹرس منز بولنہٕ یِنہٕ واجنہِ زَبانہٕ...",
+    "runQuery": "سَوال چَلٲوِو",
+    "suggestedLabel": "تجویز کَردہ سَوال:",
+    "samples": {
+      "topLanguages": "بولن والؠن ہٕندِ حِسابہٕ سرفہرست 7 زَبانہٕ ہٲوِو",
+      "indiaPopulation": "ہِندوستانٕچ آبٲدی ہٲوِو",
+      "topCountries": "ساروٕے کھوتہٕ زیٛادہٕ آبٲدی والؠن سرفہرست 10 مُلکَن ہٲوِو",
+      "maharashtraLanguages": "مہاراشٹرس منز کَمہِ زَبانہٕ بولنہٕ یِوان چھِ؟",
+      "bhojpuriSpeakers": "بھوجپوری کۭتِیاہ لُکھ بولان چھِ؟"
+    }
+  },
+  "loading": {
+    "title": "مَقصدُک تجزِیہٕ تہٕ ClickHouse منز تَلاش جٲری چھُ ...",
+    "subtitle": "Llama 3.2 اِکایہٕ کَڈان چھُ تہٕ پیرامیٹرائزڈ SQL چَلاوان چھُ"
+  },
+  "meta": {
+    "domain": "شُعبہٕ",
+    "domainPopulation": "عالمی آبٲدی",
+    "domainLanguages": "ہِندوستٲنؠ زَبانہٕ",
+    "region": "عَلاقہٕ",
+    "extractedEntity": "ژھانڈنہٕ آمٕژ اِکائی",
+    "year": "ؤری"
+  },
+  "kpi": {
+    "totalCohortVolume": "کُل جَماعت مِقدار",
+    "sumAcrossRows": "مِلنہٕ آمتؠن سَطرَن ہُند جوڑ",
+    "combinedPopulation": "مُتحدہ آبٲدی",
+    "combinedSpeakers": "مُتحدہ بولن والؠ",
+    "totalSuffix": "کُل {{value}}",
+    "topRankedLeader": "سرفہرست دَرجہٕ",
+    "mostPopulated": "ساروٕے کھوتہٕ زیٛادہٕ آبٲدی",
+    "topLanguage": "سرفہرست زَبان",
+    "cohortAverage": "جَماعت اوسط",
+    "meanPerRecord": "فی رِکارڈ اوسط",
+    "perEntrySuffix": "فی اندراج {{value}}",
+    "datasetEngine": "ڈیٹاسیٹ تہٕ اِنجن",
+    "clickhouseColumnar": "ClickHouse کالمَنر",
+    "worldBank2025": "ورلڈ بینک 2025",
+    "census2011": "مردُم شُماری 2011",
+    "recordsRetrieved_one": "{{count}} رِکارڈ میول",
+    "recordsRetrieved_other": "{{count}} رِکارڈ مِلؠ"
+  },
+  "hero": {
+    "badge": "براہِ راست مِلان",
+    "verifiedMetric": "تَصدیق شُدہ شُمار",
+    "nationalPopulationTitle": "{{country}} — قومی آبٲدی",
+    "totalSpeakersTitle": "{{language}} — کُل بولن والؠ ({{area}})",
+    "worldBankSubtitle": "ورلڈ بینک آبٲدی ڈیٹاسیٹ ({{year}})",
+    "censusSubtitle": "ہِندوستانٕچ مردُم شُماری زَبان ڈیٹاسیٹ ({{year}})"
+  },
+  "charts": {
+    "rankingBreakdown": "درجہٕ بندی تَفصیل",
+    "absoluteVolume": "اَصٕل مِقدارُک مُقابلہٕ",
+    "horizontalBar": "اُفقی بار",
+    "columnBar": "عُمودی بار",
+    "proportionalDistribution": "تَناسُبی تَقسیم",
+    "shareWithinCohort": "جَماعتَس منز حِصہٕ (%)",
+    "topCountriesTitle": "آبٲدی مُطابق سرفہرست {{count}} مُلک",
+    "topLanguagesTitle": "سرفہرست {{count}} زَبانہٕ — {{area}}",
+    "worldBankSubtitle": "ورلڈ بینک 2025 تَخمینہٕ (خودمُختار مُلک)",
+    "censusSubtitle": "ہِندوستٲنؠ مردُم شُماری 2011 مادری زَبان بولن والؠن ہٕنز تَعداد",
+    "populationLabel": "آبٲدی",
+    "speakersLabel": "بولن والؠ"
+  },
+  "table": {
+    "detailedRecords": "تَفصیلی رِکارڈ",
+    "filterPlaceholder": "سَطر فلٹر کٔرِو...",
+    "exportCsv": "CSV",
+    "rowCount": "{{total}} منزٕ {{filtered}}",
+    "headers": {
+      "rank": "درجہٕ",
+      "country": "مُلک",
+      "population2025": "آبٲدی (2025)",
+      "language": "زَبان / مادری زَبان",
+      "speakers2011": "بولن والؠن ہٕنز تَعداد (2011)",
+      "cohortShare": "جَماعت حِصہٕ"
+    }
+  },
+  "messages": {
+    "noRecords": "تَھہ اِکائی خٲطرٕ ClickHouse منز کانٛہہ رِکارڈ میول نہٕ۔",
+    "requestFailed": "دَرخواست ناکام گٔی۔",
+    "serverUnreachable": "FastAPI سَروَرَس سۭتؠ رابطہٕ ہیکہِ نہٕ گٔژھتھ۔",
+    "unknownTopic": "بٕہ ہٮ۪کَہ تُہؠ مُلکن ہٕنز آبٲدی تہٕ ہِندوستٲنؠ زَبانن ہٕندؠ اَعداد و شُمار ژھانڈنس منز مَدَتھ کٔرِتھ۔ کُنہِ مُلک، آبٲدی درجہٕ بندی، ہِندوستٲنؠ زَبان یا ریاست مُتعلِق پُژھنٕچ کوشِش کٔرِو۔",
+    "emptyQuestion": "مِہربٲنی کٔرِتھ اَکھ سَوال لیکھِو",
+    "limitRange": "مِہربٲنی کٔرِتھ 1 تہٕ 50 نَتائجن دَرمیان دَرخواست کٔرِو",
+    "clarifyCountries": "تُہؠ چھُوا ساروٕے کھوتہٕ زیٛادہٕ آبٲدی والؠ مُلک، ساروٕے کھوتہٕ کَم آبٲدی والؠ مُلک، یا کُنہِ خاص مُلکٕچ آبٲدی وُچھن یَژھان؟",
+    "clarifyLanguages": "تُہؠ چھُوا ہِندوستانَس منز ساروٕے کھوتہٕ زیٛادہٕ بولنہٕ یِنہٕ واجنہِ زَبانہٕ یا کُنہِ خاص ریاستَس منز بولنہٕ یِنہٕ واجنہِ زَبانہٕ وُچھن یَژھان؟"
+  },
+  "entities": {
+    "languages": {
+      "HINDI": "ہِندی",
+      "BENGALI": "بنگالی",
+      "MARATHI": "مراٹھی",
+      "TELUGU": "تیلُگو",
+      "TAMIL": "تَمِل",
+      "GUJARATI": "گُجرٲتی",
+      "URDU": "اُردوٗ",
+      "KANNADA": "کَنَڑ",
+      "ODIA": "اوڑِیا",
+      "MALAYALAM": "مَلیالَم",
+      "PUNJABI": "پَنجٲبؠ",
+      "ASSAMESE": "آسٲمؠ",
+      "MAITHILI": "میتھِلی",
+      "SANTALI": "سَنتالی",
+      "KASHMIRI": "کٲشُر",
+      "NEPALI": "نیپٲلؠ",
+      "SINDHI": "سِندھی",
+      "KONKANI": "کونکَنی",
+      "DOGRI": "ڈوگری",
+      "MANIPURI": "مَنیپوٗری",
+      "BODO": "بوڈو",
+      "SANSKRIT": "سَنسکرت",
+      "BHOJPURI": "بھوجپوٗری"
+    },
+    "areas": {
+      "INDIA": "ہِندوستان",
+      "MAHARASHTRA": "مہاراشٹرا",
+      "UTTAR PRADESH": "اُتر پردیش",
+      "BIHAR": "بِہار",
+      "WEST BENGAL": "مغربی بنگال",
+      "TAMIL NADU": "تمل ناڈو",
+      "KARNATAKA": "کرناٹک",
+      "GUJARAT": "گجرات",
+      "RAJASTHAN": "راجستھان",
+      "ANDHRA PRADESH": "آندھرا پردیش",
+      "MADHYA PRADESH": "مدھیہ پردیش",
+      "KERALA": "کیرالا",
+      "ODISHA": "اوڈیشہ",
+      "ASSAM": "آسام",
+      "PUNJAB": "پنجاب",
+      "DELHI": "دِلی"
+    },
+    "countries": {
+      "INDIA": "ہِندوستان",
+      "CHINA": "چین",
+      "UNITED STATES": "امریکہ",
+      "INDONESIA": "انڈونیشیا",
+      "PAKISTAN": "پاکستان",
+      "NIGERIA": "نائیجیریا",
+      "BRAZIL": "برازیل",
+      "BANGLADESH": "بنگلہ دیش",
+      "RUSSIAN FEDERATION": "روٗس",
+      "RUSSIA": "روٗس",
+      "MEXICO": "میکسیکو",
+      "JAPAN": "جاپان",
+      "ETHIOPIA": "ایتھوپیا",
+      "PHILIPPINES": "فلپائن",
+      "EGYPT": "مصر",
+      "VIETNAM": "ویتنام"
+    }
+  }
+}

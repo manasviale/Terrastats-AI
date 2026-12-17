@@ -1,0 +1,165 @@
+{
+  "app": {
+    "title": "TerraStats AI — जनसङ्ख्या र भाषा विश्लेषण",
+    "brand": "TerraStats AI",
+    "subtitle": "जनसङ्ख्या र भाषा बुद्धिमत्ता प्लेटफर्म"
+  },
+  "nav": {
+    "indiaLanguages": "भारतीय भाषाहरू",
+    "worldPopulation": "विश्व जनसङ्ख्या",
+    "selectLanguage": "भाषा छान्नुहोस्"
+  },
+  "search": {
+    "recent": "भर्खरै:",
+    "placeholder": "जस्तै, भारतका शीर्ष ८ भाषाहरू देखाउनुहोस्, भारतको जनसङ्ख्या, वा महाराष्ट्रमा बोलिने भाषाहरू...",
+    "runQuery": "क्वेरी चलाउनुहोस्",
+    "suggestedLabel": "सुझाव गरिएका प्रश्नहरू:",
+    "samples": {
+      "topLanguages": "वक्ताको सङ्ख्या अनुसार शीर्ष ७ भाषाहरू देखाउनुहोस्",
+      "indiaPopulation": "भारतको जनसङ्ख्या देखाउनुहोस्",
+      "topCountries": "सबैभन्दा बढी जनसङ्ख्या भएका शीर्ष १० देशहरू देखाउनुहोस्",
+      "maharashtraLanguages": "महाराष्ट्रमा कुन-कुन भाषाहरू बोलिन्छन्?",
+      "bhojpuriSpeakers": "भोजपुरी कति जनाले बोल्छन्?"
+    }
+  },
+  "loading": {
+    "title": "आशय विश्लेषण र ClickHouse मा खोजी हुँदैछ ...",
+    "subtitle": "Llama 3.2 ले एकाइहरू निकाल्दै र प्यारामिटरयुक्त SQL चलाउँदैछ"
+  },
+  "meta": {
+    "domain": "क्षेत्र",
+    "domainPopulation": "विश्व जनसङ्ख्या",
+    "domainLanguages": "भारतीय भाषाहरू",
+    "region": "प्रदेश",
+    "extractedEntity": "पहिचान गरिएको एकाइ",
+    "year": "वर्ष"
+  },
+  "kpi": {
+    "totalCohortVolume": "कुल समूह परिमाण",
+    "sumAcrossRows": "प्राप्त पङ्क्तिहरूको योगफल",
+    "combinedPopulation": "संयुक्त जनसङ्ख्या",
+    "combinedSpeakers": "संयुक्त वक्ताहरू",
+    "totalSuffix": "कुल {{value}}",
+    "topRankedLeader": "शीर्ष स्थान",
+    "mostPopulated": "सर्वाधिक जनसङ्ख्या",
+    "topLanguage": "प्रमुख भाषा",
+    "cohortAverage": "समूह औसत",
+    "meanPerRecord": "प्रति रेकर्ड औसत",
+    "perEntrySuffix": "प्रति प्रविष्टि {{value}}",
+    "datasetEngine": "डेटासेट र इन्जिन",
+    "clickhouseColumnar": "ClickHouse कलमनर",
+    "worldBank2025": "विश्व बैंक २०२५",
+    "census2011": "जनगणना २०११",
+    "recordsRetrieved_one": "{{count}} रेकर्ड प्राप्त भयो",
+    "recordsRetrieved_other": "{{count}} रेकर्डहरू प्राप्त भए"
+  },
+  "hero": {
+    "badge": "प्रत्यक्ष मिलान",
+    "verifiedMetric": "प्रमाणित तथ्याङ्क",
+    "nationalPopulationTitle": "{{country}} — राष्ट्रिय जनसङ्ख्या",
+    "totalSpeakersTitle": "{{language}} — कुल वक्ताहरू ({{area}})",
+    "worldBankSubtitle": "विश्व बैंक जनसाङ्ख्यिकीय डेटासेट ({{year}})",
+    "censusSubtitle": "भारतको जनगणना भाषिक डेटासेट ({{year}})"
+  },
+  "charts": {
+    "rankingBreakdown": "वरियता विवरण",
+    "absoluteVolume": "वास्तविक परिमाण तुलना",
+    "horizontalBar": "तेर्सो बार",
+    "columnBar": "ठाडो बार",
+    "proportionalDistribution": "समानुपातिक वितरण",
+    "shareWithinCohort": "प्राप्त समूहभित्रको हिस्सा (%)",
+    "topCountriesTitle": "जनसङ्ख्या अनुसार शीर्ष {{count}} देशहरू",
+    "topLanguagesTitle": "शीर्ष {{count}} भाषाहरू — {{area}}",
+    "worldBankSubtitle": "विश्व बैंक २०२५ अनुमान (सार्वभौम राष्ट्रहरू)",
+    "censusSubtitle": "भारतीय जनगणना २०११ मातृभाषा वक्ता सङ्ख्या",
+    "populationLabel": "जनसङ्ख्या",
+    "speakersLabel": "वक्ताहरू"
+  },
+  "table": {
+    "detailedRecords": "विस्तृत रेकर्डहरू",
+    "filterPlaceholder": "पङ्क्तिहरू फिल्टर गर्नुहोस्...",
+    "exportCsv": "CSV",
+    "rowCount": "{{total}} मध्ये {{filtered}}",
+    "headers": {
+      "rank": "स्थान",
+      "country": "देश",
+      "population2025": "जनसङ्ख्या (२०२५)",
+      "language": "भाषा / मातृभाषा",
+      "speakers2011": "वक्ता सङ्ख्या (२०११)",
+      "cohortShare": "समूह हिस्सा"
+    }
+  },
+  "messages": {
+    "noRecords": "त्यस एकाइका लागि ClickHouse मा मिल्दो रेकर्ड भेटिएन।",
+    "requestFailed": "अनुरोध असफल भयो।",
+    "serverUnreachable": "FastAPI सर्भरसँग सम्पर्क हुन सकेन।",
+    "unknownTopic": "म तपाईंलाई देशहरूको जनसङ्ख्या र भारतीय भाषाहरूको तथ्याङ्क खोज्न मद्दत गर्न सक्छु। कुनै देश, जनसङ्ख्या वरियता, भारतीय भाषा वा राज्यको बारेमा सोध्ने प्रयास गर्नुहोस्।",
+    "emptyQuestion": "कृपया एउटा प्रश्न लेख्नुहोस्",
+    "limitRange": "कृपया १ देखि ५० नतिजाको बीचमा अनुरोध गर्नुहोस्",
+    "clarifyCountries": "के तपाईं सबैभन्दा बढी जनसङ्ख्या भएका देशहरू, सबैभन्दा कम जनसङ्ख्या भएका देशहरू, वा कुनै विशेष देशको जनसङ्ख्या हेर्न चाहनुहुन्छ?",
+    "clarifyLanguages": "के तपाईं भारतमा सबैभन्दा बढी बोलिने भाषाहरू वा कुनै विशेष राज्यमा बोलिने भाषाहरू हेर्न चाहनुहुन्छ?"
+  },
+  "entities": {
+    "languages": {
+      "HINDI": "हिन्दी",
+      "BENGALI": "बंगाली",
+      "MARATHI": "मराठी",
+      "TELUGU": "तेलुगु",
+      "TAMIL": "तमिल",
+      "GUJARATI": "गुजराती",
+      "URDU": "उर्दू",
+      "KANNADA": "कन्नड़",
+      "ODIA": "ओड़िया",
+      "MALAYALAM": "मलयालम",
+      "PUNJABI": "पंजाबी",
+      "ASSAMESE": "असमिया",
+      "MAITHILI": "मैथिली",
+      "SANTALI": "संताली",
+      "KASHMIRI": "कश्मीरी",
+      "NEPALI": "नेपाली",
+      "SINDHI": "सिंधी",
+      "KONKANI": "कोंकणी",
+      "DOGRI": "डोगरी",
+      "MANIPURI": "मणिपुरी",
+      "BODO": "बोडो",
+      "SANSKRIT": "संस्कृत",
+      "BHOJPURI": "भोजपुरी"
+    },
+    "areas": {
+      "INDIA": "भारत",
+      "MAHARASHTRA": "महाराष्ट्र",
+      "UTTAR PRADESH": "उत्तर प्रदेश",
+      "BIHAR": "बिहार",
+      "WEST BENGAL": "पश्चिम बंगाल",
+      "TAMIL NADU": "तमिलनाडु",
+      "KARNATAKA": "कर्नाटक",
+      "GUJARAT": "गुजरात",
+      "RAJASTHAN": "राजस्थान",
+      "ANDHRA PRADESH": "आंध्र प्रदेश",
+      "MADHYA PRADESH": "मध्य प्रदेश",
+      "KERALA": "केरल",
+      "ODISHA": "ओडिशा",
+      "ASSAM": "असम",
+      "PUNJAB": "पंजाब",
+      "DELHI": "दिल्ली"
+    },
+    "countries": {
+      "INDIA": "भारत",
+      "CHINA": "चीन",
+      "UNITED STATES": "संयुक्त राज्य अमेरिका",
+      "INDONESIA": "इंडोनेशिया",
+      "PAKISTAN": "पाकिस्तान",
+      "NIGERIA": "नाइजीरिया",
+      "BRAZIL": "ब्राज़ील",
+      "BANGLADESH": "बांग्लादेश",
+      "RUSSIAN FEDERATION": "रूस",
+      "RUSSIA": "रूस",
+      "MEXICO": "मेक्सिको",
+      "JAPAN": "जापान",
+      "ETHIOPIA": "इथियोपिया",
+      "PHILIPPINES": "फिलीपींस",
+      "EGYPT": "मिस्र",
+      "VIETNAM": "वियतनाम"
+    }
+  }
+}

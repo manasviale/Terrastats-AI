@@ -1,0 +1,97 @@
+{
+  "app": {
+    "title": "TerraStats AI — Inteligencia Demográfica y Lingüística",
+    "brand": "TerraStats AI",
+    "subtitle": "Plataforma de inteligencia demográfica y lingüística"
+  },
+  "nav": {
+    "indiaLanguages": "Idiomas de la India",
+    "worldPopulation": "Población mundial",
+    "selectLanguage": "Seleccionar idioma"
+  },
+  "search": {
+    "recent": "Recientes:",
+    "placeholder": "ej., Mostrar los 8 idiomas principales de la India, Población de la India o Idiomas hablados en Maharashtra...",
+    "runQuery": "Ejecutar",
+    "suggestedLabel": "Consultas sugeridas:",
+    "samples": {
+      "topLanguages": "Mostrar los 7 idiomas principales por hablantes",
+      "indiaPopulation": "Mostrar la población de la India",
+      "topCountries": "Mostrar los 10 países más poblados",
+      "maharashtraLanguages": "¿Qué idiomas se hablan en Maharashtra?",
+      "bhojpuriSpeakers": "¿Cuántas personas hablan bhojpuri?"
+    }
+  },
+  "loading": {
+    "title": "Analizando intención y consultando ClickHouse ...",
+    "subtitle": "Llama 3.2 está extrayendo entidades y ejecutando SQL parametrizado"
+  },
+  "meta": {
+    "domain": "Dominio",
+    "domainPopulation": "Población mundial",
+    "domainLanguages": "Idiomas de la India",
+    "region": "Región",
+    "extractedEntity": "Entidad extraída",
+    "year": "Año"
+  },
+  "kpi": {
+    "totalCohortVolume": "Volumen total de la cohorte",
+    "sumAcrossRows": "Suma de las filas devueltas",
+    "combinedPopulation": "Población combinada",
+    "combinedSpeakers": "Hablantes combinados",
+    "totalSuffix": "{{value}} en total",
+    "topRankedLeader": "Líder del ranking",
+    "mostPopulated": "Más poblado",
+    "topLanguage": "Idioma principal",
+    "cohortAverage": "Promedio de la cohorte",
+    "meanPerRecord": "Media por registro",
+    "perEntrySuffix": "{{value}} por entrada",
+    "datasetEngine": "Conjunto de datos y motor",
+    "clickhouseColumnar": "ClickHouse Columnar",
+    "worldBank2025": "Banco Mundial 2025",
+    "census2011": "Censo 2011",
+    "recordsRetrieved_one": "{{count}} registro obtenido",
+    "recordsRetrieved_other": "{{count}} registros obtenidos"
+  },
+  "hero": {
+    "badge": "Coincidencia directa",
+    "verifiedMetric": "Métrica verificada",
+    "nationalPopulationTitle": "{{country}} — Población nacional",
+    "totalSpeakersTitle": "{{language}} — Total de hablantes ({{area}})",
+    "worldBankSubtitle": "Conjunto de datos demográficos del Banco Mundial ({{year}})",
+    "censusSubtitle": "Conjunto de datos lingüísticos del Censo de la India ({{year}})"
+  },
+  "charts": {
+    "rankingBreakdown": "Desglose del ranking",
+    "absoluteVolume": "Comparación de volumen absoluto",
+    "horizontalBar": "Barra horizontal",
+    "columnBar": "Barra de columnas",
+    "proportionalDistribution": "Distribución proporcional",
+    "shareWithinCohort": "Participación en la cohorte devuelta (%)",
+    "topCountriesTitle": "Top {{count}} países por población",
+    "topLanguagesTitle": "Top {{count}} idiomas — {{area}}",
+    "worldBankSubtitle": "Estimaciones 2025 del Banco Mundial (naciones soberanas)",
+    "censusSubtitle": "Recuento de hablantes de lengua materna (Censo de la India 2011)",
+    "populationLabel": "Población",
+    "speakersLabel": "Hablantes"
+  },
+  "table": {
+    "detailedRecords": "Registros detallados",
+    "filterPlaceholder": "Filtrar filas...",
+    "exportCsv": "CSV",
+    "rowCount": "{{filtered}} de {{total}}",
+    "headers": {
+      "rank": "Rango",
+      "country": "País",
+      "population2025": "Población (2025)",
+      "language": "Idioma / Lengua materna",
+      "speakers2011": "Hablantes (2011)",
+      "cohortShare": "Cuota de cohorte"
+    }
+  },
+  "messages": {
+    "noRecords": "No se encontraron registros coincidentes en ClickHouse para esa entidad.",
+    "requestFailed": "La solicitud falló.",
+    "serverUnreachable": "No se pudo conectar con el servidor FastAPI."
+  }
+}

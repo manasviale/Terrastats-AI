@@ -1,0 +1,165 @@
+{
+  "app": {
+    "title": "TerraStats AI — آبادي ۽ ٻوليءَ جو تجزيو",
+    "brand": "TerraStats AI",
+    "subtitle": "آبادي ۽ ٻوليءَ جي ذهانت وارو پليٽفارم"
+  },
+  "nav": {
+    "indiaLanguages": "هندستاني ٻوليون",
+    "worldPopulation": "دنيا جي آبادي",
+    "selectLanguage": "ٻولي چونڊيو"
+  },
+  "search": {
+    "recent": "تازو:",
+    "placeholder": "مثال، هندستان جون مٿيون 8 ٻوليون ڏيکاريو، هندستان جي آبادي، يا مهاراشٽر ۾ ڳالهائيندڙ ٻوليون...",
+    "runQuery": "سوال هلايو",
+    "suggestedLabel": "تجويز ڪيل سوال:",
+    "samples": {
+      "topLanguages": "ڳالهائيندڙن جي حساب سان مٿيون 7 ٻوليون ڏيکاريو",
+      "indiaPopulation": "هندستان جي آبادي ڏيکاريو",
+      "topCountries": "سڀ کان وڌيڪ آبادي وارا مٿيان 10 ملڪ ڏيکاريو",
+      "maharashtraLanguages": "مهاراشٽر ۾ ڪهڙيون ٻوليون ڳالهايون وڃن ٿيون؟",
+      "bhojpuriSpeakers": "ڀوجپوري ڪيترا ماڻهو ڳالهائين ٿا؟"
+    }
+  },
+  "loading": {
+    "title": "مقصد جو تجزيو ۽ ClickHouse ۾ ڳولا جاري آهي ...",
+    "subtitle": "Llama 3.2 ايڪا ڪڍي رهيو آهي ۽ پيراميٽرائيزڊ SQL هلائي رهيو آهي"
+  },
+  "meta": {
+    "domain": "شعبو",
+    "domainPopulation": "عالمي آبادي",
+    "domainLanguages": "هندستاني ٻوليون",
+    "region": "علائقو",
+    "extractedEntity": "سڃاتل ايڪو",
+    "year": "سال"
+  },
+  "kpi": {
+    "totalCohortVolume": "مجموعي گروهه مقدار",
+    "sumAcrossRows": "حاصل ٿيل قطارن جو جوڙ",
+    "combinedPopulation": "مجموعي آبادي",
+    "combinedSpeakers": "مجموعي ڳالهائيندڙ",
+    "totalSuffix": "ڪل {{value}}",
+    "topRankedLeader": "مٿيون درجو",
+    "mostPopulated": "سڀ کان وڌيڪ آبادي",
+    "topLanguage": "مکيه ٻولي",
+    "cohortAverage": "گروهه جي سراسري",
+    "meanPerRecord": "في رڪارڊ سراسري",
+    "perEntrySuffix": "في داخلا {{value}}",
+    "datasetEngine": "ڊيٽاسيٽ ۽ انجڻ",
+    "clickhouseColumnar": "ClickHouse ڪالمنر",
+    "worldBank2025": "ورلڊ بئنڪ 2025",
+    "census2011": "آدمشماري 2011",
+    "recordsRetrieved_one": "{{count}} رڪارڊ مليو",
+    "recordsRetrieved_other": "{{count}} رڪارڊ مليا"
+  },
+  "hero": {
+    "badge": "سڌو سنئون ميل",
+    "verifiedMetric": "تصديق ٿيل انگ",
+    "nationalPopulationTitle": "{{country}} — قومي آبادي",
+    "totalSpeakersTitle": "{{language}} — ڪل ڳالهائيندڙ ({{area}})",
+    "worldBankSubtitle": "ورلڊ بئنڪ آبادي ڊيٽاسيٽ ({{year}})",
+    "censusSubtitle": "هندستان جي آدمشماري ٻولي ڊيٽاسيٽ ({{year}})"
+  },
+  "charts": {
+    "rankingBreakdown": "درجي بندي جي تفصيل",
+    "absoluteVolume": "اصل مقدار جو مقابلو",
+    "horizontalBar": "افقي بار",
+    "columnBar": "عمودي بار",
+    "proportionalDistribution": "تناسبي ورهاست",
+    "shareWithinCohort": "حاصل گروهه ۾ حصو (%)",
+    "topCountriesTitle": "آبادي موجب مٿيان {{count}} ملڪ",
+    "topLanguagesTitle": "مٿيون {{count}} ٻوليون — {{area}}",
+    "worldBankSubtitle": "ورلڊ بئنڪ 2025 اندازا (خودمختيار ملڪ)",
+    "censusSubtitle": "هندستاني آدمشماري 2011 مادري ٻولي ڳالهائيندڙن جو انگ",
+    "populationLabel": "آبادي",
+    "speakersLabel": "ڳالهائيندڙ"
+  },
+  "table": {
+    "detailedRecords": "تفصيلي رڪارڊ",
+    "filterPlaceholder": "قطارون فلٽر ڪريو...",
+    "exportCsv": "CSV",
+    "rowCount": "{{total}} مان {{filtered}}",
+    "headers": {
+      "rank": "درجو",
+      "country": "ملڪ",
+      "population2025": "آبادي (2025)",
+      "language": "ٻولي / مادري ٻولي",
+      "speakers2011": "ڳالهائيندڙن جو انگ (2011)",
+      "cohortShare": "گروهه جو حصو"
+    }
+  },
+  "messages": {
+    "noRecords": "ان ايڪي لاءِ ClickHouse ۾ ڪو به ملندڙ رڪارڊ نه مليو.",
+    "requestFailed": "درخواست ناڪام ٿي.",
+    "serverUnreachable": "FastAPI سرور سان رابطو نه ٿي سگهيو.",
+    "unknownTopic": "مان توهان کي ملڪن جي آبادي ۽ هندستاني ٻولين جا انگ اکر ڳولڻ ۾ مدد ڪري سگهان ٿو. ڪنهن ملڪ، آبادي جي درجي بندي، هندستاني ٻولي يا رياست بابت پڇڻ جي ڪوشش ڪريو.",
+    "emptyQuestion": "مهرباني ڪري هڪ سوال لکو",
+    "limitRange": "مهرباني ڪري 1 کان 50 نتيجن جي وچ ۾ درخواست ڪريو",
+    "clarifyCountries": "ڇا توهان سڀ کان وڌيڪ آبادي وارا ملڪ، سڀ کان گهٽ آبادي وارا ملڪ، يا ڪنهن خاص ملڪ جي آبادي ڏسڻ چاهيو ٿا؟",
+    "clarifyLanguages": "ڇا توهان هندستان ۾ سڀ کان وڌيڪ ڳالهايون ويندڙ ٻوليون يا ڪنهن خاص رياست ۾ ڳالهايون ويندڙ ٻوليون ڏسڻ چاهيو ٿا؟"
+  },
+  "entities": {
+    "languages": {
+      "HINDI": "هندي",
+      "BENGALI": "بنگالي",
+      "MARATHI": "مراٺي",
+      "TELUGU": "تيلگو",
+      "TAMIL": "تامل",
+      "GUJARATI": "گجراتي",
+      "URDU": "اردو",
+      "KANNADA": "ڪنڙ",
+      "ODIA": "اوڊيا",
+      "MALAYALAM": "مليالم",
+      "PUNJABI": "پنجابي",
+      "ASSAMESE": "آسامي",
+      "MAITHILI": "ميٿلي",
+      "SANTALI": "سنتالي",
+      "KASHMIRI": "ڪشميري",
+      "NEPALI": "نيپالي",
+      "SINDHI": "سنڌي",
+      "KONKANI": "ڪونڪڻي",
+      "DOGRI": "ڊوگري",
+      "MANIPURI": "منيپوري",
+      "BODO": "بوڊو",
+      "SANSKRIT": "سنسڪرت",
+      "BHOJPURI": "ڀوجپوري"
+    },
+    "areas": {
+      "INDIA": "هندستان",
+      "MAHARASHTRA": "مهاراشٽر",
+      "UTTAR PRADESH": "اتر پرديش",
+      "BIHAR": "بهار",
+      "WEST BENGAL": "اولهه بنگال",
+      "TAMIL NADU": "تامل ناڊو",
+      "KARNATAKA": "ڪرناٽڪ",
+      "GUJARAT": "گجرات",
+      "RAJASTHAN": "راجسٿان",
+      "ANDHRA PRADESH": "آنڌرا پرديش",
+      "MADHYA PRADESH": "مڌيه پرديش",
+      "KERALA": "ڪيرالا",
+      "ODISHA": "اوڊيشا",
+      "ASSAM": "آسام",
+      "PUNJAB": "پنجاب",
+      "DELHI": "دهلي"
+    },
+    "countries": {
+      "INDIA": "هندستان",
+      "CHINA": "چين",
+      "UNITED STATES": "آمريڪا",
+      "INDONESIA": "انڊونيشيا",
+      "PAKISTAN": "پاڪستان",
+      "NIGERIA": "نائيجيريا",
+      "BRAZIL": "برازيل",
+      "BANGLADESH": "بنگلاديش",
+      "RUSSIAN FEDERATION": "روس",
+      "RUSSIA": "روس",
+      "MEXICO": "ميڪسيڪو",
+      "JAPAN": "جاپان",
+      "ETHIOPIA": "ايٿوپيا",
+      "PHILIPPINES": "فلپائن",
+      "EGYPT": "مصر",
+      "VIETNAM": "ويتنام"
+    }
+  }
+}

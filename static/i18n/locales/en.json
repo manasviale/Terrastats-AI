@@ -1,0 +1,165 @@
+{
+  "app": {
+    "title": "TerraStats AI — Population & Language Intelligence",
+    "brand": "TerraStats AI",
+    "subtitle": "Population & Language Intelligence Platform"
+  },
+  "nav": {
+    "indiaLanguages": "India Languages",
+    "worldPopulation": "World Population",
+    "selectLanguage": "Select language"
+  },
+  "search": {
+    "recent": "Recent:",
+    "placeholder": "e.g., Show the top 8 languages in India, Population of India, or Languages spoken in Maharashtra...",
+    "runQuery": "Run Query",
+    "suggestedLabel": "Suggested queries:",
+    "samples": {
+      "topLanguages": "Show the top 7 languages by speakers",
+      "indiaPopulation": "Show the population of India",
+      "topCountries": "Show the top 10 most populated countries",
+      "maharashtraLanguages": "What languages are spoken in Maharashtra?",
+      "bhojpuriSpeakers": "How many people speak Bhojpuri?"
+    }
+  },
+  "loading": {
+    "title": "Analyzing intent & querying ClickHouse ...",
+    "subtitle": "Llama 3.2 is extracting entities and executing parameterized SQL"
+  },
+  "meta": {
+    "domain": "Domain",
+    "domainPopulation": "Global Population",
+    "domainLanguages": "Indian Languages",
+    "region": "Region",
+    "extractedEntity": "Extracted Entity",
+    "year": "Year"
+  },
+  "kpi": {
+    "totalCohortVolume": "Total Cohort Volume",
+    "sumAcrossRows": "Sum across returned rows",
+    "combinedPopulation": "Combined Population",
+    "combinedSpeakers": "Combined Speakers",
+    "totalSuffix": "{{value}} total",
+    "topRankedLeader": "Top Ranked Leader",
+    "mostPopulated": "Most Populated",
+    "topLanguage": "Top Language",
+    "cohortAverage": "Cohort Average",
+    "meanPerRecord": "Mean per record",
+    "perEntrySuffix": "{{value}} per entry",
+    "datasetEngine": "Dataset & Engine",
+    "clickhouseColumnar": "ClickHouse Columnar",
+    "worldBank2025": "World Bank 2025",
+    "census2011": "Census 2011",
+    "recordsRetrieved_one": "{{count}} record retrieved",
+    "recordsRetrieved_other": "{{count}} records retrieved"
+  },
+  "hero": {
+    "badge": "Direct Entity Match",
+    "verifiedMetric": "Verified Metric",
+    "nationalPopulationTitle": "{{country}} — National Population",
+    "totalSpeakersTitle": "{{language}} — Total Speakers ({{area}})",
+    "worldBankSubtitle": "World Bank Demographic Dataset ({{year}})",
+    "censusSubtitle": "Census of India Linguistic Dataset ({{year}})"
+  },
+  "charts": {
+    "rankingBreakdown": "Ranking Breakdown",
+    "absoluteVolume": "Absolute volume comparison",
+    "horizontalBar": "Horizontal Bar",
+    "columnBar": "Column Bar",
+    "proportionalDistribution": "Proportional Distribution",
+    "shareWithinCohort": "Share within returned cohort (%)",
+    "topCountriesTitle": "Top {{count}} Countries by Population",
+    "topLanguagesTitle": "Top {{count}} Languages — {{area}}",
+    "worldBankSubtitle": "World Bank 2025 estimates (sovereign nations)",
+    "censusSubtitle": "Indian Census 2011 mother-tongue speaker counts",
+    "populationLabel": "Population",
+    "speakersLabel": "Speakers"
+  },
+  "table": {
+    "detailedRecords": "Detailed Records",
+    "filterPlaceholder": "Filter rows...",
+    "exportCsv": "CSV",
+    "rowCount": "{{filtered}} of {{total}}",
+    "headers": {
+      "rank": "Rank",
+      "country": "Country",
+      "population2025": "Population (2025)",
+      "language": "Language / Mother Tongue",
+      "speakers2011": "Speaker Count (2011)",
+      "cohortShare": "Cohort Share"
+    }
+  },
+  "messages": {
+    "noRecords": "No matching records were found in ClickHouse for that entity.",
+    "requestFailed": "Request failed.",
+    "serverUnreachable": "Unable to reach the FastAPI server.",
+    "unknownTopic": "I can help you explore country populations and Indian language statistics. Try asking about a country, population ranking, Indian language, or state.",
+    "emptyQuestion": "Please enter a question",
+    "limitRange": "Please request between 1 and 50 results",
+    "clarifyCountries": "Would you like to see the most populated countries, least populated countries, or the population of a specific country?",
+    "clarifyLanguages": "Would you like to explore India's most spoken languages or languages spoken in a particular state?"
+  },
+  "entities": {
+    "languages": {
+      "HINDI": "Hindi",
+      "BENGALI": "Bengali",
+      "MARATHI": "Marathi",
+      "TELUGU": "Telugu",
+      "TAMIL": "Tamil",
+      "GUJARATI": "Gujarati",
+      "URDU": "Urdu",
+      "KANNADA": "Kannada",
+      "ODIA": "Odia",
+      "MALAYALAM": "Malayalam",
+      "PUNJABI": "Punjabi",
+      "ASSAMESE": "Assamese",
+      "MAITHILI": "Maithili",
+      "SANTALI": "Santali",
+      "KASHMIRI": "Kashmiri",
+      "NEPALI": "Nepali",
+      "SINDHI": "Sindhi",
+      "KONKANI": "Konkani",
+      "DOGRI": "Dogri",
+      "MANIPURI": "Manipuri",
+      "BODO": "Bodo",
+      "SANSKRIT": "Sanskrit",
+      "BHOJPURI": "Bhojpuri"
+    },
+    "areas": {
+      "INDIA": "India",
+      "MAHARASHTRA": "Maharashtra",
+      "UTTAR PRADESH": "Uttar Pradesh",
+      "BIHAR": "Bihar",
+      "WEST BENGAL": "West Bengal",
+      "TAMIL NADU": "Tamil Nadu",
+      "KARNATAKA": "Karnataka",
+      "GUJARAT": "Gujarat",
+      "RAJASTHAN": "Rajasthan",
+      "ANDHRA PRADESH": "Andhra Pradesh",
+      "MADHYA PRADESH": "Madhya Pradesh",
+      "KERALA": "Kerala",
+      "ODISHA": "Odisha",
+      "ASSAM": "Assam",
+      "PUNJAB": "Punjab",
+      "DELHI": "Delhi"
+    },
+    "countries": {
+      "INDIA": "India",
+      "CHINA": "China",
+      "UNITED STATES": "United States",
+      "INDONESIA": "Indonesia",
+      "PAKISTAN": "Pakistan",
+      "NIGERIA": "Nigeria",
+      "BRAZIL": "Brazil",
+      "BANGLADESH": "Bangladesh",
+      "RUSSIAN FEDERATION": "Russia",
+      "RUSSIA": "Russia",
+      "MEXICO": "Mexico",
+      "JAPAN": "Japan",
+      "ETHIOPIA": "Ethiopia",
+      "PHILIPPINES": "Philippines",
+      "EGYPT": "Egypt",
+      "VIETNAM": "Vietnam"
+    }
+  }
+}

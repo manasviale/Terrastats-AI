@@ -1,0 +1,165 @@
+{
+  "app": {
+    "title": "TerraStats AI — மக்கள்தொகை & மொழி பகுப்பாய்வு",
+    "brand": "TerraStats AI",
+    "subtitle": "மக்கள்தொகை மற்றும் மொழி நுண்ணறிவு தளம்"
+  },
+  "nav": {
+    "indiaLanguages": "இந்திய மொழிகள்",
+    "worldPopulation": "உலக மக்கள்தொகை",
+    "selectLanguage": "மொழியைத் தேர்ந்தெடுக்கவும்"
+  },
+  "search": {
+    "recent": "சமீபத்தியவை:",
+    "placeholder": "எ.கா., இந்தியாவின் முதல் 8 மொழிகளைக் காட்டு, இந்தியாவின் மக்கள்தொகை, அல்லது மகாராஷ்டிராவில் பேசப்படும் மொழிகள்...",
+    "runQuery": "வினவலை இயக்கு",
+    "suggestedLabel": "பரிந்துரைக்கப்பட்ட வினவல்கள்:",
+    "samples": {
+      "topLanguages": "பேசுவோர் எண்ணிக்கையின்படி முதல் 7 மொழிகளைக் காட்டு",
+      "indiaPopulation": "இந்தியாவின் மக்கள்தொகையைக் காட்டு",
+      "topCountries": "அதிக மக்கள்தொகை கொண்ட முதல் 10 நாடுகளைக் காட்டு",
+      "maharashtraLanguages": "மகாராஷ்டிராவில் என்ன மொழிகள் பேசப்படுகின்றன?",
+      "bhojpuriSpeakers": "போஜ்புரி எத்தனை பேர் பேசுகிறார்கள்?"
+    }
+  },
+  "loading": {
+    "title": "நோக்கத்தை பகுப்பாய்வு செய்து ClickHouse-இல் தேடுகிறது ...",
+    "subtitle": "Llama 3.2 தகவல்களைப் பிரித்தெடுத்து அளவுரு SQL-ஐ இயக்குகிறது"
+  },
+  "meta": {
+    "domain": "துறை",
+    "domainPopulation": "உலக மக்கள்தொகை",
+    "domainLanguages": "இந்திய மொழிகள்",
+    "region": "பகுதி",
+    "extractedEntity": "கண்டறியப்பட்ட உருப்படி",
+    "year": "ஆண்டு"
+  },
+  "kpi": {
+    "totalCohortVolume": "மொத்த தொகுப்பு அளவு",
+    "sumAcrossRows": "பெறப்பட்ட வரிசைகளின் கூட்டுத்தொகை",
+    "combinedPopulation": "ஒருங்கிணைந்த மக்கள்தொகை",
+    "combinedSpeakers": "ஒருங்கிணைந்த பேசுவோர்",
+    "totalSuffix": "மொத்தம் {{value}}",
+    "topRankedLeader": "முதலிடம்",
+    "mostPopulated": "அதிக மக்கள்தொகை",
+    "topLanguage": "முதன்மை மொழி",
+    "cohortAverage": "தொகுப்பு சராசரி",
+    "meanPerRecord": "ஒரு பதிவிற்கான சராசரி",
+    "perEntrySuffix": "ஒரு பதிவிற்கு {{value}}",
+    "datasetEngine": "தரவுத்தொகுப்பு & இயந்திரம்",
+    "clickhouseColumnar": "ClickHouse நெடுவரிசை",
+    "worldBank2025": "உலக வங்கி 2025",
+    "census2011": "மக்கள்தொகை கணக்கெடுப்பு 2011",
+    "recordsRetrieved_one": "{{count}} பதிவு பெறப்பட்டது",
+    "recordsRetrieved_other": "{{count}} பதிவுகள் பெறப்பட்டன"
+  },
+  "hero": {
+    "badge": "நேரடிப் பொருத்தம்",
+    "verifiedMetric": "சரிபார்க்கப்பட்ட அளவு",
+    "nationalPopulationTitle": "{{country}} — தேசிய மக்கள்தொகை",
+    "totalSpeakersTitle": "{{language}} — மொத்த பேசுவோர் ({{area}})",
+    "worldBankSubtitle": "உலக வங்கி மக்கள்தொகை தரவுத்தொகுப்பு ({{year}})",
+    "censusSubtitle": "இந்திய மக்கள்தொகை கணக்கெடுப்பு மொழி தரவுத்தொகுப்பு ({{year}})"
+  },
+  "charts": {
+    "rankingBreakdown": "தரவரிசைப் பிரிப்பு",
+    "absoluteVolume": "துல்லிய அளவு ஒப்பீடு",
+    "horizontalBar": "கிடைமட்டப் பட்டை",
+    "columnBar": "செங்குத்துப் பட்டை",
+    "proportionalDistribution": "விகிதாசாரப் பகிர்வு",
+    "shareWithinCohort": "பெறப்பட்ட தொகுப்பில் பங்கு (%)",
+    "topCountriesTitle": "மக்கள்தொகை அடிப்படையில் முதல் {{count}} நாடுகள்",
+    "topLanguagesTitle": "முதல் {{count}} மொழிகள் — {{area}}",
+    "worldBankSubtitle": "உலக வங்கி 2025 மதிப்பீடுகள் (இறையாண்மை நாடுகள்)",
+    "censusSubtitle": "இந்திய மக்கள்தொகை கணக்கெடுப்பு 2011 தாய்மொழி பேசுவோர் எண்ணிக்கை",
+    "populationLabel": "மக்கள்தொகை",
+    "speakersLabel": "பேசுவோர்"
+  },
+  "table": {
+    "detailedRecords": "விரிவான பதிவுகள்",
+    "filterPlaceholder": "வரிசைகளை வடிகட்டு...",
+    "exportCsv": "CSV",
+    "rowCount": "{{total}}-இல் {{filtered}}",
+    "headers": {
+      "rank": "தரவரிசை",
+      "country": "நாடு",
+      "population2025": "மக்கள்தொகை (2025)",
+      "language": "மொழி / தாய்மொழி",
+      "speakers2011": "பேசுவோர் எண்ணிக்கை (2011)",
+      "cohortShare": "தொகுப்புப் பங்கு"
+    }
+  },
+  "messages": {
+    "noRecords": "அந்த உருப்படிக்கு ClickHouse-இல் பொருந்தும் பதிவுகள் எதுவும் கிடைக்கவில்லை.",
+    "requestFailed": "கோரிக்கை தோல்வியடைந்தது.",
+    "serverUnreachable": "FastAPI சேவையகத்தைத் தொடர்பு கொள்ள முடியவில்லை.",
+    "unknownTopic": "நாடுகளின் மக்கள்தொகை மற்றும் இந்திய மொழி புள்ளிவிவரங்களை ஆராய நான் உங்களுக்கு உதவ முடியும். ஒரு நாடு, மக்கள்தொகை தரவரிசை, இந்திய மொழி அல்லது மாநிலம் பற்றி கேட்க முயற்சிக்கவும்.",
+    "emptyQuestion": "தயவுசெய்து ஒரு கேள்வியை உள்ளிடவும்",
+    "limitRange": "தயவுசெய்து 1 முதல் 50 முடிவுகளுக்குள் கோரவும்",
+    "clarifyCountries": "அதிக மக்கள்தொகை கொண்ட நாடுகள், குறைந்த மக்கள்தொகை கொண்ட நாடுகள், அல்லது ஒரு குறிப்பிட்ட நாட்டின் மக்கள்தொகையைப் பார்க்க விரும்புகிறீர்களா?",
+    "clarifyLanguages": "இந்தியாவில் அதிகம் பேசப்படும் மொழிகள் அல்லது ஒரு குறிப்பிட்ட மாநிலத்தில் பேசப்படும் மொழிகளைப் பார்க்க விரும்புகிறீர்களா?"
+  },
+  "entities": {
+    "languages": {
+      "HINDI": "இந்தி",
+      "BENGALI": "வங்காளம்",
+      "MARATHI": "மராத்தி",
+      "TELUGU": "தெலுங்கு",
+      "TAMIL": "தமிழ்",
+      "GUJARATI": "குஜராத்தி",
+      "URDU": "உருது",
+      "KANNADA": "கன்னடம்",
+      "ODIA": "ஒடியா",
+      "MALAYALAM": "மலையாளம்",
+      "PUNJABI": "பஞ்சாபி",
+      "ASSAMESE": "அசாமி",
+      "MAITHILI": "மைதிலி",
+      "SANTALI": "சாந்தாலி",
+      "KASHMIRI": "காஷ்மீரி",
+      "NEPALI": "நேபாளி",
+      "SINDHI": "சிந்தி",
+      "KONKANI": "கொங்கணி",
+      "DOGRI": "டோக்ரி",
+      "MANIPURI": "மணிப்பூரி",
+      "BODO": "போடோ",
+      "SANSKRIT": "சமஸ்கிருதம்",
+      "BHOJPURI": "போஜ்புரி"
+    },
+    "areas": {
+      "INDIA": "இந்தியா",
+      "MAHARASHTRA": "மகாராஷ்டிரா",
+      "UTTAR PRADESH": "உத்தரப் பிரதேசம்",
+      "BIHAR": "பீகார்",
+      "WEST BENGAL": "மேற்கு வங்காளம்",
+      "TAMIL NADU": "தமிழ்நாடு",
+      "KARNATAKA": "கர்நாடகா",
+      "GUJARAT": "குஜராத்",
+      "RAJASTHAN": "ராஜஸ்தான்",
+      "ANDHRA PRADESH": "ஆந்திரப் பிரதேசம்",
+      "MADHYA PRADESH": "மத்தியப் பிரதேசம்",
+      "KERALA": "கேரளா",
+      "ODISHA": "ஒடிசா",
+      "ASSAM": "அசாம்",
+      "PUNJAB": "பஞ்சாப்",
+      "DELHI": "டெல்லி"
+    },
+    "countries": {
+      "INDIA": "இந்தியா",
+      "CHINA": "சீனா",
+      "UNITED STATES": "அமெரிக்கா",
+      "INDONESIA": "இந்தோனேசியா",
+      "PAKISTAN": "பாகிஸ்தான்",
+      "NIGERIA": "நைஜீரியா",
+      "BRAZIL": "பிரேசில்",
+      "BANGLADESH": "வங்காளதேசம்",
+      "RUSSIAN FEDERATION": "ரஷ்யா",
+      "RUSSIA": "ரஷ்யா",
+      "MEXICO": "மெக்சிகோ",
+      "JAPAN": "ஜப்பான்",
+      "ETHIOPIA": "எத்தியோப்பியா",
+      "PHILIPPINES": "பிலிப்பைன்ஸ்",
+      "EGYPT": "எகிப்து",
+      "VIETNAM": "வியட்நாம்"
+    }
+  }
+}

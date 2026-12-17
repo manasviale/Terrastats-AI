@@ -1,0 +1,165 @@
+{
+  "app": {
+    "title": "TerraStats AI — ಜನಸಂಖ್ಯೆ ಮತ್ತು ಭಾಷಾ ವಿಶ್ಲೇಷಣೆ",
+    "brand": "TerraStats AI",
+    "subtitle": "ಜನಸಂಖ್ಯೆ ಮತ್ತು ಭಾಷಾ ಬುದ್ಧಿಮತ್ತೆ ವೇದಿಕೆ"
+  },
+  "nav": {
+    "indiaLanguages": "ಭಾರತದ ಭಾಷೆಗಳು",
+    "worldPopulation": "ವಿಶ್ವ ಜನಸಂಖ್ಯೆ",
+    "selectLanguage": "ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ"
+  },
+  "search": {
+    "recent": "ಇತ್ತೀಚಿನ:",
+    "placeholder": "ಉದಾ., ಭಾರತದ ಪ್ರಮುಖ 8 ಭಾಷೆಗಳನ್ನು ತೋರಿಸಿ, ಭಾರತದ ಜನಸಂಖ್ಯೆ, ಅಥವಾ ಮಹಾರಾಷ್ಟ್ರದಲ್ಲಿ ಮಾತನಾಡುವ ಭಾಷೆಗಳು...",
+    "runQuery": "ಪ್ರಶ್ನೆ ಚಲಾಯಿಸಿ",
+    "suggestedLabel": "ಸೂಚಿಸಿದ ಪ್ರಶ್ನೆಗಳು:",
+    "samples": {
+      "topLanguages": "ಮಾತನಾಡುವವರ ಆಧಾರದ ಮೇಲೆ ಪ್ರಮುಖ 7 ಭಾಷೆಗಳನ್ನು ತೋರಿಸಿ",
+      "indiaPopulation": "ಭಾರತದ ಜನಸಂಖ್ಯೆಯನ್ನು ತೋರಿಸಿ",
+      "topCountries": "ಅತಿ ಹೆಚ್ಚು ಜನಸಂಖ್ಯೆ ಹೊಂದಿರುವ ಪ್ರಮುಖ 10 ದೇಶಗಳನ್ನು ತೋರಿಸಿ",
+      "maharashtraLanguages": "ಮಹಾರಾಷ್ಟ್ರದಲ್ಲಿ ಯಾವ ಭಾಷೆಗಳನ್ನು ಮಾತನಾಡುತ್ತಾರೆ?",
+      "bhojpuriSpeakers": "ಭೋಜ್‌ಪುರಿಯನ್ನು ಎಷ್ಟು ಜನರು ಮಾತನಾಡುತ್ತಾರೆ?"
+    }
+  },
+  "loading": {
+    "title": "ಉದ್ದೇಶವನ್ನು ವಿಶ್ಲೇಷಿಸಲಾಗುತ್ತಿದೆ ಮತ್ತು ClickHouse ಪ್ರಶ್ನಿಸಲಾಗುತ್ತಿದೆ ...",
+    "subtitle": "Llama 3.2 ಘಟಕಗಳನ್ನು ಹೊರತೆಗೆಯುತ್ತಿದೆ ಮತ್ತು ಪ್ಯಾರಾಮೀಟರೀಕರಿಸಿದ SQL ಚಲಾಯಿಸುತ್ತಿದೆ"
+  },
+  "meta": {
+    "domain": "ಕ್ಷೇತ್ರ",
+    "domainPopulation": "ಜಾಗತಿಕ ಜನಸಂಖ್ಯೆ",
+    "domainLanguages": "ಭಾರತೀಯ ಭಾಷೆಗಳು",
+    "region": "ಪ್ರದೇಶ",
+    "extractedEntity": "ಗುರುತಿಸಿದ ಘಟಕ",
+    "year": "ವರ್ಷ"
+  },
+  "kpi": {
+    "totalCohortVolume": "ಒಟ್ಟು ಗುಂಪಿನ ಪ್ರಮಾಣ",
+    "sumAcrossRows": "ಪಡೆದ ಸಾಲುಗಳ ಮೊತ್ತ",
+    "combinedPopulation": "ಸಂಯೋಜಿತ ಜನಸಂಖ್ಯೆ",
+    "combinedSpeakers": "ಸಂಯೋಜಿತ ಭಾಷಿಕರು",
+    "totalSuffix": "ಒಟ್ಟು {{value}}",
+    "topRankedLeader": "ಅಗ್ರ ಶ್ರೇಣಿ",
+    "mostPopulated": "ಅತಿ ಹೆಚ್ಚು ಜನಸಂಖ್ಯೆ",
+    "topLanguage": "ಪ್ರಮುಖ ಭಾಷೆ",
+    "cohortAverage": "ಗುಂಪಿನ ಸರಾಸರಿ",
+    "meanPerRecord": "ಪ್ರತಿ ದಾಖಲೆಯ ಸರಾಸರಿ",
+    "perEntrySuffix": "ಪ್ರತಿ ದಾಖಲೆಗೆ {{value}}",
+    "datasetEngine": "ಡೇಟಾಸೆಟ್ ಮತ್ತು ಎಂಜಿನ್",
+    "clickhouseColumnar": "ClickHouse ಕಾಲಮ್ನರ್",
+    "worldBank2025": "ವಿಶ್ವ ಬ್ಯಾಂಕ್ 2025",
+    "census2011": "ಜನಗಣತಿ 2011",
+    "recordsRetrieved_one": "{{count}} ದಾಖಲೆ ಪಡೆಯಲಾಗಿದೆ",
+    "recordsRetrieved_other": "{{count}} ದಾಖಲೆಗಳು ಪಡೆಯಲಾಗಿದೆ"
+  },
+  "hero": {
+    "badge": "ನೇರ ಹೊಂದಾಣಿಕೆ",
+    "verifiedMetric": "ಪರಿಶೀಲಿಸಿದ ಅಂಕಿಅಂಶ",
+    "nationalPopulationTitle": "{{country}} — ರಾಷ್ಟ್ರೀಯ ಜನಸಂಖ್ಯೆ",
+    "totalSpeakersTitle": "{{language}} — ಒಟ್ಟು ಭಾಷಿಕರು ({{area}})",
+    "worldBankSubtitle": "ವಿಶ್ವ ಬ್ಯಾಂಕ್ ಜನಸಂಖ್ಯಾ ಡೇಟಾಸೆಟ್ ({{year}})",
+    "censusSubtitle": "ಭಾರತದ ಜನಗಣತಿ ಭಾಷಾ ಡೇಟಾಸೆಟ್ ({{year}})"
+  },
+  "charts": {
+    "rankingBreakdown": "ಶ್ರೇಯಾಂಕ ವಿಭಜನೆ",
+    "absoluteVolume": "ನಿಖರ ಪ್ರಮಾಣದ ಹೋಲಿಕೆ",
+    "horizontalBar": "ಅಡ್ಡ ಬಾರ್",
+    "columnBar": "ಲಂಬ ಬಾರ್",
+    "proportionalDistribution": "ಅನುಪಾತದ ವಿತರಣೆ",
+    "shareWithinCohort": "ಪಡೆದ ಗುಂಪಿನಲ್ಲಿ ಪಾಲು (%)",
+    "topCountriesTitle": "ಜನಸಂಖ್ಯೆಯ ಪ್ರಕಾರ ಪ್ರಮುಖ {{count}} ದೇಶಗಳು",
+    "topLanguagesTitle": "ಪ್ರಮುಖ {{count}} ಭಾಷೆಗಳು — {{area}}",
+    "worldBankSubtitle": "ವಿಶ್ವ ಬ್ಯಾಂಕ್ 2025 ಅಂದಾಜುಗಳು (ಸಾರ್ವಭೌಮ ರಾಷ್ಟ್ರಗಳು)",
+    "censusSubtitle": "ಭಾರತೀಯ ಜನಗಣತಿ 2011 ಮಾತೃಭಾಷೆ ಭಾಷಿಕರ ಸಂಖ್ಯೆ",
+    "populationLabel": "ಜನಸಂಖ್ಯೆ",
+    "speakersLabel": "ಭಾಷಿಕರು"
+  },
+  "table": {
+    "detailedRecords": "ವಿವರವಾದ ದಾಖಲೆಗಳು",
+    "filterPlaceholder": "ಸಾಲುಗಳನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಿ...",
+    "exportCsv": "CSV",
+    "rowCount": "{{total}} ರಲ್ಲಿ {{filtered}}",
+    "headers": {
+      "rank": "ಶ್ರೇಣಿ",
+      "country": "ದೇಶ",
+      "population2025": "ಜನಸಂಖ್ಯೆ (2025)",
+      "language": "ಭಾಷೆ / ಮಾತೃಭಾಷೆ",
+      "speakers2011": "ಭಾಷಿಕರ ಸಂಖ್ಯೆ (2011)",
+      "cohortShare": "ಗುಂಪಿನ ಪಾಲು"
+    }
+  },
+  "messages": {
+    "noRecords": "ಆ ಘಟಕಕ್ಕಾಗಿ ClickHouse ನಲ್ಲಿ ಯಾವುದೇ ಹೊಂದಾಣಿಕೆಯ ದಾಖಲೆಗಳು ಕಂಡುಬಂದಿಲ್ಲ.",
+    "requestFailed": "ವಿನಂತಿ ವಿಫಲವಾಗಿದೆ.",
+    "serverUnreachable": "FastAPI ಸರ್ವರ್ ಅನ್ನು ಸಂಪರ್ಕಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.",
+    "unknownTopic": "ದೇಶದ ಜನಸಂಖ್ಯೆ ಮತ್ತು ಭಾರತೀಯ ಭಾಷಾ ಅಂಕಿಅಂಶಗಳನ್ನು ಅನ್ವೇಷಿಸಲು ನಾನು ನಿಮಗೆ ಸಹಾಯ ಮಾಡಬಲ್ಲೆ. ದೇಶ, ಜನಸಂಖ್ಯಾ ಶ್ರೇಯಾಂಕ, ಭಾರತೀಯ ಭಾಷೆ ಅಥವಾ ರಾಜ್ಯದ ಬಗ್ಗೆ ಕೇಳಲು ಪ್ರಯತ್ನಿಸಿ.",
+    "emptyQuestion": "ದಯವಿಟ್ಟು ಒಂದು ಪ್ರಶ್ನೆಯನ್ನು ನಮೂದಿಸಿ",
+    "limitRange": "ದಯವಿಟ್ಟು 1 ರಿಂದ 50 ಫಲಿತಾಂಶಗಳ ನಡುವೆ ವಿನಂತಿಸಿ",
+    "clarifyCountries": "ನೀವು ಅತಿ ಹೆಚ್ಚು ಜನಸಂಖ್ಯೆ ಹೊಂದಿರುವ ದೇಶಗಳು, ಕಡಿಮೆ ಜನಸಂಖ್ಯೆ ಹೊಂದಿರುವ ದೇಶಗಳು ಅಥವಾ ನಿರ್ದಿಷ್ಟ ದೇಶದ ಜನಸಂಖ್ಯೆಯನ್ನು ನೋಡಲು ಬಯಸುವಿರಾ?",
+    "clarifyLanguages": "ನೀವು ಭಾರತದಲ್ಲಿ ಹೆಚ್ಚು ಮಾತನಾಡುವ ಭಾಷೆಗಳನ್ನು ಅಥವಾ ನಿರ್ದಿಷ್ಟ ರಾಜ್ಯದಲ್ಲಿ ಮಾತನಾಡುವ ಭಾಷೆಗಳನ್ನು ಅನ್ವೇಷಿಸಲು ಬಯಸುವಿರಾ?"
+  },
+  "entities": {
+    "languages": {
+      "HINDI": "ಹಿಂದಿ",
+      "BENGALI": "ಬಂಗಾಳಿ",
+      "MARATHI": "ಮರಾಠಿ",
+      "TELUGU": "ತೆಲುಗು",
+      "TAMIL": "ತಮಿಳು",
+      "GUJARATI": "ಗುಜರಾತಿ",
+      "URDU": "ಉರ್ದು",
+      "KANNADA": "ಕನ್ನಡ",
+      "ODIA": "ಒಡಿಯಾ",
+      "MALAYALAM": "ಮಲಯಾಳಂ",
+      "PUNJABI": "ಪಂಜಾಬಿ",
+      "ASSAMESE": "ಅಸ್ಸಾಮಿ",
+      "MAITHILI": "ಮೈಥಿಲಿ",
+      "SANTALI": "ಸಂತಾಲಿ",
+      "KASHMIRI": "ಕಾಶ್ಮೀರಿ",
+      "NEPALI": "ನೇಪಾಳಿ",
+      "SINDHI": "ಸಿಂಧಿ",
+      "KONKANI": "ಕೊಂಕಣಿ",
+      "DOGRI": "ಡೋಗ್ರಿ",
+      "MANIPURI": "ಮಣಿಪುರಿ",
+      "BODO": "ಬೋಡೋ",
+      "SANSKRIT": "ಸಂಸ್ಕೃತ",
+      "BHOJPURI": "ಭೋಜ್‌ಪುರಿ"
+    },
+    "areas": {
+      "INDIA": "ಭಾರತ",
+      "MAHARASHTRA": "ಮಹಾರಾಷ್ಟ್ರ",
+      "UTTAR PRADESH": "ಉತ್ತರ ಪ್ರದೇಶ",
+      "BIHAR": "ಬಿಹಾರ",
+      "WEST BENGAL": "ಪಶ್ಚಿಮ ಬಂಗಾಳ",
+      "TAMIL NADU": "ತಮಿಳುನಾಡು",
+      "KARNATAKA": "ಕರ್ನಾಟಕ",
+      "GUJARAT": "ಗುಜರಾತ್",
+      "RAJASTHAN": "ರಾಜಸ್ಥಾನ",
+      "ANDHRA PRADESH": "ಆಂಧ್ರ ಪ್ರದೇಶ",
+      "MADHYA PRADESH": "ಮಧ್ಯ ಪ್ರದೇಶ",
+      "KERALA": "ಕೇರಳ",
+      "ODISHA": "ಒಡಿಶಾ",
+      "ASSAM": "ಅಸ್ಸಾಂ",
+      "PUNJAB": "ಪಂಜಾಬ್",
+      "DELHI": "ದೆಹಲಿ"
+    },
+    "countries": {
+      "INDIA": "ಭಾರತ",
+      "CHINA": "ಚೀನಾ",
+      "UNITED STATES": "ಅಮೆರಿಕ",
+      "INDONESIA": "ಇಂಡೋನೇಷ್ಯಾ",
+      "PAKISTAN": "ಪಾಕಿಸ್ತಾನ",
+      "NIGERIA": "ನೈಜೀರಿಯಾ",
+      "BRAZIL": "ಬ್ರೆಜಿಲ್",
+      "BANGLADESH": "ಬಾಂಗ್ಲಾದೇಶ",
+      "RUSSIAN FEDERATION": "ರಷ್ಯಾ",
+      "RUSSIA": "ರಷ್ಯಾ",
+      "MEXICO": "ಮೆಕ್ಸಿಕೊ",
+      "JAPAN": "ಜಪಾನ್",
+      "ETHIOPIA": "ಇಥಿಯೋಪಿಯಾ",
+      "PHILIPPINES": "ಫಿಲಿಪೈನ್ಸ್",
+      "EGYPT": "ಈಜಿಪ್ಟ್",
+      "VIETNAM": "ವಿಯೆಟ್ನಾಂ"
+    }
+  }
+}

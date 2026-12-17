@@ -1,0 +1,165 @@
+{
+  "app": {
+    "title": "TerraStats AI — ജനസംഖ്യാ, ഭാഷാ വിശകലനം",
+    "brand": "TerraStats AI",
+    "subtitle": "ജനസംഖ്യാ, ഭാഷാ ഇന്റലിജൻസ് പ്ലാറ്റ്‌ഫോം"
+  },
+  "nav": {
+    "indiaLanguages": "ഇന്ത്യൻ ഭാഷകൾ",
+    "worldPopulation": "ലോക ജനസംഖ്യ",
+    "selectLanguage": "ഭാഷ തിരഞ്ഞെടുക്കുക"
+  },
+  "search": {
+    "recent": "സമീപകാല:",
+    "placeholder": "ഉദാ., ഇന്ത്യയിലെ മികച്ച 8 ഭാഷകൾ കാണിക്കുക, ഇന്ത്യയുടെ ജനസംഖ്യ, അല്ലെങ്കിൽ മഹാരാഷ്ട്രയിൽ സംസാരിക്കുന്ന ഭാഷകൾ...",
+    "runQuery": "ക്വറി പ്രവർത്തിപ്പിക്കുക",
+    "suggestedLabel": "നിർദ്ദേശിച്ച ചോദ്യങ്ങൾ:",
+    "samples": {
+      "topLanguages": "സംസാരിക്കുന്നവരുടെ എണ്ണമനുസരിച്ച് മികച്ച 7 ഭാഷകൾ കാണിക്കുക",
+      "indiaPopulation": "ഇന്ത്യയുടെ ജനസംഖ്യ കാണിക്കുക",
+      "topCountries": "ഏറ്റവും കൂടുതൽ ജനസംഖ്യയുള്ള മികച്ച 10 രാജ്യങ്ങൾ കാണിക്കുക",
+      "maharashtraLanguages": "മഹാരാഷ്ട്രയിൽ ഏതൊക്കെ ഭാഷകളാണ് സംസാരിക്കുന്നത്?",
+      "bhojpuriSpeakers": "ഭോജ്പുരി എത്ര പേർ സംസാരിക്കുന്നു?"
+    }
+  },
+  "loading": {
+    "title": "ഉദ്ദേശ്യം വിശകലനം ചെയ്യുന്നു & ClickHouse പരിശോധിക്കുന്നു ...",
+    "subtitle": "Llama 3.2 വിവരങ്ങൾ വേർതിരിച്ചെടുക്കുകയും പാരാമീറ്ററൈസ്ഡ് SQL പ്രവർത്തിപ്പിക്കുകയും ചെയ്യുന്നു"
+  },
+  "meta": {
+    "domain": "മേഖല",
+    "domainPopulation": "ആഗോള ജനസംഖ്യ",
+    "domainLanguages": "ഇന്ത്യൻ ഭാഷകൾ",
+    "region": "പ്രദേശം",
+    "extractedEntity": "തിരിച്ചറിഞ്ഞ ഘടകം",
+    "year": "വർഷം"
+  },
+  "kpi": {
+    "totalCohortVolume": "ആകെ കൂട്ടം അളവ്",
+    "sumAcrossRows": "ലഭിച്ച വരികളുടെ ആകെത്തുക",
+    "combinedPopulation": "സംയോജിത ജനസംഖ്യ",
+    "combinedSpeakers": "സംയോജിത സംസാരിക്കുന്നവർ",
+    "totalSuffix": "ആകെ {{value}}",
+    "topRankedLeader": "ഒന്നാം സ്ഥാനം",
+    "mostPopulated": "ഏറ്റവും കൂടുതൽ ജനസംഖ്യ",
+    "topLanguage": "പ്രധാന ഭാഷ",
+    "cohortAverage": "കൂട്ടം ശരാശരി",
+    "meanPerRecord": "ഓരോ റെക്കോർഡിന്റെയും ശരാശരി",
+    "perEntrySuffix": "ഓരോ എൻട്രിക്കും {{value}}",
+    "datasetEngine": "ഡാറ്റാസെറ്റും എഞ്ചിനും",
+    "clickhouseColumnar": "ClickHouse കോളമ്നാർ",
+    "worldBank2025": "ലോക ബാങ്ക് 2025",
+    "census2011": "സെൻസസ് 2011",
+    "recordsRetrieved_one": "{{count}} റെക്കോർഡ് ലഭിച്ചു",
+    "recordsRetrieved_other": "{{count}} റെക്കോർഡുകൾ ലഭിച്ചു"
+  },
+  "hero": {
+    "badge": "നേരിട്ടുള്ള പൊരുത്തം",
+    "verifiedMetric": "സാക്ഷ്യപ്പെടുത്തിയ കണക്ക്",
+    "nationalPopulationTitle": "{{country}} — ദേശീയ ജനസംഖ്യ",
+    "totalSpeakersTitle": "{{language}} — ആകെ സംസാരിക്കുന്നവർ ({{area}})",
+    "worldBankSubtitle": "ലോക ബാങ്ക് ജനസംഖ്യാ ഡാറ്റാസെറ്റ് ({{year}})",
+    "censusSubtitle": "ഇന്ത്യൻ സെൻസസ് ഭാഷാ ഡാറ്റാസെറ്റ് ({{year}})"
+  },
+  "charts": {
+    "rankingBreakdown": "റാങ്കിംഗ് വിവരണം",
+    "absoluteVolume": "കൃത്യമായ അളവ് താരതമ്യം",
+    "horizontalBar": "തിരശ്ചീന ബാർ",
+    "columnBar": "ലംബ ബാർ",
+    "proportionalDistribution": "ആനുപാതിക വിതരണം",
+    "shareWithinCohort": "ലഭിച്ച കൂട്ടത്തിലെ വിഹിതം (%)",
+    "topCountriesTitle": "ജനസംഖ്യയനുസരിച്ച് മികച്ച {{count}} രാജ്യങ്ങൾ",
+    "topLanguagesTitle": "മികച്ച {{count}} ഭാഷകൾ — {{area}}",
+    "worldBankSubtitle": "ലോക ബാങ്ക് 2025 കണക്കുകൾ (പരമാധികാര രാഷ്ട്രങ്ങൾ)",
+    "censusSubtitle": "ഇന്ത്യൻ സെൻസസ് 2011 മാതൃഭാഷ സംസാരിക്കുന്നവരുടെ എണ്ണം",
+    "populationLabel": "ജനസംഖ്യ",
+    "speakersLabel": "സംസാരിക്കുന്നവർ"
+  },
+  "table": {
+    "detailedRecords": "വിശദമായ റെക്കോർഡുകൾ",
+    "filterPlaceholder": "വരികൾ ഫിൽട്ടർ ചെയ്യുക...",
+    "exportCsv": "CSV",
+    "rowCount": "{{total}}-ൽ {{filtered}}",
+    "headers": {
+      "rank": "റാങ്ക്",
+      "country": "രാജ്യം",
+      "population2025": "ജനസംഖ്യ (2025)",
+      "language": "ഭാഷ / മാതൃഭാഷ",
+      "speakers2011": "സംസാരിക്കുന്നവരുടെ എണ്ണം (2011)",
+      "cohortShare": "കൂട്ടം വിഹിതം"
+    }
+  },
+  "messages": {
+    "noRecords": "ആ ഘടകത്തിനായി ClickHouse-ൽ പൊരുത്തപ്പെടുന്ന റെക്കോർഡുകളൊന്നും കണ്ടെത്തിയില്ല.",
+    "requestFailed": "അഭ്യർത്ഥന പരാജയപ്പെട്ടു.",
+    "serverUnreachable": "FastAPI സെർവറുമായി ബന്ധപ്പെടാൻ കഴിഞ്ഞില്ല.",
+    "unknownTopic": "രാജ്യങ്ങളിലെ ജനസംഖ്യയും ഇന്ത്യൻ ഭാഷാ കണക്കുകളും പരിശോധിക്കാൻ എനിക്ക് നിങ്ങളെ സഹായിക്കാനാകും. ഒരു രാജ്യം, ജനസംഖ്യാ റാങ്കിംഗ്, ഇന്ത്യൻ ഭാഷ അല്ലെങ്കിൽ സംസ്ഥാനം എന്നിവയെക്കുറിച്ച് ചോദിച്ചുനോക്കൂ.",
+    "emptyQuestion": "ദയവായി ഒരു ചോദ്യം നൽകുക",
+    "limitRange": "ദയവായി 1 മുതൽ 50 വരെയുള്ള ഫലങ്ങൾക്കായി അഭ്യർത്ഥിക്കുക",
+    "clarifyCountries": "ഏറ്റവും കൂടുതൽ ജനസംഖ്യയുള്ള രാജ്യങ്ങളോ, ഏറ്റവും കുറവ് ജനസംഖ്യയുള്ള രാജ്യങ്ങളോ, അതോ ഒരു പ്രത്യേക രാജ്യത്തിന്റെ ജനസംഖ്യയോ കാണാൻ നിങ്ങൾ ആഗ്രഹിക്കുന്നത്?",
+    "clarifyLanguages": "ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ സംസാരിക്കുന്ന ഭാഷകളോ അതോ ഒരു പ്രത്യേക സംസ്ഥാനത്ത് സംസാരിക്കുന്ന ഭാഷകളോ കാണാൻ നിങ്ങൾ ആഗ്രഹിക്കുന്നത്?"
+  },
+  "entities": {
+    "languages": {
+      "HINDI": "ഹിന്ദി",
+      "BENGALI": "ബംഗാളി",
+      "MARATHI": "മറാഠി",
+      "TELUGU": "തെലുങ്ക്",
+      "TAMIL": "തമിഴ്",
+      "GUJARATI": "ഗുജറാത്തി",
+      "URDU": "ഉറുദു",
+      "KANNADA": "കന്നഡ",
+      "ODIA": "ഒഡിയ",
+      "MALAYALAM": "മലയാളം",
+      "PUNJABI": "പഞ്ചാബി",
+      "ASSAMESE": "അസമീസ്",
+      "MAITHILI": "മൈഥിലി",
+      "SANTALI": "സന്താലി",
+      "KASHMIRI": "കശ്മീരി",
+      "NEPALI": "നേപ്പാളി",
+      "SINDHI": "സിന്ധി",
+      "KONKANI": "കൊങ്കണി",
+      "DOGRI": "ഡോഗ്രി",
+      "MANIPURI": "മണിപ്പൂരി",
+      "BODO": "ബോഡോ",
+      "SANSKRIT": "സംസ്കൃതം",
+      "BHOJPURI": "ഭോജ്പുരി"
+    },
+    "areas": {
+      "INDIA": "ഇന്ത്യ",
+      "MAHARASHTRA": "മഹാരാഷ്ട്ര",
+      "UTTAR PRADESH": "ഉത്തർപ്രദേശ്",
+      "BIHAR": "ബിഹാർ",
+      "WEST BENGAL": "പശ്ചിമ ബംഗാൾ",
+      "TAMIL NADU": "തമിഴ്‌നാട്",
+      "KARNATAKA": "കർണാടക",
+      "GUJARAT": "ഗുജറാത്ത്",
+      "RAJASTHAN": "രാജസ്ഥാൻ",
+      "ANDHRA PRADESH": "ആന്ധ്രാപ്രദേശ്",
+      "MADHYA PRADESH": "മധ്യപ്രദേശ്",
+      "KERALA": "കേരളം",
+      "ODISHA": "ഒഡീഷ",
+      "ASSAM": "അസം",
+      "PUNJAB": "പഞ്ചാബ്",
+      "DELHI": "ഡൽഹി"
+    },
+    "countries": {
+      "INDIA": "ഇന്ത്യ",
+      "CHINA": "ചൈന",
+      "UNITED STATES": "അമേരിക്ക",
+      "INDONESIA": "ഇന്തോനേഷ്യ",
+      "PAKISTAN": "പാകിസ്ഥാൻ",
+      "NIGERIA": "നൈജീരിയ",
+      "BRAZIL": "ബ്രസീൽ",
+      "BANGLADESH": "ബംഗ്ലാദേശ്",
+      "RUSSIAN FEDERATION": "റഷ്യ",
+      "RUSSIA": "റഷ്യ",
+      "MEXICO": "മെക്സിക്കോ",
+      "JAPAN": "ജപ്പാൻ",
+      "ETHIOPIA": "എത്യോപ്യ",
+      "PHILIPPINES": "ഫിലിപ്പീൻസ്",
+      "EGYPT": "ഈജിപ്ത്",
+      "VIETNAM": "വിയറ്റ്നാം"
+    }
+  }
+}

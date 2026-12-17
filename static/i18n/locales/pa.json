@@ -1,0 +1,165 @@
+{
+  "app": {
+    "title": "TerraStats AI — ਆਬਾਦੀ ਅਤੇ ਭਾਸ਼ਾ ਵਿਸ਼ਲੇਸ਼ਣ",
+    "brand": "TerraStats AI",
+    "subtitle": "ਆਬਾਦੀ ਅਤੇ ਭਾਸ਼ਾ ਬੁੱਧੀਮੱਤਾ ਪਲੇਟਫਾਰਮ"
+  },
+  "nav": {
+    "indiaLanguages": "ਭਾਰਤ ਦੀਆਂ ਭਾਸ਼ਾਵਾਂ",
+    "worldPopulation": "ਵਿਸ਼ਵ ਆਬਾਦੀ",
+    "selectLanguage": "ਭਾਸ਼ਾ ਚੁਣੋ"
+  },
+  "search": {
+    "recent": "ਹਾਲੀਆ:",
+    "placeholder": "ਜਿਵੇਂ, ਭਾਰਤ ਦੀਆਂ ਚੋਟੀ ਦੀਆਂ 8 ਭਾਸ਼ਾਵਾਂ ਦਿਖਾਓ, ਭਾਰਤ ਦੀ ਆਬਾਦੀ, ਜਾਂ ਮਹਾਰਾਸ਼ਟਰ ਵਿੱਚ ਬੋਲੀਆਂ ਜਾਣ ਵਾਲੀਆਂ ਭਾਸ਼ਾਵਾਂ...",
+    "runQuery": "ਕੁਏਰੀ ਚਲਾਓ",
+    "suggestedLabel": "ਸੁਝਾਏ ਗਏ ਸਵਾਲ:",
+    "samples": {
+      "topLanguages": "ਬੋਲਣ ਵਾਲਿਆਂ ਅਨੁਸਾਰ ਚੋਟੀ ਦੀਆਂ 7 ਭਾਸ਼ਾਵਾਂ ਦਿਖਾਓ",
+      "indiaPopulation": "ਭਾਰਤ ਦੀ ਆਬਾਦੀ ਦਿਖਾਓ",
+      "topCountries": "ਸਭ ਤੋਂ ਵੱਧ ਆਬਾਦੀ ਵਾਲੇ ਚੋਟੀ ਦੇ 10 ਦੇਸ਼ ਦਿਖਾਓ",
+      "maharashtraLanguages": "ਮਹਾਰਾਸ਼ਟਰ ਵਿੱਚ ਕਿਹੜੀਆਂ ਭਾਸ਼ਾਵਾਂ ਬੋਲੀਆਂ ਜਾਂਦੀਆਂ ਹਨ?",
+      "bhojpuriSpeakers": "ਭੋਜਪੁਰੀ ਕਿੰਨੇ ਲੋਕ ਬੋਲਦੇ ਹਨ?"
+    }
+  },
+  "loading": {
+    "title": "ਭਾਵ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਅਤੇ ClickHouse ਵਿੱਚ ਖੋਜ ਜਾਰੀ ਹੈ ...",
+    "subtitle": "Llama 3.2 ਤੱਤ ਕੱਢ ਰਿਹਾ ਹੈ ਅਤੇ ਪੈਰਾਮੀਟਰਾਈਜ਼ਡ SQL ਚਲਾ ਰਿਹਾ ਹੈ"
+  },
+  "meta": {
+    "domain": "ਖੇਤਰ",
+    "domainPopulation": "ਵਿਸ਼ਵ ਆਬਾਦੀ",
+    "domainLanguages": "ਭਾਰਤੀ ਭਾਸ਼ਾਵਾਂ",
+    "region": "ਇਲਾਕਾ",
+    "extractedEntity": "ਪਛਾਣਿਆ ਤੱਤ",
+    "year": "ਸਾਲ"
+  },
+  "kpi": {
+    "totalCohortVolume": "ਕੁੱਲ ਸਮੂਹ ਮਾਤਰਾ",
+    "sumAcrossRows": "ਪ੍ਰਾਪਤ ਕਤਾਰਾਂ ਦਾ ਜੋੜ",
+    "combinedPopulation": "ਸੰਯੁਕਤ ਆਬਾਦੀ",
+    "combinedSpeakers": "ਸੰਯੁਕਤ ਬੁਲਾਰੇ",
+    "totalSuffix": "ਕੁੱਲ {{value}}",
+    "topRankedLeader": "ਚੋਟੀ ਦਾ ਦਰਜਾ",
+    "mostPopulated": "ਸਭ ਤੋਂ ਵੱਧ ਆਬਾਦੀ",
+    "topLanguage": "ਮੁੱਖ ਭਾਸ਼ਾ",
+    "cohortAverage": "ਸਮੂਹ ਔਸਤ",
+    "meanPerRecord": "ਪ੍ਰਤੀ ਰਿਕਾਰਡ ਔਸਤ",
+    "perEntrySuffix": "ਪ੍ਰਤੀ ਇੰਦਰਾਜ {{value}}",
+    "datasetEngine": "ਡੇਟਾਸੈੱਟ ਅਤੇ ਇੰਜਣ",
+    "clickhouseColumnar": "ClickHouse ਕਾਲਮਨਰ",
+    "worldBank2025": "ਵਰਲਡ ਬੈਂਕ 2025",
+    "census2011": "ਜਨਗਣਨਾ 2011",
+    "recordsRetrieved_one": "{{count}} ਰਿਕਾਰਡ ਪ੍ਰਾਪਤ ਹੋਇਆ",
+    "recordsRetrieved_other": "{{count}} ਰਿਕਾਰਡ ਪ੍ਰਾਪਤ ਹੋਏ"
+  },
+  "hero": {
+    "badge": "ਸਿੱਧਾ ਮੇਲ",
+    "verifiedMetric": "ਪ੍ਰਮਾਣਿਤ ਅੰਕੜਾ",
+    "nationalPopulationTitle": "{{country}} — ਰਾਸ਼ਟਰੀ ਆਬਾਦੀ",
+    "totalSpeakersTitle": "{{language}} — ਕੁੱਲ ਬੁਲਾਰੇ ({{area}})",
+    "worldBankSubtitle": "ਵਰਲਡ ਬੈਂਕ ਜਨਸੰਖਿਆ ਡੇਟਾਸੈੱਟ ({{year}})",
+    "censusSubtitle": "ਭਾਰਤੀ ਜਨਗਣਨਾ ਭਾਸ਼ਾਈ ਡੇਟਾਸੈੱਟ ({{year}})"
+  },
+  "charts": {
+    "rankingBreakdown": "ਦਰਜਾਬੰਦੀ ਵੇਰਵਾ",
+    "absoluteVolume": "ਅਸਲ ਮਾਤਰਾ ਦੀ ਤੁਲਨਾ",
+    "horizontalBar": "ਲੇਟਵਾਂ ਬਾਰ",
+    "columnBar": "ਖੜ੍ਹਵਾਂ ਬਾਰ",
+    "proportionalDistribution": "ਅਨੁਪਾਤਕ ਵੰਡ",
+    "shareWithinCohort": "ਪ੍ਰਾਪਤ ਸਮੂਹ ਵਿੱਚ ਹਿੱਸਾ (%)",
+    "topCountriesTitle": "ਆਬਾਦੀ ਅਨੁਸਾਰ ਚੋਟੀ ਦੇ {{count}} ਦੇਸ਼",
+    "topLanguagesTitle": "ਚੋਟੀ ਦੀਆਂ {{count}} ਭਾਸ਼ਾਵਾਂ — {{area}}",
+    "worldBankSubtitle": "ਵਰਲਡ ਬੈਂਕ 2025 ਅੰਦਾਜ਼ੇ (ਪ੍ਰਭੂਸੱਤਾ ਸੰਪੰਨ ਰਾਸ਼ਟਰ)",
+    "censusSubtitle": "ਭਾਰਤੀ ਜਨਗਣਨਾ 2011 ਮਾਤ-ਭਾਸ਼ਾ ਬੁਲਾਰਿਆਂ ਦੀ ਗਿਣਤੀ",
+    "populationLabel": "ਆਬਾਦੀ",
+    "speakersLabel": "ਬੁਲਾਰੇ"
+  },
+  "table": {
+    "detailedRecords": "ਵਿਸਤ੍ਰਿਤ ਰਿਕਾਰਡ",
+    "filterPlaceholder": "ਕਤਾਰਾਂ ਫਿਲਟਰ ਕਰੋ...",
+    "exportCsv": "CSV",
+    "rowCount": "{{total}} ਵਿੱਚੋਂ {{filtered}}",
+    "headers": {
+      "rank": "ਦਰਜਾ",
+      "country": "ਦੇਸ਼",
+      "population2025": "ਆਬਾਦੀ (2025)",
+      "language": "ਭਾਸ਼ਾ / ਮਾਤ-ਭਾਸ਼ਾ",
+      "speakers2011": "ਬੁਲਾਰਿਆਂ ਦੀ ਗਿਣਤੀ (2011)",
+      "cohortShare": "ਸਮੂਹ ਹਿੱਸਾ"
+    }
+  },
+  "messages": {
+    "noRecords": "ਉਸ ਤੱਤ ਲਈ ClickHouse ਵਿੱਚ ਕੋਈ ਮੇਲ ਖਾਂਦਾ ਰਿਕਾਰਡ ਨਹੀਂ ਮਿਲਿਆ।",
+    "requestFailed": "ਬੇਨਤੀ ਅਸਫਲ ਰਹੀ।",
+    "serverUnreachable": "FastAPI ਸਰਵਰ ਨਾਲ ਸੰਪਰਕ ਨਹੀਂ ਹੋ ਸਕਿਆ।",
+    "unknownTopic": "ਮੈਂ ਤੁਹਾਨੂੰ ਦੇਸ਼ਾਂ ਦੀ ਆਬਾਦੀ ਅਤੇ ਭਾਰਤੀ ਭਾਸ਼ਾਵਾਂ ਦੇ ਅੰਕੜਿਆਂ ਦੀ ਪੜਚੋਲ ਕਰਨ ਵਿੱਚ ਮਦਦ ਕਰ ਸਕਦਾ ਹਾਂ। ਕਿਸੇ ਦੇਸ਼, ਆਬਾਦੀ ਦਰਜਾਬੰਦੀ, ਭਾਰਤੀ ਭਾਸ਼ਾ ਜਾਂ ਰਾਜ ਬਾਰੇ ਪੁੱਛਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+    "emptyQuestion": "ਕਿਰਪਾ ਕਰਕੇ ਇੱਕ ਸਵਾਲ ਦਰਜ ਕਰੋ",
+    "limitRange": "ਕਿਰਪਾ ਕਰਕੇ 1 ਤੋਂ 50 ਨਤੀਜਿਆਂ ਦੇ ਵਿਚਕਾਰ ਬੇਨਤੀ ਕਰੋ",
+    "clarifyCountries": "ਕੀ ਤੁਸੀਂ ਸਭ ਤੋਂ ਵੱਧ ਆਬਾਦੀ ਵਾਲੇ ਦੇਸ਼, ਸਭ ਤੋਂ ਘੱਟ ਆਬਾਦੀ ਵਾਲੇ ਦੇਸ਼, ਜਾਂ ਕਿਸੇ ਖਾਸ ਦੇਸ਼ ਦੀ ਆਬਾਦੀ ਦੇਖਣਾ ਚਾਹੁੰਦੇ ਹੋ?",
+    "clarifyLanguages": "ਕੀ ਤੁਸੀਂ ਭਾਰਤ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਬੋਲੀਆਂ ਜਾਣ ਵਾਲੀਆਂ ਭਾਸ਼ਾਵਾਂ ਜਾਂ ਕਿਸੇ ਖਾਸ ਰਾਜ ਵਿੱਚ ਬੋਲੀਆਂ ਜਾਣ ਵਾਲੀਆਂ ਭਾਸ਼ਾਵਾਂ ਦੇਖਣਾ ਚਾਹੁੰਦੇ ਹੋ?"
+  },
+  "entities": {
+    "languages": {
+      "HINDI": "ਹਿੰਦੀ",
+      "BENGALI": "ਬੰਗਾਲੀ",
+      "MARATHI": "ਮਰਾਠੀ",
+      "TELUGU": "ਤੇਲਗੂ",
+      "TAMIL": "ਤਮਿਲ",
+      "GUJARATI": "ਗੁਜਰਾਤੀ",
+      "URDU": "ਉਰਦੂ",
+      "KANNADA": "ਕੰਨੜ",
+      "ODIA": "ਓਡੀਆ",
+      "MALAYALAM": "ਮਲਿਆਲਮ",
+      "PUNJABI": "ਪੰਜਾਬੀ",
+      "ASSAMESE": "ਅਸਾਮੀ",
+      "MAITHILI": "ਮੈਥਿਲੀ",
+      "SANTALI": "ਸੰਥਾਲੀ",
+      "KASHMIRI": "ਕਸ਼ਮੀਰੀ",
+      "NEPALI": "ਨੇਪਾਲੀ",
+      "SINDHI": "ਸਿੰਧੀ",
+      "KONKANI": "ਕੋਂਕਣੀ",
+      "DOGRI": "ਡੋਗਰੀ",
+      "MANIPURI": "ਮਨੀਪੁਰੀ",
+      "BODO": "ਬੋਡੋ",
+      "SANSKRIT": "ਸੰਸਕ੍ਰਿਤ",
+      "BHOJPURI": "ਭੋਜਪੁਰੀ"
+    },
+    "areas": {
+      "INDIA": "ਭਾਰਤ",
+      "MAHARASHTRA": "ਮਹਾਰਾਸ਼ਟਰ",
+      "UTTAR PRADESH": "ਉੱਤਰ ਪ੍ਰਦੇਸ਼",
+      "BIHAR": "ਬਿਹਾਰ",
+      "WEST BENGAL": "ਪੱਛਮੀ ਬੰਗਾਲ",
+      "TAMIL NADU": "ਤਮਿਲਨਾਡੂ",
+      "KARNATAKA": "ਕਰਨਾਟਕ",
+      "GUJARAT": "ਗੁਜਰਾਤ",
+      "RAJASTHAN": "ਰਾਜਸਥਾਨ",
+      "ANDHRA PRADESH": "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼",
+      "MADHYA PRADESH": "ਮੱਧ ਪ੍ਰਦੇਸ਼",
+      "KERALA": "ਕੇਰਲ",
+      "ODISHA": "ਓਡੀਸ਼ਾ",
+      "ASSAM": "ਅਸਾਮ",
+      "PUNJAB": "ਪੰਜਾਬ",
+      "DELHI": "ਦਿੱਲੀ"
+    },
+    "countries": {
+      "INDIA": "ਭਾਰਤ",
+      "CHINA": "ਚੀਨ",
+      "UNITED STATES": "ਅਮਰੀਕਾ",
+      "INDONESIA": "ਇੰਡੋਨੇਸ਼ੀਆ",
+      "PAKISTAN": "ਪਾਕਿਸਤਾਨ",
+      "NIGERIA": "ਨਾਈਜੀਰੀਆ",
+      "BRAZIL": "ਬ੍ਰਾਜ਼ੀਲ",
+      "BANGLADESH": "ਬੰਗਲਾਦੇਸ਼",
+      "RUSSIAN FEDERATION": "ਰੂਸ",
+      "RUSSIA": "ਰੂਸ",
+      "MEXICO": "ਮੈਕਸੀਕੋ",
+      "JAPAN": "ਜਾਪਾਨ",
+      "ETHIOPIA": "ਇਥੋਪੀਆ",
+      "PHILIPPINES": "ਫਿਲੀਪੀਨਜ਼",
+      "EGYPT": "ਮਿਸਰ",
+      "VIETNAM": "ਵੀਅਤਨਾਮ"
+    }
+  }
+}

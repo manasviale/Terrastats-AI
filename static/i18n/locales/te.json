@@ -1,0 +1,165 @@
+{
+  "app": {
+    "title": "TerraStats AI — జనాభా మరియు భాషా విశ్లేషణ",
+    "brand": "TerraStats AI",
+    "subtitle": "జనాభా మరియు భాషా మేధస్సు వేదిక"
+  },
+  "nav": {
+    "indiaLanguages": "భారతీయ భాషలు",
+    "worldPopulation": "ప్రపంచ జనాభా",
+    "selectLanguage": "భాషను ఎంచుకోండి"
+  },
+  "search": {
+    "recent": "ఇటీవలివి:",
+    "placeholder": "ఉదా., భారతదేశంలోని టాప్ 8 భాషలను చూపించు, భారతదేశ జనాభా, లేదా మహారాష్ట్రలో మాట్లాడే భాషలు...",
+    "runQuery": "క్వెరీ నడపండి",
+    "suggestedLabel": "సూచించిన ప్రశ్నలు:",
+    "samples": {
+      "topLanguages": "మాట్లాడేవారి సంఖ్య ప్రకారం టాప్ 7 భాషలను చూపించు",
+      "indiaPopulation": "భారతదేశ జనాభాను చూపించు",
+      "topCountries": "అత్యధిక జనాభా ఉన్న టాప్ 10 దేశాలను చూపించు",
+      "maharashtraLanguages": "మహారాష్ట్రలో ఏ భాషలు మాట్లాడతారు?",
+      "bhojpuriSpeakers": "భోజ్‌పురి ఎంతమంది మాట్లాడతారు?"
+    }
+  },
+  "loading": {
+    "title": "ఉద్దేశాన్ని విశ్లేషిస్తోంది & ClickHouse లో శోధిస్తోంది ...",
+    "subtitle": "Llama 3.2 అంశాలను సేకరించి పారామీటరైజ్డ్ SQL ని అమలు చేస్తోంది"
+  },
+  "meta": {
+    "domain": "రంగం",
+    "domainPopulation": "ప్రపంచ జనాభా",
+    "domainLanguages": "భారతీయ భాషలు",
+    "region": "ప్రాంతం",
+    "extractedEntity": "గుర్తించిన అంశం",
+    "year": "సంవత్సరం"
+  },
+  "kpi": {
+    "totalCohortVolume": "మొత్తం సమూహ పరిమాణం",
+    "sumAcrossRows": "వచ్చిన వరుసల మొత్తం",
+    "combinedPopulation": "సమ్మిళిత జనాభా",
+    "combinedSpeakers": "సమ్మిళిత మాట్లాడేవారు",
+    "totalSuffix": "మొత్తం {{value}}",
+    "topRankedLeader": "అగ్ర స్థానం",
+    "mostPopulated": "అత్యధిక జనాభా",
+    "topLanguage": "ప్రధాన భాష",
+    "cohortAverage": "సమూహ సగటు",
+    "meanPerRecord": "ప్రతి రికార్డు సగటు",
+    "perEntrySuffix": "ప్రతి నమోదుకు {{value}}",
+    "datasetEngine": "డేటాసెట్ & ఇంజిన్",
+    "clickhouseColumnar": "ClickHouse కాలమ్నార్",
+    "worldBank2025": "ప్రపంచ బ్యాంకు 2025",
+    "census2011": "జనాభా లెక్కలు 2011",
+    "recordsRetrieved_one": "{{count}} రికార్డు లభించింది",
+    "recordsRetrieved_other": "{{count}} రికార్డులు లభించాయి"
+  },
+  "hero": {
+    "badge": "నేరుగా సరిపోలిక",
+    "verifiedMetric": "ధృవీకరించబడిన గణాంకం",
+    "nationalPopulationTitle": "{{country}} — జాతీయ జనాభా",
+    "totalSpeakersTitle": "{{language}} — మొత్తం మాట్లాడేవారు ({{area}})",
+    "worldBankSubtitle": "ప్రపంచ బ్యాంకు జనాభా డేటాసెట్ ({{year}})",
+    "censusSubtitle": "భారత జనాభా లెక్కల భాషా డేటాసెట్ ({{year}})"
+  },
+  "charts": {
+    "rankingBreakdown": "ర్యాంకింగ్ వివరణ",
+    "absoluteVolume": "ఖచ్చితమైన పరిమాణ పోలిక",
+    "horizontalBar": "అడ్డు బార్",
+    "columnBar": "నిలువు బార్",
+    "proportionalDistribution": "అనుపాత పంపిణీ",
+    "shareWithinCohort": "వచ్చిన సమూహంలో వాటా (%)",
+    "topCountriesTitle": "జనాభా ప్రకారం టాప్ {{count}} దేశాలు",
+    "topLanguagesTitle": "టాప్ {{count}} భాషలు — {{area}}",
+    "worldBankSubtitle": "ప్రపంచ బ్యాంకు 2025 అంచనాలు (సార్వభౌమ దేశాలు)",
+    "censusSubtitle": "భారతీయ జనాభా లెక్కలు 2011 మాతృభాష మాట్లాడేవారి సంఖ్య",
+    "populationLabel": "జనాభా",
+    "speakersLabel": "మాట్లాడేవారు"
+  },
+  "table": {
+    "detailedRecords": "వివరమైన రికార్డులు",
+    "filterPlaceholder": "వరుసలను ఫిల్టర్ చేయండి...",
+    "exportCsv": "CSV",
+    "rowCount": "{{total}} లో {{filtered}}",
+    "headers": {
+      "rank": "ర్యాంక్",
+      "country": "దేశం",
+      "population2025": "జనాభా (2025)",
+      "language": "భాష / మాతృభాష",
+      "speakers2011": "మాట్లాడేవారి సంఖ్య (2011)",
+      "cohortShare": "సమూహ వాటా"
+    }
+  },
+  "messages": {
+    "noRecords": "ఆ అంశానికి ClickHouse లో సరిపోలే రికార్డులు ఏవీ కనుగొనబడలేదు.",
+    "requestFailed": "అభ్యర్థన విఫలమైంది.",
+    "serverUnreachable": "FastAPI సర్వర్‌ను సంప్రదించలేకపోయాము.",
+    "unknownTopic": "దేశాల జనాభా మరియు భారతీయ భాషా గణాంకాలను అన్వేషించడంలో నేను మీకు సహాయపడగలను. ఏదైనా దేశం, జనాభా ర్యాంకింగ్, భారతీయ భాష లేదా రాష్ట్రం గురించి అడగండి.",
+    "emptyQuestion": "దయచేసి ఒక ప్రశ్నను నమోదు చేయండి",
+    "limitRange": "దయచేసి 1 నుండి 50 ఫలితాల మధ్య అభ్యర్థించండి",
+    "clarifyCountries": "మీరు అత్యధిక జనాభా ఉన్న దేశాలు, అత్యల్ప జనాభా ఉన్న దేశాలు, లేదా ఒక నిర్దిష్ట దేశం యొక్క జనాభాను చూడాలనుకుంటున్నారా?",
+    "clarifyLanguages": "మీరు భారతదేశంలో ఎక్కువగా మాట్లాడే భాషలను లేదా ఒక నిర్దిష్ట రాష్ట్రంలో మాట్లాడే భాషలను చూడాలనుకుంటున్నారా?"
+  },
+  "entities": {
+    "languages": {
+      "HINDI": "హిందీ",
+      "BENGALI": "బెంగాలీ",
+      "MARATHI": "మరాఠీ",
+      "TELUGU": "తెలుగు",
+      "TAMIL": "తమిళం",
+      "GUJARATI": "గుజరాతీ",
+      "URDU": "ఉర్దూ",
+      "KANNADA": "కన్నడ",
+      "ODIA": "ఒడియా",
+      "MALAYALAM": "మలయాళం",
+      "PUNJABI": "పంజాబీ",
+      "ASSAMESE": "అస్సామీ",
+      "MAITHILI": "మైథిలి",
+      "SANTALI": "సంతాలి",
+      "KASHMIRI": "కాశ్మీరీ",
+      "NEPALI": "నేపాలీ",
+      "SINDHI": "సింధీ",
+      "KONKANI": "కొంకణి",
+      "DOGRI": "డోగ్రీ",
+      "MANIPURI": "మణిపురి",
+      "BODO": "బోడో",
+      "SANSKRIT": "సంస్కృతం",
+      "BHOJPURI": "భోజ్‌పురి"
+    },
+    "areas": {
+      "INDIA": "భారతదేశం",
+      "MAHARASHTRA": "మహారాష్ట్ర",
+      "UTTAR PRADESH": "ఉత్తరప్రదేశ్",
+      "BIHAR": "బీహార్",
+      "WEST BENGAL": "పశ్చిమ బెంగాల్",
+      "TAMIL NADU": "తమిళనాడు",
+      "KARNATAKA": "కర్ణాటక",
+      "GUJARAT": "గుజరాత్",
+      "RAJASTHAN": "రాజస్థాన్",
+      "ANDHRA PRADESH": "ఆంధ్రప్రదేశ్",
+      "MADHYA PRADESH": "మధ్యప్రదేశ్",
+      "KERALA": "కేరళ",
+      "ODISHA": "ఒడిశా",
+      "ASSAM": "అస్సాం",
+      "PUNJAB": "పంజాబ్",
+      "DELHI": "ఢిల్లీ"
+    },
+    "countries": {
+      "INDIA": "భారతదేశం",
+      "CHINA": "చైనా",
+      "UNITED STATES": "అమెరికా",
+      "INDONESIA": "ఇండోనేషియా",
+      "PAKISTAN": "పాకిస్తాన్",
+      "NIGERIA": "నైజీరియా",
+      "BRAZIL": "బ్రెజిల్",
+      "BANGLADESH": "బంగ్లాదేశ్",
+      "RUSSIAN FEDERATION": "రష్యా",
+      "RUSSIA": "రష్యా",
+      "MEXICO": "మెక్సికో",
+      "JAPAN": "జపాన్",
+      "ETHIOPIA": "ఇథియోపియా",
+      "PHILIPPINES": "ఫిలిప్పీన్స్",
+      "EGYPT": "ఈజిప్ట్",
+      "VIETNAM": "వియత్నాం"
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "app": {
+    "title": "TerraStats AI — জনসংখ্যা ও ভাষা বিশ্লেষণ",
+    "brand": "TerraStats AI",
+    "subtitle": "জনসংখ্যা ও ভাষা বুদ্ধিমত্তা প্ল্যাটফর্ম"
+  },
+  "nav": {
+    "indiaLanguages": "ভারতের ভাষা",
+    "worldPopulation": "বিশ্ব জনসংখ্যা",
+    "selectLanguage": "ভাষা নির্বাচন করুন"
+  },
+  "search": {
+    "recent": "সাম্প্রতিক:",
+    "placeholder": "যেমন, ভারতের শীর্ষ ৮টি ভাষা দেখান, ভারতের জনসংখ্যা, বা মহারাষ্ট্রে কথিত ভাষা...",
+    "runQuery": "অনুসন্ধান চালান",
+    "suggestedLabel": "প্রস্তাবিত প্রশ্ন:",
+    "samples": {
+      "topLanguages": "বক্তার সংখ্যা অনুযায়ী শীর্ষ ৭টি ভাষা দেখান",
+      "indiaPopulation": "ভারতের জনসংখ্যা দেখান",
+      "topCountries": "সর্বাধিক জনসংখ্যার শীর্ষ ১০টি দেশ দেখান",
+      "maharashtraLanguages": "মহারাষ্ট্রে কোন কোন ভাষা বলা হয়?",
+      "bhojpuriSpeakers": "ভোজপুরি কতজন মানুষ বলে?"
+    }
+  },
+  "loading": {
+    "title": "উদ্দেশ্য বিশ্লেষণ এবং ClickHouse-এ অনুসন্ধান করা হচ্ছে ...",
+    "subtitle": "Llama 3.2 সত্তা চিহ্নিত করছে এবং প্যারামিটারযুক্ত SQL চালাচ্ছে"
+  },
+  "meta": {
+    "domain": "ক্ষেত্র",
+    "domainPopulation": "বিশ্ব জনসংখ্যা",
+    "domainLanguages": "ভারতীয় ভাষা",
+    "region": "অঞ্চল",
+    "extractedEntity": "চিহ্নিত সত্তা",
+    "year": "বছর"
+  },
+  "kpi": {
+    "totalCohortVolume": "মোট সমষ্টি পরিমাণ",
+    "sumAcrossRows": "প্রাপ্ত সারিসমূহের যোগফল",
+    "combinedPopulation": "সম্মিলিত জনসংখ্যা",
+    "combinedSpeakers": "সম্মিলিত বক্তা",
+    "totalSuffix": "মোট {{value}}",
+    "topRankedLeader": "শীর্ষ স্থান",
+    "mostPopulated": "সর্বাধিক জনবহুল",
+    "topLanguage": "শীর্ষ ভাষা",
+    "cohortAverage": "সমষ্টি গড়",
+    "meanPerRecord": "প্রতি রেকর্ডে গড়",
+    "perEntrySuffix": "প্রতি এন্ট্রিতে {{value}}",
+    "datasetEngine": "ডেটাসেট ও ইঞ্জিন",
+    "clickhouseColumnar": "ClickHouse কলামার",
+    "worldBank2025": "বিশ্বব্যাংক ২০২৫",
+    "census2011": "আদমশুমারি ২০১১",
+    "recordsRetrieved_one": "{{count}}টি রেকর্ড পাওয়া গেছে",
+    "recordsRetrieved_other": "{{count}}টি রেকর্ড পাওয়া গেছে"
+  },
+  "hero": {
+    "badge": "সরাসরি মিল",
+    "verifiedMetric": "যাচাইকৃত পরিসংখ্যান",
+    "nationalPopulationTitle": "{{country}} — জাতীয় জনসংখ্যা",
+    "totalSpeakersTitle": "{{language}} — মোট বক্তা ({{area}})",
+    "worldBankSubtitle": "বিশ্বব্যাংক জনতাত্ত্বিক ডেটাসেট ({{year}})",
+    "censusSubtitle": "ভারতের আদমশুমারি ভাষাগত ডেটাসেট ({{year}})"
+  },
+  "charts": {
+    "rankingBreakdown": "র‍্যাঙ্কিং বিভাজন",
+    "absoluteVolume": "প্রকৃত পরিমাণের তুলনা",
+    "horizontalBar": "অনুভূমিক বার",
+    "columnBar": "কলাম বার",
+    "proportionalDistribution": "আনুপাতিক বণ্টন",
+    "shareWithinCohort": "প্রাপ্ত সমষ্টির মধ্যে অংশ (%)",
+    "topCountriesTitle": "জনসংখ্যা অনুযায়ী শীর্ষ {{count}}টি দেশ",
+    "topLanguagesTitle": "শীর্ষ {{count}}টি ভাষা — {{area}}",
+    "worldBankSubtitle": "বিশ্বব্যাংক ২০২৫ অনুমান (সার্বভৌম রাষ্ট্র)",
+    "censusSubtitle": "ভারতীয় আদমশুমারি ২০১১ মাতৃভাষা বক্তার সংখ্যা",
+    "populationLabel": "জনসংখ্যা",
+    "speakersLabel": "বক্তা"
+  },
+  "table": {
+    "detailedRecords": "বিস্তারিত রেকর্ড",
+    "filterPlaceholder": "সারি ফিল্টার করুন...",
+    "exportCsv": "CSV",
+    "rowCount": "{{total}}টির মধ্যে {{filtered}}টি",
+    "headers": {
+      "rank": "র‍্যাঙ্ক",
+      "country": "দেশ",
+      "population2025": "জনসংখ্যা (২০২৫)",
+      "language": "ভাষা / মাতৃভাষা",
+      "speakers2011": "বক্তার সংখ্যা (২০১১)",
+      "cohortShare": "সমষ্টি অংশ"
+    }
+  },
+  "messages": {
+    "noRecords": "এই সত্তার জন্য ClickHouse-এ কোনো মিল থাকা রেকর্ড পাওয়া যায়নি।",
+    "requestFailed": "অনুরোধ ব্যর্থ হয়েছে।",
+    "serverUnreachable": "FastAPI সার্ভারের সাথে সংযোগ করা যায়নি।",
+    "unknownTopic": "আমি আপনাকে দেশের জনসংখ্যা এবং ভারতীয় ভাষার পরিসংখ্যান অন্বেষণ করতে সাহায্য করতে পারি। কোনো দেশ, জনসংখ্যার র‍্যাঙ্কিং, ভারতীয় ভাষা বা রাজ্য সম্পর্কে জিজ্ঞাসা করুন।",
+    "emptyQuestion": "অনুগ্রহ করে একটি প্রশ্ন লিখুন",
+    "limitRange": "অনুগ্রহ করে ১ থেকে ৫০টি ফলাফলের মধ্যে অনুরোধ করুন",
+    "clarifyCountries": "আপনি কি সর্বাধিক জনবহুল দেশ, সর্বনিম্ন জনবহুল দেশ, নাকি কোনো নির্দিষ্ট দেশের জনসংখ্যা দেখতে চান?",
+    "clarifyLanguages": "আপনি কি ভারতের সর্বাধিক কথিত ভাষাগুলো দেখতে চান নাকি কোনো নির্দিষ্ট রাজ্যে কথিত ভাষাগুলো?"
+  },
+  "entities": {
+    "languages": {
+      "HINDI": "হিন্দি",
+      "BENGALI": "বাংলা",
+      "MARATHI": "মারাঠি",
+      "TELUGU": "তেলুগু",
+      "TAMIL": "তামিল",
+      "GUJARATI": "গুজরাটি",
+      "URDU": "উর্দু",
+      "KANNADA": "কন্নড়",
+      "ODIA": "ওড়িয়া",
+      "MALAYALAM": "মালয়ালম",
+      "PUNJABI": "পাঞ্জাবি",
+      "ASSAMESE": "অসমীয়া",
+      "MAITHILI": "মৈথিলী",
+      "SANTALI": "সাঁওতালি",
+      "KASHMIRI": "কাশ্মীরি",
+      "NEPALI": "নেপালি",
+      "SINDHI": "সিন্ধি",
+      "KONKANI": "কোঙ্কণি",
+      "DOGRI": "ডোগরি",
+      "MANIPURI": "মণিপুরী",
+      "BODO": "বোড়ো",
+      "SANSKRIT": "সংস্কৃত",
+      "BHOJPURI": "ভোজপুরি"
+    },
+    "areas": {
+      "INDIA": "ভারত",
+      "MAHARASHTRA": "মহারাষ্ট্র",
+      "UTTAR PRADESH": "উত্তরপ্রদেশ",
+      "BIHAR": "বিহার",
+      "WEST BENGAL": "পশ্চিমবঙ্গ",
+      "TAMIL NADU": "তামিলনাড়ু",
+      "KARNATAKA": "কর্ণাটক",
+      "GUJARAT": "গুজরাট",
+      "RAJASTHAN": "রাজস্থান",
+      "ANDHRA PRADESH": "অন্ধ্রপ্রদেশ",
+      "MADHYA PRADESH": "মধ্যপ্রদেশ",
+      "KERALA": "কেরালা",
+      "ODISHA": "ওড়িশা",
+      "ASSAM": "আসাম",
+      "PUNJAB": "পাঞ্জাব",
+      "DELHI": "দিল্লি"
+    },
+    "countries": {
+      "INDIA": "ভারত",
+      "CHINA": "চীন",
+      "UNITED STATES": "যুক্তরাষ্ট্র",
+      "INDONESIA": "ইন্দোনেশিয়া",
+      "PAKISTAN": "পাকিস্তান",
+      "NIGERIA": "নাইজেরিয়া",
+      "BRAZIL": "ব্রাজিল",
+      "BANGLADESH": "বাংলাদেশ",
+      "RUSSIAN FEDERATION": "রাশিয়া",
+      "RUSSIA": "রাশিয়া",
+      "MEXICO": "মেক্সিকো",
+      "JAPAN": "জাপান",
+      "ETHIOPIA": "ইথিওপিয়া",
+      "PHILIPPINES": "ফিলিপাইন",
+      "EGYPT": "মিশর",
+      "VIETNAM": "ভিয়েতনাম"
+    }
+  }
+}

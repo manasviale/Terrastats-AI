@@ -1,0 +1,165 @@
+{
+  "app": {
+    "title": "TerraStats AI — जनसङ्ख्या भाषा च विश्लेषणम्",
+    "brand": "TerraStats AI",
+    "subtitle": "जनसङ्ख्या भाषा च बुद्धिमत्तामञ्चः"
+  },
+  "nav": {
+    "indiaLanguages": "भारतीयभाषाः",
+    "worldPopulation": "विश्वजनसङ्ख्या",
+    "selectLanguage": "भाषां चिनोतु"
+  },
+  "search": {
+    "recent": "सद्यः:",
+    "placeholder": "यथा, भारतस्य शीर्ष-८ भाषाः दर्शयतु, भारतस्य जनसङ्ख्या, अथवा महाराष्ट्रायां भाषिताः भाषाः...",
+    "runQuery": "पृच्छां चालयतु",
+    "suggestedLabel": "परामृष्टाः प्रश्नाः:",
+    "samples": {
+      "topLanguages": "वक्तृसङ्ख्यानुसारं शीर्ष-७ भाषाः दर्शयतु",
+      "indiaPopulation": "भारतस्य जनसङ्ख्यां दर्शयतु",
+      "topCountries": "सर्वाधिकजनसङ्ख्यायुक्तान् शीर्ष-१० देशान् दर्शयतु",
+      "maharashtraLanguages": "महाराष्ट्रायां काः भाषाः भाष्यन्ते?",
+      "bhojpuriSpeakers": "भोजपुरीं कति जनाः भाषन्ते?"
+    }
+  },
+  "loading": {
+    "title": "आशयविश्लेषणं ClickHouse मध्ये अन्वेषणं च प्रचलति ...",
+    "subtitle": "Llama 3.2 तत्त्वानि निष्कासयति पैरामीटरयुक्तं SQL च चालयति"
+  },
+  "meta": {
+    "domain": "क्षेत्रम्",
+    "domainPopulation": "विश्वजनसङ्ख्या",
+    "domainLanguages": "भारतीयभाषाः",
+    "region": "प्रदेशः",
+    "extractedEntity": "अभिज्ञाततत्त्वम्",
+    "year": "वर्षम्"
+  },
+  "kpi": {
+    "totalCohortVolume": "समग्रसमूहपरिमाणम्",
+    "sumAcrossRows": "प्राप्तपङ्क्तीनां योगः",
+    "combinedPopulation": "संयुक्तजनसङ्ख्या",
+    "combinedSpeakers": "संयुक्तवक्तारः",
+    "totalSuffix": "समग्रं {{value}}",
+    "topRankedLeader": "शीर्षस्थानम्",
+    "mostPopulated": "सर्वाधिकजनसङ्ख्या",
+    "topLanguage": "प्रमुखभाषा",
+    "cohortAverage": "समूहमाध्यम्",
+    "meanPerRecord": "प्रति-अभिलेखं माध्यम्",
+    "perEntrySuffix": "प्रतिप्रविष्टि {{value}}",
+    "datasetEngine": "दत्तांशसङ्ग्रहः यन्त्रं च",
+    "clickhouseColumnar": "ClickHouse स्तम्भीयम्",
+    "worldBank2025": "विश्ववित्तकोषः २०२५",
+    "census2011": "जनगणना २०११",
+    "recordsRetrieved_one": "{{count}} अभिलेखः प्राप्तः",
+    "recordsRetrieved_other": "{{count}} अभिलेखाः प्राप्ताः"
+  },
+  "hero": {
+    "badge": "प्रत्यक्षसाम्यम्",
+    "verifiedMetric": "सत्यापितपरिमाणम्",
+    "nationalPopulationTitle": "{{country}} — राष्ट्रियजनसङ्ख्या",
+    "totalSpeakersTitle": "{{language}} — समग्रवक्तारः ({{area}})",
+    "worldBankSubtitle": "विश्ववित्तकोषः जनसाङ्ख्यिकीयदत्तांशः ({{year}})",
+    "censusSubtitle": "भारतजनगणना भाषिकदत्तांशः ({{year}})"
+  },
+  "charts": {
+    "rankingBreakdown": "क्रमविवरणम्",
+    "absoluteVolume": "वास्तविकपरिमाणतुलना",
+    "horizontalBar": "क्षैतिजस्तम्भः",
+    "columnBar": "ऊर्ध्वस्तम्भः",
+    "proportionalDistribution": "आनुपातिकवितरणम्",
+    "shareWithinCohort": "प्राप्तसमूहे अंशः (%)",
+    "topCountriesTitle": "जनसङ्ख्यानुसारं शीर्ष-{{count}} देशाः",
+    "topLanguagesTitle": "शीर्ष-{{count}} भाषाः — {{area}}",
+    "worldBankSubtitle": "विश्ववित्तकोषः २०२५ अनुमानम् (सार्वभौमराष्ट्राणि)",
+    "censusSubtitle": "भारतीयजनगणना २०११ मातृभाषावक्तृसङ्ख्या",
+    "populationLabel": "जनसङ्ख्या",
+    "speakersLabel": "वक्तारः"
+  },
+  "table": {
+    "detailedRecords": "विस्तृताः अभिलेखाः",
+    "filterPlaceholder": "पङ्क्तीः छानयतु...",
+    "exportCsv": "CSV",
+    "rowCount": "{{total}} मध्ये {{filtered}}",
+    "headers": {
+      "rank": "क्रमः",
+      "country": "देशः",
+      "population2025": "जनसङ्ख्या (२०२५)",
+      "language": "भाषा / मातृभाषा",
+      "speakers2011": "वक्तृसङ्ख्या (२०११)",
+      "cohortShare": "समूहांशः"
+    }
+  },
+  "messages": {
+    "noRecords": "तस्य तत्त्वस्य कृते ClickHouse मध्ये कोऽपि अनुरूपः अभिलेखः न प्राप्तः।",
+    "requestFailed": "प्रार्थना विफला अभवत्।",
+    "serverUnreachable": "FastAPI सर्वरेण सह सम्पर्कः न जातः।",
+    "unknownTopic": "अहं भवते देशानां जनसङ्ख्यां भारतीयभाषाणां च सङ्ख्याम् अन्वेष्टुं साहाय्यं कर्तुं शक्नोमि। कस्यचित् देशस्य, जनसङ्ख्याक्रमस्य, भारतीयभाषायाः वा राज्यस्य विषये पृच्छतु।",
+    "emptyQuestion": "कृपया एकं प्रश्नं लिखतु",
+    "limitRange": "कृपया १ तः ५० फलानां मध्ये प्रार्थयतु",
+    "clarifyCountries": "किं भवान् सर्वाधिकजनसङ्ख्यायुक्तान् देशान्, न्यूनतमजनसङ्ख्यायुक्तान् देशान्, अथवा कस्यचित् विशिष्टदेशस्य जनसङ्ख्यां द्रष्टुम् इच्छति?",
+    "clarifyLanguages": "किं भवान् भारते सर्वाधिकभाषिताः भाषाः अथवा कस्मिंश्चित् विशिष्टराज्ये भाषिताः भाषाः द्रष्टुम् इच्छति?"
+  },
+  "entities": {
+    "languages": {
+      "HINDI": "हिन्दी",
+      "BENGALI": "बंगाली",
+      "MARATHI": "मराठी",
+      "TELUGU": "तेलुगु",
+      "TAMIL": "तमिल",
+      "GUJARATI": "गुजराती",
+      "URDU": "उर्दू",
+      "KANNADA": "कन्नड़",
+      "ODIA": "ओड़िया",
+      "MALAYALAM": "मलयालम",
+      "PUNJABI": "पंजाबी",
+      "ASSAMESE": "असमिया",
+      "MAITHILI": "मैथिली",
+      "SANTALI": "संताली",
+      "KASHMIRI": "कश्मीरी",
+      "NEPALI": "नेपाली",
+      "SINDHI": "सिंधी",
+      "KONKANI": "कोंकणी",
+      "DOGRI": "डोगरी",
+      "MANIPURI": "मणिपुरी",
+      "BODO": "बोडो",
+      "SANSKRIT": "संस्कृत",
+      "BHOJPURI": "भोजपुरी"
+    },
+    "areas": {
+      "INDIA": "भारत",
+      "MAHARASHTRA": "महाराष्ट्र",
+      "UTTAR PRADESH": "उत्तर प्रदेश",
+      "BIHAR": "बिहार",
+      "WEST BENGAL": "पश्चिम बंगाल",
+      "TAMIL NADU": "तमिलनाडु",
+      "KARNATAKA": "कर्नाटक",
+      "GUJARAT": "गुजरात",
+      "RAJASTHAN": "राजस्थान",
+      "ANDHRA PRADESH": "आंध्र प्रदेश",
+      "MADHYA PRADESH": "मध्य प्रदेश",
+      "KERALA": "केरल",
+      "ODISHA": "ओडिशा",
+      "ASSAM": "असम",
+      "PUNJAB": "पंजाब",
+      "DELHI": "दिल्ली"
+    },
+    "countries": {
+      "INDIA": "भारत",
+      "CHINA": "चीन",
+      "UNITED STATES": "संयुक्त राज्य अमेरिका",
+      "INDONESIA": "इंडोनेशिया",
+      "PAKISTAN": "पाकिस्तान",
+      "NIGERIA": "नाइजीरिया",
+      "BRAZIL": "ब्राज़ील",
+      "BANGLADESH": "बांग्लादेश",
+      "RUSSIAN FEDERATION": "रूस",
+      "RUSSIA": "रूस",
+      "MEXICO": "मेक्सिको",
+      "JAPAN": "जापान",
+      "ETHIOPIA": "इथियोपिया",
+      "PHILIPPINES": "फिलीपींस",
+      "EGYPT": "मिस्र",
+      "VIETNAM": "वियतनाम"
+    }
+  }
+}

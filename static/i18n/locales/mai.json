@@ -1,0 +1,165 @@
+{
+  "app": {
+    "title": "TerraStats AI — जनसंख्या आ भाषा विश्लेषण",
+    "brand": "TerraStats AI",
+    "subtitle": "जनसंख्या आ भाषा बुद्धिमत्ता मंच"
+  },
+  "nav": {
+    "indiaLanguages": "भारतक भाषा सभ",
+    "worldPopulation": "विश्व जनसंख्या",
+    "selectLanguage": "भाषा चुनू"
+  },
+  "search": {
+    "recent": "हालक:",
+    "placeholder": "जेना, भारतक शीर्ष 8 भाषा देखाउ, भारतक जनसंख्या, वा महाराष्ट्र मे बाजल जाए वाला भाषा...",
+    "runQuery": "क्वेरी चलाउ",
+    "suggestedLabel": "सुझाएल प्रश्न:",
+    "samples": {
+      "topLanguages": "बाजनिहारक अनुसार शीर्ष 7 भाषा देखाउ",
+      "indiaPopulation": "भारतक जनसंख्या देखाउ",
+      "topCountries": "सब सँ बेसी जनसंख्या वाला शीर्ष 10 देश देखाउ",
+      "maharashtraLanguages": "महाराष्ट्र मे कोन-कोन भाषा बाजल जाइत अछि?",
+      "bhojpuriSpeakers": "भोजपुरी कतेक लोक बजैत छथि?"
+    }
+  },
+  "loading": {
+    "title": "आशय केर विश्लेषण आ ClickHouse मे खोज भ रहल अछि ...",
+    "subtitle": "Llama 3.2 इकाई निकालि रहल अछि आ पैरामीटरीकृत SQL चला रहल अछि"
+  },
+  "meta": {
+    "domain": "क्षेत्र",
+    "domainPopulation": "वैश्विक जनसंख्या",
+    "domainLanguages": "भारतीय भाषा सभ",
+    "region": "इलाका",
+    "extractedEntity": "चिन्हित इकाई",
+    "year": "वर्ष"
+  },
+  "kpi": {
+    "totalCohortVolume": "कुल समूह मात्रा",
+    "sumAcrossRows": "प्राप्त पाँतीक जोड़",
+    "combinedPopulation": "संयुक्त जनसंख्या",
+    "combinedSpeakers": "संयुक्त बाजनिहार",
+    "totalSuffix": "कुल {{value}}",
+    "topRankedLeader": "शीर्ष स्थान",
+    "mostPopulated": "सब सँ बेसी जनसंख्या",
+    "topLanguage": "शीर्ष भाषा",
+    "cohortAverage": "समूह औसत",
+    "meanPerRecord": "प्रति रिकॉर्ड औसत",
+    "perEntrySuffix": "प्रति प्रविष्टि {{value}}",
+    "datasetEngine": "डेटासेट आ इंजन",
+    "clickhouseColumnar": "ClickHouse कॉलमनर",
+    "worldBank2025": "विश्व बैंक 2025",
+    "census2011": "जनगणना 2011",
+    "recordsRetrieved_one": "{{count}} रिकॉर्ड भेटल",
+    "recordsRetrieved_other": "{{count}} रिकॉर्ड भेटल"
+  },
+  "hero": {
+    "badge": "सीधा मिलान",
+    "verifiedMetric": "सत्यापित आंकड़ा",
+    "nationalPopulationTitle": "{{country}} — राष्ट्रीय जनसंख्या",
+    "totalSpeakersTitle": "{{language}} — कुल बाजनिहार ({{area}})",
+    "worldBankSubtitle": "विश्व बैंक जनसांख्यिकीय डेटासेट ({{year}})",
+    "censusSubtitle": "भारतक जनगणना भाषाई डेटासेट ({{year}})"
+  },
+  "charts": {
+    "rankingBreakdown": "रैंकिंग विवरण",
+    "absoluteVolume": "वास्तविक मात्राक तुलना",
+    "horizontalBar": "क्षैतिज बार",
+    "columnBar": "स्तंभ बार",
+    "proportionalDistribution": "आनुपातिक वितरण",
+    "shareWithinCohort": "प्राप्त समूह मे हिस्सा (%)",
+    "topCountriesTitle": "जनसंख्या केर अनुसार शीर्ष {{count}} देश",
+    "topLanguagesTitle": "शीर्ष {{count}} भाषा — {{area}}",
+    "worldBankSubtitle": "विश्व बैंक 2025 अनुमान (संप्रभु राष्ट्र)",
+    "censusSubtitle": "भारतीय जनगणना 2011 मातृभाषा बाजनिहारक संख्या",
+    "populationLabel": "जनसंख्या",
+    "speakersLabel": "बाजनिहार"
+  },
+  "table": {
+    "detailedRecords": "विस्तृत रिकॉर्ड",
+    "filterPlaceholder": "पाँती फिल्टर करू...",
+    "exportCsv": "CSV",
+    "rowCount": "{{total}} मे सँ {{filtered}}",
+    "headers": {
+      "rank": "रैंक",
+      "country": "देश",
+      "population2025": "जनसंख्या (2025)",
+      "language": "भाषा / मातृभाषा",
+      "speakers2011": "बाजनिहार संख्या (2011)",
+      "cohortShare": "समूह हिस्सा"
+    }
+  },
+  "messages": {
+    "noRecords": "ओहि इकाईक लेल ClickHouse मे कोनो मिलैत रिकॉर्ड नहि भेटल।",
+    "requestFailed": "अनुरोध विफल भेल।",
+    "serverUnreachable": "FastAPI सर्वर सँ संपर्क नहि भ सकल।",
+    "unknownTopic": "हम अहाँ केँ देशक जनसंख्या आ भारतीय भाषाक आंकड़ा खोजबा मे मदद क सकैत छी। कोनो देश, जनसंख्या रैंकिंग, भारतीय भाषा वा राज्यक विषय मे पुछबाक प्रयास करू।",
+    "emptyQuestion": "कृपया एकटा प्रश्न लिखू",
+    "limitRange": "कृपया 1 सँ 50 परिणामक बीच अनुरोध करू",
+    "clarifyCountries": "की अहाँ सब सँ बेसी जनसंख्या वाला देश, सब सँ कम जनसंख्या वाला देश, वा कोनो विशिष्ट देशक जनसंख्या देखए चाहैत छी?",
+    "clarifyLanguages": "की अहाँ भारत मे सब सँ बेसी बाजल जाए वाला भाषा वा कोनो विशिष्ट राज्य मे बाजल जाए वाला भाषा देखए चाहैत छी?"
+  },
+  "entities": {
+    "languages": {
+      "HINDI": "हिन्दी",
+      "BENGALI": "बंगाली",
+      "MARATHI": "मराठी",
+      "TELUGU": "तेलुगु",
+      "TAMIL": "तमिल",
+      "GUJARATI": "गुजराती",
+      "URDU": "उर्दू",
+      "KANNADA": "कन्नड़",
+      "ODIA": "ओड़िया",
+      "MALAYALAM": "मलयालम",
+      "PUNJABI": "पंजाबी",
+      "ASSAMESE": "असमिया",
+      "MAITHILI": "मैथिली",
+      "SANTALI": "संताली",
+      "KASHMIRI": "कश्मीरी",
+      "NEPALI": "नेपाली",
+      "SINDHI": "सिंधी",
+      "KONKANI": "कोंकणी",
+      "DOGRI": "डोगरी",
+      "MANIPURI": "मणिपुरी",
+      "BODO": "बोडो",
+      "SANSKRIT": "संस्कृत",
+      "BHOJPURI": "भोजपुरी"
+    },
+    "areas": {
+      "INDIA": "भारत",
+      "MAHARASHTRA": "महाराष्ट्र",
+      "UTTAR PRADESH": "उत्तर प्रदेश",
+      "BIHAR": "बिहार",
+      "WEST BENGAL": "पश्चिम बंगाल",
+      "TAMIL NADU": "तमिलनाडु",
+      "KARNATAKA": "कर्नाटक",
+      "GUJARAT": "गुजरात",
+      "RAJASTHAN": "राजस्थान",
+      "ANDHRA PRADESH": "आंध्र प्रदेश",
+      "MADHYA PRADESH": "मध्य प्रदेश",
+      "KERALA": "केरल",
+      "ODISHA": "ओडिशा",
+      "ASSAM": "असम",
+      "PUNJAB": "पंजाब",
+      "DELHI": "दिल्ली"
+    },
+    "countries": {
+      "INDIA": "भारत",
+      "CHINA": "चीन",
+      "UNITED STATES": "संयुक्त राज्य अमेरिका",
+      "INDONESIA": "इंडोनेशिया",
+      "PAKISTAN": "पाकिस्तान",
+      "NIGERIA": "नाइजीरिया",
+      "BRAZIL": "ब्राज़ील",
+      "BANGLADESH": "बांग्लादेश",
+      "RUSSIAN FEDERATION": "रूस",
+      "RUSSIA": "रूस",
+      "MEXICO": "मेक्सिको",
+      "JAPAN": "जापान",
+      "ETHIOPIA": "इथियोपिया",
+      "PHILIPPINES": "फिलीपींस",
+      "EGYPT": "मिस्र",
+      "VIETNAM": "वियतनाम"
+    }
+  }
+}

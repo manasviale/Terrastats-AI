@@ -1,0 +1,97 @@
+{
+  "app": {
+    "title": "TerraStats AI — Intelligence Démographique et Linguistique",
+    "brand": "TerraStats AI",
+    "subtitle": "Plateforme d'intelligence démographique et linguistique"
+  },
+  "nav": {
+    "indiaLanguages": "Langues de l'Inde",
+    "worldPopulation": "Population mondiale",
+    "selectLanguage": "Choisir la langue"
+  },
+  "search": {
+    "recent": "Récents :",
+    "placeholder": "ex. : Afficher les 8 principales langues en Inde, Population de l'Inde ou Langues parlées au Maharashtra...",
+    "runQuery": "Exécuter",
+    "suggestedLabel": "Requêtes suggérées :",
+    "samples": {
+      "topLanguages": "Afficher les 7 principales langues par nombre de locuteurs",
+      "indiaPopulation": "Afficher la population de l'Inde",
+      "topCountries": "Afficher les 10 pays les plus peuplés",
+      "maharashtraLanguages": "Quelles langues sont parlées au Maharashtra ?",
+      "bhojpuriSpeakers": "Combien de personnes parlent bhojpuri ?"
+    }
+  },
+  "loading": {
+    "title": "Analyse de l'intention et interrogation de ClickHouse ...",
+    "subtitle": "Llama 3.2 extrait les entités et exécute une requête SQL paramétrée"
+  },
+  "meta": {
+    "domain": "Domaine",
+    "domainPopulation": "Population mondiale",
+    "domainLanguages": "Langues indiennes",
+    "region": "Région",
+    "extractedEntity": "Entité extraite",
+    "year": "Année"
+  },
+  "kpi": {
+    "totalCohortVolume": "Volume total de la cohorte",
+    "sumAcrossRows": "Somme des lignes retournées",
+    "combinedPopulation": "Population combinée",
+    "combinedSpeakers": "Locuteurs combinés",
+    "totalSuffix": "{{value}} au total",
+    "topRankedLeader": "Premier du classement",
+    "mostPopulated": "Plus peuplé",
+    "topLanguage": "Langue principale",
+    "cohortAverage": "Moyenne de la cohorte",
+    "meanPerRecord": "Moyenne par enregistrement",
+    "perEntrySuffix": "{{value}} par entrée",
+    "datasetEngine": "Jeu de données et moteur",
+    "clickhouseColumnar": "ClickHouse en colonnes",
+    "worldBank2025": "Banque mondiale 2025",
+    "census2011": "Recensement 2011",
+    "recordsRetrieved_one": "{{count}} enregistrement récupéré",
+    "recordsRetrieved_other": "{{count}} enregistrements récupérés"
+  },
+  "hero": {
+    "badge": "Correspondance directe",
+    "verifiedMetric": "Mesure vérifiée",
+    "nationalPopulationTitle": "{{country}} — Population nationale",
+    "totalSpeakersTitle": "{{language}} — Total des locuteurs ({{area}})",
+    "worldBankSubtitle": "Jeu de données démographiques de la Banque mondiale ({{year}})",
+    "censusSubtitle": "Jeu de données linguistiques du recensement de l'Inde ({{year}})"
+  },
+  "charts": {
+    "rankingBreakdown": "Répartition du classement",
+    "absoluteVolume": "Comparaison des volumes absolus",
+    "horizontalBar": "Barres horizontales",
+    "columnBar": "Colonnes",
+    "proportionalDistribution": "Distribution proportionnelle",
+    "shareWithinCohort": "Part dans la cohorte retournée (%)",
+    "topCountriesTitle": "Top {{count}} des pays par population",
+    "topLanguagesTitle": "Top {{count}} des langues — {{area}}",
+    "worldBankSubtitle": "Estimations 2025 de la Banque mondiale (États souverains)",
+    "censusSubtitle": "Nombre de locuteurs de langue maternelle (Recensement indien 2011)",
+    "populationLabel": "Population",
+    "speakersLabel": "Locuteurs"
+  },
+  "table": {
+    "detailedRecords": "Enregistrements détaillés",
+    "filterPlaceholder": "Filtrer les lignes...",
+    "exportCsv": "CSV",
+    "rowCount": "{{filtered}} sur {{total}}",
+    "headers": {
+      "rank": "Rang",
+      "country": "Pays",
+      "population2025": "Population (2025)",
+      "language": "Langue / Langue maternelle",
+      "speakers2011": "Nombre de locuteurs (2011)",
+      "cohortShare": "Part de la cohorte"
+    }
+  },
+  "messages": {
+    "noRecords": "Aucun enregistrement correspondant n'a été trouvé dans ClickHouse pour cette entité.",
+    "requestFailed": "Échec de la requête.",
+    "serverUnreachable": "Impossible de joindre le serveur FastAPI."
+  }
+}

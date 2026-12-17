@@ -1,0 +1,165 @@
+{
+  "app": {
+    "title": "TerraStats AI — વસ્તી અને ભાષા વિશ્લેષણ",
+    "brand": "TerraStats AI",
+    "subtitle": "વસ્તી અને ભાષા બુદ્ધિમત્તા પ્લેટફોર્મ"
+  },
+  "nav": {
+    "indiaLanguages": "ભારતની ભાષાઓ",
+    "worldPopulation": "વિશ્વ વસ્તી",
+    "selectLanguage": "ભાષા પસંદ કરો"
+  },
+  "search": {
+    "recent": "તાજેતરના:",
+    "placeholder": "દા.ત., ભારતની ટોચની 8 ભાષાઓ બતાવો, ભારતની વસ્તી, અથવા મહારાષ્ટ્રમાં બોલાતી ભાષાઓ...",
+    "runQuery": "ક્વેરી ચલાવો",
+    "suggestedLabel": "સૂચવેલા પ્રશ્નો:",
+    "samples": {
+      "topLanguages": "બોલનારાઓના આધારે ટોચની 7 ભાષાઓ બતાવો",
+      "indiaPopulation": "ભારતની વસ્તી બતાવો",
+      "topCountries": "સૌથી વધુ વસ્તી ધરાવતા ટોચના 10 દેશો બતાવો",
+      "maharashtraLanguages": "મહારાષ્ટ્રમાં કઈ ભાષાઓ બોલાય છે?",
+      "bhojpuriSpeakers": "ભોજપુરી કેટલા લોકો બોલે છે?"
+    }
+  },
+  "loading": {
+    "title": "હેતુનું વિશ્લેષણ અને ClickHouse ક્વેરી થઈ રહી છે ...",
+    "subtitle": "Llama 3.2 એકમો શોધી રહ્યું છે અને પેરામીટરાઇઝ્ડ SQL ચલાવી રહ્યું છે"
+  },
+  "meta": {
+    "domain": "ક્ષેત્ર",
+    "domainPopulation": "વૈશ્વિક વસ્તી",
+    "domainLanguages": "ભારતીય ભાષાઓ",
+    "region": "પ્રદેશ",
+    "extractedEntity": "ઓળખાયેલ એકમ",
+    "year": "વર્ષ"
+  },
+  "kpi": {
+    "totalCohortVolume": "કુલ સમૂહ જથ્થો",
+    "sumAcrossRows": "મળેલી પંક્તિઓનો સરવાળો",
+    "combinedPopulation": "સંયુક્ત વસ્તી",
+    "combinedSpeakers": "સંયુક્ત બોલનારા",
+    "totalSuffix": "કુલ {{value}}",
+    "topRankedLeader": "ટોચનું સ્થાન",
+    "mostPopulated": "સૌથી વધુ વસ્તી",
+    "topLanguage": "મુખ્ય ભાષા",
+    "cohortAverage": "સમૂહ સરેરાશ",
+    "meanPerRecord": "રેકોર્ડ દીઠ સરેરાશ",
+    "perEntrySuffix": "નોંધ દીઠ {{value}}",
+    "datasetEngine": "ડેટાસેટ અને એન્જિન",
+    "clickhouseColumnar": "ClickHouse કોલમનર",
+    "worldBank2025": "વિશ્વ બેંક 2025",
+    "census2011": "વસ્તી ગણતરી 2011",
+    "recordsRetrieved_one": "{{count}} રેકોર્ડ મળ્યો",
+    "recordsRetrieved_other": "{{count}} રેકોર્ડ્સ મળ્યા"
+  },
+  "hero": {
+    "badge": "સીધો મેળ",
+    "verifiedMetric": "ચકાસાયેલ આંકડો",
+    "nationalPopulationTitle": "{{country}} — રાષ્ટ્રીય વસ્તી",
+    "totalSpeakersTitle": "{{language}} — કુલ બોલનારા ({{area}})",
+    "worldBankSubtitle": "વિશ્વ બેંક વસ્તી વિષયક ડેટાસેટ ({{year}})",
+    "censusSubtitle": "ભારતની વસ્તી ગણતરી ભાષાકીય ડેટાસેટ ({{year}})"
+  },
+  "charts": {
+    "rankingBreakdown": "રેન્કિંગ વિભાજન",
+    "absoluteVolume": "વાસ્તવિક જથ્થાની સરખામણી",
+    "horizontalBar": "આડો બાર",
+    "columnBar": "ઊભો બાર",
+    "proportionalDistribution": "પ્રમાણસર વિતરણ",
+    "shareWithinCohort": "મળેલા સમૂહમાં હિસ્સો (%)",
+    "topCountriesTitle": "વસ્તી મુજબ ટોચના {{count}} દેશો",
+    "topLanguagesTitle": "ટોચની {{count}} ભાષાઓ — {{area}}",
+    "worldBankSubtitle": "વિશ્વ બેંક 2025 અંદાજ (સાર્વભૌમ રાષ્ટ્રો)",
+    "censusSubtitle": "ભારતીય વસ્તી ગણતરી 2011 માતૃભાષા બોલનારાઓની સંખ્યા",
+    "populationLabel": "વસ્તી",
+    "speakersLabel": "બોલનારા"
+  },
+  "table": {
+    "detailedRecords": "વિગતવાર રેકોર્ડ્સ",
+    "filterPlaceholder": "પંક્તિઓ ફિલ્ટર કરો...",
+    "exportCsv": "CSV",
+    "rowCount": "{{total}} માંથી {{filtered}}",
+    "headers": {
+      "rank": "ક્રમ",
+      "country": "દેશ",
+      "population2025": "વસ્તી (2025)",
+      "language": "ભાષા / માતૃભાષા",
+      "speakers2011": "બોલનારાની સંખ્યા (2011)",
+      "cohortShare": "સમૂહ હિસ્સો"
+    }
+  },
+  "messages": {
+    "noRecords": "તે એકમ માટે ClickHouse માં કોઈ મેળ ખાતો રેકોર્ડ મળ્યો નથી.",
+    "requestFailed": "વિનંતી નિષ્ફળ ગઈ.",
+    "serverUnreachable": "FastAPI સર્વર સુધી પહોંચી શકાયું નહીં.",
+    "unknownTopic": "હું તમને દેશની વસ્તી અને ભારતીય ભાષાના આંકડાઓ શોધવામાં મદદ કરી શકું છું. કોઈ દેશ, વસ્તી ક્રમ, ભારતીય ભાષા અથવા રાજ્ય વિશે પૂછવાનો પ્રયાસ કરો.",
+    "emptyQuestion": "કૃપા કરીને એક પ્રશ્ન દાખલ કરો",
+    "limitRange": "કૃપા કરીને 1 થી 50 પરિણામો વચ્ચે વિનંતી કરો",
+    "clarifyCountries": "શું તમે સૌથી વધુ વસ્તી ધરાવતા દેશો, સૌથી ઓછી વસ્તી ધરાવતા દેશો, કે કોઈ ચોક્કસ દેશની વસ્તી જોવા માંગો છો?",
+    "clarifyLanguages": "શું તમે ભારતમાં સૌથી વધુ બોલાતી ભાષાઓ જોવા માંગો છો કે કોઈ ચોક્કસ રાજ્યમાં બોલાતી ભાષાઓ?"
+  },
+  "entities": {
+    "languages": {
+      "HINDI": "હિન્દી",
+      "BENGALI": "બંગાળી",
+      "MARATHI": "મરાઠી",
+      "TELUGU": "તેલુગુ",
+      "TAMIL": "તમિલ",
+      "GUJARATI": "ગુજરાતી",
+      "URDU": "ઉર્દૂ",
+      "KANNADA": "કન્નડ",
+      "ODIA": "ઓડિયા",
+      "MALAYALAM": "મલયાલમ",
+      "PUNJABI": "પંજાબી",
+      "ASSAMESE": "આસામી",
+      "MAITHILI": "મૈથિલી",
+      "SANTALI": "સંતાલી",
+      "KASHMIRI": "કાશ્મીરી",
+      "NEPALI": "નેપાળી",
+      "SINDHI": "સિંધી",
+      "KONKANI": "કોંકણી",
+      "DOGRI": "ડોગરી",
+      "MANIPURI": "મણિપુરી",
+      "BODO": "બોડો",
+      "SANSKRIT": "સંસ્કૃત",
+      "BHOJPURI": "ભોજપુરી"
+    },
+    "areas": {
+      "INDIA": "ભારત",
+      "MAHARASHTRA": "મહારાષ્ટ્ર",
+      "UTTAR PRADESH": "ઉત્તર પ્રદેશ",
+      "BIHAR": "બિહાર",
+      "WEST BENGAL": "પશ્ચિમ બંગાળ",
+      "TAMIL NADU": "તમિલનાડુ",
+      "KARNATAKA": "કર્ણાટક",
+      "GUJARAT": "ગુજરાત",
+      "RAJASTHAN": "રાજસ્થાન",
+      "ANDHRA PRADESH": "આંધ્ર પ્રદેશ",
+      "MADHYA PRADESH": "મધ્ય પ્રદેશ",
+      "KERALA": "કેરળ",
+      "ODISHA": "ઓડિશા",
+      "ASSAM": "આસામ",
+      "PUNJAB": "પંજાબ",
+      "DELHI": "દિલ્હી"
+    },
+    "countries": {
+      "INDIA": "ભારત",
+      "CHINA": "ચીન",
+      "UNITED STATES": "અમેરિકા",
+      "INDONESIA": "ઇન્ડોનેશિયા",
+      "PAKISTAN": "પાકિસ્તાન",
+      "NIGERIA": "નાઇજીરીયા",
+      "BRAZIL": "બ્રાઝિલ",
+      "BANGLADESH": "બાંગ્લાદેશ",
+      "RUSSIAN FEDERATION": "રશિયા",
+      "RUSSIA": "રશિયા",
+      "MEXICO": "મેક્સિકો",
+      "JAPAN": "જાપાન",
+      "ETHIOPIA": "ઇથિયોપિયા",
+      "PHILIPPINES": "ફિલિપાઇન્સ",
+      "EGYPT": "ઇજિપ્ત",
+      "VIETNAM": "વિયેતનામ"
+    }
+  }
+}

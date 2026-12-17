@@ -1,0 +1,165 @@
+{
+  "app": {
+    "title": "TerraStats AI — ꯃꯤꯁꯤꯡ ꯑꯃꯁꯨꯡ ꯂꯣꯟ ꯅꯩꯅꯕ",
+    "brand": "TerraStats AI",
+    "subtitle": "ꯃꯤꯁꯤꯡ ꯑꯃꯁꯨꯡ ꯂꯣꯟ ꯂꯧꯁꯤꯡꯒꯤ ꯄ꯭ꯂꯦꯠꯐꯣꯔꯝ"
+  },
+  "nav": {
+    "indiaLanguages": "ꯚꯥꯔꯠꯀꯤ ꯂꯣꯟꯁꯤꯡ",
+    "worldPopulation": "ꯃꯥꯂꯦꯝꯒꯤ ꯃꯤꯁꯤꯡ",
+    "selectLanguage": "ꯂꯣꯟ ꯈꯟꯕꯤꯌꯨ"
+  },
+  "search": {
+    "recent": "ꯍꯧꯖꯤꯛꯀꯤ:",
+    "placeholder": "ꯈꯨꯗꯝ ꯑꯣꯏꯅ, ꯚꯥꯔꯠꯀꯤ ꯃꯀꯣꯛ ꯸ ꯂꯣꯟ ꯎꯠꯂꯨ, ꯚꯥꯔꯠꯀꯤ ꯃꯤꯁꯤꯡ, ꯅꯠꯇ꯭ꯔꯒ ꯃꯍꯥꯔꯥꯁ꯭ꯇ꯭ꯔꯗ ꯉꯥꯡꯅꯕ ꯂꯣꯟꯁꯤꯡ...",
+    "runQuery": "ꯋꯥꯍꯪ ꯊꯥꯕ",
+    "suggestedLabel": "ꯄꯥꯎꯇꯥꯛꯄꯤꯔꯕ ꯋꯥꯍꯪꯁꯤꯡ:",
+    "samples": {
+      "topLanguages": "ꯉꯥꯡꯕ ꯃꯤꯒꯤ ꯃꯁꯤꯡ ꯃꯇꯨꯡ ꯏꯟꯅ ꯃꯀꯣꯛ ꯷ ꯂꯣꯟ ꯎꯠꯂꯨ",
+      "indiaPopulation": "ꯚꯥꯔꯠꯀꯤ ꯃꯤꯁꯤꯡ ꯎꯠꯂꯨ",
+      "topCountries": "ꯃꯤꯁꯤꯡ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯌꯥꯝꯕ ꯃꯀꯣꯛ ꯱꯰ ꯂꯩꯕꯥꯛ ꯎꯠꯂꯨ",
+      "maharashtraLanguages": "ꯃꯍꯥꯔꯥꯁ꯭ꯇ꯭ꯔꯗ ꯀꯔꯝꯕ ꯂꯣꯟꯁꯤꯡ ꯉꯥꯡꯅꯕꯒꯦ?",
+      "bhojpuriSpeakers": "ꯚꯣꯖꯄꯨꯔꯤ ꯃꯤ ꯀꯌꯥꯅ ꯉꯥꯡꯕꯒꯦ?"
+    }
+  },
+  "loading": {
+    "title": "ꯋꯥꯈꯜꯂꯣꯟ ꯅꯩꯅꯔꯤ ꯑꯃꯁꯨꯡ ClickHouse ꯊꯤꯔꯤ ...",
+    "subtitle": "Llama 3.2 ꯅ ꯃꯔꯨꯑꯣꯏꯕ ꯃꯃꯤꯡꯁꯤꯡ ꯂꯧꯊꯣꯛꯂꯤ ꯑꯃꯁꯨꯡ ꯄꯦꯔꯥꯃꯤꯇꯔ SQL ꯆꯂꯥꯏꯔꯤ"
+  },
+  "meta": {
+    "domain": "ꯂꯝ",
+    "domainPopulation": "ꯃꯥꯂꯦꯝꯒꯤ ꯃꯤꯁꯤꯡ",
+    "domainLanguages": "ꯚꯥꯔꯠꯀꯤ ꯂꯣꯟꯁꯤꯡ",
+    "region": "ꯂꯝꯗꯝ",
+    "extractedEntity": "ꯈꯪꯗꯣꯛꯂꯕ ꯃꯃꯤꯡ",
+    "year": "ꯆꯍꯤ"
+  },
+  "kpi": {
+    "totalCohortVolume": "ꯑꯄꯨꯟꯕ ꯀꯥꯡꯂꯨꯞ ꯃꯁꯤꯡ",
+    "sumAcrossRows": "ꯐꯪꯂꯕ ꯄꯔꯤꯡꯁꯤꯡꯒꯤ ꯑꯄꯨꯟꯕ",
+    "combinedPopulation": "ꯄꯨꯟꯁꯤꯜꯂꯕ ꯃꯤꯁꯤꯡ",
+    "combinedSpeakers": "ꯄꯨꯟꯁꯤꯜꯂꯕ ꯉꯥꯡꯕ ꯃꯤ",
+    "totalSuffix": "ꯑꯄꯨꯟꯕ {{value}}",
+    "topRankedLeader": "ꯃꯀꯣꯛ ꯊꯥꯕ",
+    "mostPopulated": "ꯃꯤꯁꯤꯡ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯌꯥꯝꯕ",
+    "topLanguage": "ꯃꯀꯣꯛ ꯂꯣꯟ",
+    "cohortAverage": "ꯀꯥꯡꯂꯨꯞ ꯆꯥꯡꯆꯠ",
+    "meanPerRecord": "ꯔꯦꯀꯣꯔ꯭ꯗ ꯑꯃꯒꯤ ꯆꯥꯡꯆꯠ",
+    "perEntrySuffix": "ꯆꯪꯕ ꯑꯃꯗ {{value}}",
+    "datasetEngine": "ꯗꯦꯇꯥꯁꯦꯠ ꯑꯃꯁꯨꯡ ꯏꯟꯖꯤꯟ",
+    "clickhouseColumnar": "ClickHouse ꯀꯣꯂꯝꯅꯔ",
+    "worldBank2025": "ꯋꯥꯔꯜ꯭ꯗ ꯕꯦꯡꯛ ꯲꯰꯲꯵",
+    "census2011": "ꯃꯤꯁꯤꯡ ꯊꯤꯕ ꯲꯰꯱꯱",
+    "recordsRetrieved_one": "ꯔꯦꯀꯣꯔ꯭ꯗ {{count}} ꯐꯪꯂꯦ",
+    "recordsRetrieved_other": "ꯔꯦꯀꯣꯔ꯭ꯗ {{count}} ꯐꯪꯂꯦ"
+  },
+  "hero": {
+    "badge": "ꯍꯛꯊꯦꯡꯅꯕ ꯆꯥꯅꯕ",
+    "verifiedMetric": "ꯆꯨꯝꯅ ꯌꯦꯡꯂꯕ ꯃꯁꯤꯡ",
+    "nationalPopulationTitle": "{{country}} — ꯂꯩꯕꯥꯛꯀꯤ ꯃꯤꯁꯤꯡ",
+    "totalSpeakersTitle": "{{language}} — ꯑꯄꯨꯟꯕ ꯉꯥꯡꯕ ꯃꯤ ({{area}})",
+    "worldBankSubtitle": "ꯋꯥꯔꯜ꯭ꯗ ꯕꯦꯡꯛ ꯃꯤꯁꯤꯡ ꯗꯦꯇꯥꯁꯦꯠ ({{year}})",
+    "censusSubtitle": "ꯚꯥꯔꯠꯀꯤ ꯃꯤꯁꯤꯡ ꯊꯤꯕ ꯂꯣꯟ ꯗꯦꯇꯥꯁꯦꯠ ({{year}})"
+  },
+  "charts": {
+    "rankingBreakdown": "ꯊꯥꯛ ꯈꯥꯏꯗꯣꯛꯄ",
+    "absoluteVolume": "ꯑꯁꯦꯡꯕ ꯃꯁꯤꯡ ꯆꯥꯡꯗꯝꯅꯕ",
+    "horizontalBar": "ꯃꯇꯥꯏ ꯕꯥꯔ",
+    "columnBar": "ꯃꯌꯨꯡ ꯕꯥꯔ",
+    "proportionalDistribution": "ꯆꯥꯡ ꯃꯇꯨꯡ ꯏꯟꯅ ꯌꯦꯟꯊꯣꯛꯄ",
+    "shareWithinCohort": "ꯐꯪꯂꯕ ꯀꯥꯡꯂꯨꯞꯀꯤ ꯁꯔꯨꯛ (%)",
+    "topCountriesTitle": "ꯃꯤꯁꯤꯡ ꯃꯇꯨꯡ ꯏꯟꯅ ꯃꯀꯣꯛ {{count}} ꯂꯩꯕꯥꯛꯁꯤꯡ",
+    "topLanguagesTitle": "ꯃꯀꯣꯛ {{count}} ꯂꯣꯟꯁꯤꯡ — {{area}}",
+    "worldBankSubtitle": "ꯋꯥꯔꯜ꯭ꯗ ꯕꯦꯡꯛ ꯲꯰꯲꯵ ꯄꯥꯟꯗꯝ (ꯅꯤꯡꯇꯝꯕ ꯂꯩꯕꯥꯛꯁꯤꯡ)",
+    "censusSubtitle": "ꯚꯥꯔꯠꯀꯤ ꯃꯤꯁꯤꯡ ꯊꯤꯕ ꯲꯰꯱꯱ ꯏꯃꯥ ꯂꯣꯟ ꯉꯥꯡꯕ ꯃꯁꯤꯡ",
+    "populationLabel": "ꯃꯤꯁꯤꯡ",
+    "speakersLabel": "ꯉꯥꯡꯕ ꯃꯤ"
+  },
+  "table": {
+    "detailedRecords": "ꯃꯔꯤꯛ ꯆꯨꯝꯕ ꯔꯦꯀꯣꯔ꯭ꯗꯁꯤꯡ",
+    "filterPlaceholder": "ꯄꯔꯤꯡꯁꯤꯡ ꯐꯤꯜꯇꯔ ꯇꯧꯕ...",
+    "exportCsv": "CSV",
+    "rowCount": "{{total}} ꯗꯒꯤ {{filtered}}",
+    "headers": {
+      "rank": "ꯊꯥꯛ",
+      "country": "ꯂꯩꯕꯥꯛ",
+      "population2025": "ꯃꯤꯁꯤꯡ (꯲꯰꯲꯵)",
+      "language": "ꯂꯣꯟ / ꯏꯃꯥ ꯂꯣꯟ",
+      "speakers2011": "ꯉꯥꯡꯕ ꯃꯤ ꯃꯁꯤꯡ (꯲꯰꯱꯱)",
+      "cohortShare": "ꯀꯥꯡꯂꯨꯞ ꯁꯔꯨꯛ"
+    }
+  },
+  "messages": {
+    "noRecords": "ꯃꯗꯨꯒꯤ ꯃꯃꯤꯡꯒꯤꯗꯃꯛ ClickHouse ꯇ ꯆꯥꯅꯕ ꯔꯦꯀꯣꯔ꯭ꯗ ꯑꯃꯠꯇ ꯐꯪꯗꯦ꯫",
+    "requestFailed": "ꯍꯥꯏꯖꯕ ꯃꯥꯌ ꯄꯥꯛꯇꯦ꯫",
+    "serverUnreachable": "FastAPI ꯁꯔꯚꯔꯒ ꯁꯝꯅꯕ ꯉꯝꯗꯦ꯫",
+    "unknownTopic": "ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯂꯩꯕꯥꯛꯀꯤ ꯃꯤꯁꯤꯡ ꯑꯃꯁꯨꯡ ꯚꯥꯔꯠꯀꯤ ꯂꯣꯟꯒꯤ ꯃꯁꯤꯡ ꯊꯤꯕꯗ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯌꯥꯏ꯫ ꯂꯩꯕꯥꯛ, ꯃꯤꯁꯤꯡ ꯊꯥꯛ, ꯚꯥꯔꯠꯀꯤ ꯂꯣꯟ ꯅꯠꯇ꯭ꯔꯒ ꯔꯥꯖ꯭ꯌꯒꯤ ꯃꯔꯝꯗ ꯍꯪꯕꯤꯌꯨ꯫",
+    "emptyQuestion": "ꯆꯥꯟꯕꯤꯗꯨꯅ ꯋꯥꯍꯪ ꯑꯃ ꯏꯕꯤꯌꯨ",
+    "limitRange": "ꯆꯥꯟꯕꯤꯗꯨꯅ ꯱ ꯗꯒꯤ ꯵꯰ ꯐꯥꯎꯕꯒꯤ ꯃꯔꯛꯇ ꯐꯜ ꯍꯥꯏꯖꯕꯤꯌꯨ",
+    "clarifyCountries": "ꯅꯍꯥꯛꯅ ꯃꯤꯁꯤꯡ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯌꯥꯝꯕ ꯂꯩꯕꯥꯛꯁꯤꯡ, ꯃꯤꯁꯤꯡ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯇꯥꯕ ꯂꯩꯕꯥꯛꯁꯤꯡ, ꯅꯠꯇ꯭ꯔꯒ ꯑꯈꯟꯅꯕ ꯂꯩꯕꯥꯛ ꯑꯃꯒꯤ ꯃꯤꯁꯤꯡ ꯌꯦꯡꯕ ꯄꯥꯝꯕꯤꯕ꯭ꯔꯥ?",
+    "clarifyLanguages": "ꯅꯍꯥꯛꯅ ꯚꯥꯔꯠꯇ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯌꯥꯝꯅ ꯉꯥꯡꯅꯕ ꯂꯣꯟꯁꯤꯡ ꯅꯠꯇ꯭ꯔꯒ ꯑꯈꯟꯅꯕ ꯔꯥꯖ꯭ꯌ ꯑꯃꯗ ꯉꯥꯡꯅꯕ ꯂꯣꯟꯁꯤꯡ ꯌꯦꯡꯕ ꯄꯥꯝꯕꯤꯕ꯭ꯔꯥ?"
+  },
+  "entities": {
+    "languages": {
+      "HINDI": "ꯍꯤꯟꯗꯤ",
+      "BENGALI": "ꯕꯦꯡꯒꯥꯂꯤ",
+      "MARATHI": "ꯃꯔꯥꯊꯤ",
+      "TELUGU": "ꯇꯦꯂꯨꯒꯨ",
+      "TAMIL": "ꯇꯃꯤꯜ",
+      "GUJARATI": "ꯒꯨꯖꯔꯥꯇꯤ",
+      "URDU": "ꯎꯔꯗꯨ",
+      "KANNADA": "ꯀꯟꯅꯗ",
+      "ODIA": "ꯑꯣꯗꯤꯌꯥ",
+      "MALAYALAM": "ꯃꯂꯌꯥꯂꯝ",
+      "PUNJABI": "ꯄꯟꯖꯥꯕꯤ",
+      "ASSAMESE": "ꯑꯁꯥꯃꯤꯁ",
+      "MAITHILI": "ꯃꯩꯊꯤꯂꯤ",
+      "SANTALI": "ꯁꯟꯇꯥꯂꯤ",
+      "KASHMIRI": "ꯀꯁ꯭ꯃꯤꯔꯤ",
+      "NEPALI": "ꯅꯦꯄꯥꯂꯤ",
+      "SINDHI": "ꯁꯤꯟꯙꯤ",
+      "KONKANI": "ꯀꯣꯡꯀꯅꯤ",
+      "DOGRI": "ꯗꯣꯒ꯭ꯔꯤ",
+      "MANIPURI": "ꯃꯩꯇꯩꯂꯣꯟ",
+      "BODO": "ꯕꯣꯗꯣ",
+      "SANSKRIT": "ꯁꯪꯁ꯭ꯀ꯭ꯔꯤꯠ",
+      "BHOJPURI": "ꯚꯣꯖꯄꯨꯔꯤ"
+    },
+    "areas": {
+      "INDIA": "ꯚꯥꯔꯠ",
+      "MAHARASHTRA": "ꯃꯍꯥꯔꯥꯁ꯭ꯇ꯭ꯔ",
+      "UTTAR PRADESH": "ꯎꯠꯇꯔ ꯄ꯭ꯔꯗꯦꯁ",
+      "BIHAR": "ꯕꯤꯍꯥꯔ",
+      "WEST BENGAL": "ꯋꯦꯁ꯭ꯠ ꯕꯦꯡꯒꯣꯜ",
+      "TAMIL NADU": "ꯇꯃꯤꯜ ꯅꯥꯗꯨ",
+      "KARNATAKA": "ꯀꯔ꯭ꯅꯥꯇꯀ",
+      "GUJARAT": "ꯒꯨꯖꯔꯥꯠ",
+      "RAJASTHAN": "ꯔꯥꯖꯁ꯭ꯊꯥꯟ",
+      "ANDHRA PRADESH": "ꯑꯥꯟꯙ꯭ꯔ ꯄ꯭ꯔꯗꯦꯁ",
+      "MADHYA PRADESH": "ꯃꯙ꯭ꯌ ꯄ꯭ꯔꯗꯦꯁ",
+      "KERALA": "ꯀꯦꯔꯂ",
+      "ODISHA": "ꯑꯣꯗꯤꯁꯥ",
+      "ASSAM": "ꯑꯁꯥꯝ",
+      "PUNJAB": "ꯄꯟꯖꯥꯕ",
+      "DELHI": "ꯗꯤꯜꯂꯤ"
+    },
+    "countries": {
+      "INDIA": "ꯚꯥꯔꯠ",
+      "CHINA": "ꯆꯥꯏꯅꯥ",
+      "UNITED STATES": "ꯌꯨꯅꯥꯏꯇꯦꯗ ꯁ꯭ꯇꯦꯠꯁ",
+      "INDONESIA": "ꯏꯟꯗꯣꯅꯦꯁꯤꯌꯥ",
+      "PAKISTAN": "ꯄꯥꯀꯤꯁ꯭ꯇꯥꯟ",
+      "NIGERIA": "ꯅꯥꯏꯖꯦꯔꯤꯌꯥ",
+      "BRAZIL": "ꯕ꯭ꯔꯥꯖꯤꯜ",
+      "BANGLADESH": "ꯕꯥꯡꯂꯥꯗꯦꯁ",
+      "RUSSIAN FEDERATION": "ꯔꯁꯤꯌꯥ",
+      "RUSSIA": "ꯔꯁꯤꯌꯥ",
+      "MEXICO": "ꯃꯦꯛꯁꯤꯀꯣ",
+      "JAPAN": "ꯖꯄꯥꯟ",
+      "ETHIOPIA": "ꯏꯊꯤꯌꯣꯄꯤꯌꯥ",
+      "PHILIPPINES": "ꯐꯤꯂꯤꯄꯤꯟꯁ",
+      "EGYPT": "ꯏꯖꯤꯞꯠ",
+      "VIETNAM": "ꯚꯤꯌꯦꯠꯅꯥꯝ"
+    }
+  }
+}

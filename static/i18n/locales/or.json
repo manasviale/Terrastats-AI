@@ -1,0 +1,165 @@
+{
+  "app": {
+    "title": "TerraStats AI — ଜନସଂଖ୍ୟା ଏବଂ ଭାଷା ବିଶ୍ଳେଷଣ",
+    "brand": "TerraStats AI",
+    "subtitle": "ଜନସଂଖ୍ୟା ଏବଂ ଭାଷା ବୁଦ୍ଧିମତ୍ତା ପ୍ଲାଟଫର୍ମ"
+  },
+  "nav": {
+    "indiaLanguages": "ଭାରତୀୟ ଭାଷା",
+    "worldPopulation": "ବିଶ୍ୱ ଜନସଂଖ୍ୟା",
+    "selectLanguage": "ଭାଷା ବାଛନ୍ତୁ"
+  },
+  "search": {
+    "recent": "ସାମ୍ପ୍ରତିକ:",
+    "placeholder": "ଯଥା, ଭାରତର ଶୀର୍ଷ 8ଟି ଭାଷା ଦେଖାନ୍ତୁ, ଭାରତର ଜନସଂଖ୍ୟା, କିମ୍ବା ମହାରାଷ୍ଟ୍ରରେ କଥିତ ଭାଷା...",
+    "runQuery": "କ୍ୱେରୀ ଚଲାନ୍ତୁ",
+    "suggestedLabel": "ପ୍ରସ୍ତାବିତ ପ୍ରଶ୍ନ:",
+    "samples": {
+      "topLanguages": "ବକ୍ତାଙ୍କ ସଂଖ୍ୟା ଅନୁସାରେ ଶୀର୍ଷ 7ଟି ଭାଷା ଦେଖାନ୍ତୁ",
+      "indiaPopulation": "ଭାରତର ଜନସଂଖ୍ୟା ଦେଖାନ୍ତୁ",
+      "topCountries": "ସର୍ବାଧିକ ଜନସଂଖ୍ୟା ବିଶିଷ୍ଟ ଶୀର୍ଷ 10ଟି ଦେଶ ଦେଖାନ୍ତୁ",
+      "maharashtraLanguages": "ମହାରାଷ୍ଟ୍ରରେ କେଉଁ ଭାଷାଗୁଡ଼ିକ କୁହାଯାଏ?",
+      "bhojpuriSpeakers": "ଭୋଜପୁରୀ କେତେ ଲୋକ କୁହନ୍ତି?"
+    }
+  },
+  "loading": {
+    "title": "ଉଦ୍ଦେଶ୍ୟ ବିଶ୍ଳେଷଣ ଏବଂ ClickHouse ରେ ଅନୁସନ୍ଧାନ ଚାଲିଛି ...",
+    "subtitle": "Llama 3.2 ତଥ୍ୟ ବାହାର କରୁଛି ଏବଂ ପାରାମିଟରଯୁକ୍ତ SQL ଚଲାଉଛି"
+  },
+  "meta": {
+    "domain": "କ୍ଷେତ୍ର",
+    "domainPopulation": "ବିଶ୍ୱ ଜନସଂଖ୍ୟା",
+    "domainLanguages": "ଭାରତୀୟ ଭାଷା",
+    "region": "ଅଞ୍ଚଳ",
+    "extractedEntity": "ଚିହ୍ନଟ ସତ୍ତା",
+    "year": "ବର୍ଷ"
+  },
+  "kpi": {
+    "totalCohortVolume": "ମୋଟ ଗୋଷ୍ଠୀ ପରିମାଣ",
+    "sumAcrossRows": "ମିଳିଥିବା ଧାଡ଼ିଗୁଡ଼ିକର ଯୋଗଫଳ",
+    "combinedPopulation": "ସମ୍ମିଳିତ ଜନସଂଖ୍ୟା",
+    "combinedSpeakers": "ସମ୍ମିଳିତ ବକ୍ତା",
+    "totalSuffix": "ମୋଟ {{value}}",
+    "topRankedLeader": "ଶୀର୍ଷ ସ୍ଥାନ",
+    "mostPopulated": "ସର୍ବାଧିକ ଜନବହୁଳ",
+    "topLanguage": "ଶୀର୍ଷ ଭାଷା",
+    "cohortAverage": "ଗୋଷ୍ଠୀ ହାରାହାରି",
+    "meanPerRecord": "ପ୍ରତି ରେକର୍ଡ ହାରାହାରି",
+    "perEntrySuffix": "ପ୍ରତି ପ୍ରବିଷ୍ଟି {{value}}",
+    "datasetEngine": "ଡାଟାସେଟ୍ ଏବଂ ଇଞ୍ଜିନ୍",
+    "clickhouseColumnar": "ClickHouse କଲମନାର",
+    "worldBank2025": "ବିଶ୍ୱ ବ୍ୟାଙ୍କ 2025",
+    "census2011": "ଜନଗଣନା 2011",
+    "recordsRetrieved_one": "{{count}}ଟି ରେକର୍ଡ ମିଳିଲା",
+    "recordsRetrieved_other": "{{count}}ଟି ରେକର୍ଡ ମିଳିଲା"
+  },
+  "hero": {
+    "badge": "ସିଧାସଳଖ ମେଳ",
+    "verifiedMetric": "ଯାଞ୍ଚ କରାଯାଇଥିବା ପରିସଂଖ୍ୟାନ",
+    "nationalPopulationTitle": "{{country}} — ଜାତୀୟ ଜନସଂଖ୍ୟା",
+    "totalSpeakersTitle": "{{language}} — ମୋଟ ବକ୍ତା ({{area}})",
+    "worldBankSubtitle": "ବିଶ୍ୱ ବ୍ୟାଙ୍କ ଜନସାଂଖ୍ୟିକ ଡାଟାସେଟ୍ ({{year}})",
+    "censusSubtitle": "ଭାରତୀୟ ଜନଗଣନା ଭାଷାଗତ ଡାଟାସେଟ୍ ({{year}})"
+  },
+  "charts": {
+    "rankingBreakdown": "ମାନ୍ୟତା ବିଭାଜନ",
+    "absoluteVolume": "ପ୍ରକୃତ ପରିମାଣ ତୁଳନା",
+    "horizontalBar": "ଭୂସମାନ୍ତର ବାର୍",
+    "columnBar": "ସ୍ତମ୍ଭ ବାର୍",
+    "proportionalDistribution": "ଆନୁପାତିକ ବଣ୍ଟନ",
+    "shareWithinCohort": "ମିଳିଥିବା ଗୋଷ୍ଠୀରେ ଅଂଶ (%)",
+    "topCountriesTitle": "ଜନସଂଖ୍ୟା ଅନୁସାରେ ଶୀର୍ଷ {{count}}ଟି ଦେଶ",
+    "topLanguagesTitle": "ଶୀର୍ଷ {{count}}ଟି ଭାଷା — {{area}}",
+    "worldBankSubtitle": "ବିଶ୍ୱ ବ୍ୟାଙ୍କ 2025 ଆକଳନ (ସାର୍ବଭୌମ ରାଷ୍ଟ୍ର)",
+    "censusSubtitle": "ଭାରତୀୟ ଜନଗଣନା 2011 ମାତୃଭାଷା ବକ୍ତା ସଂଖ୍ୟା",
+    "populationLabel": "ଜନସଂଖ୍ୟା",
+    "speakersLabel": "ବକ୍ତା"
+  },
+  "table": {
+    "detailedRecords": "ବିସ୍ତୃତ ରେକର୍ଡ",
+    "filterPlaceholder": "ଧାଡ଼ି ଫିଲ୍ଟର କରନ୍ତୁ...",
+    "exportCsv": "CSV",
+    "rowCount": "{{total}} ରୁ {{filtered}}",
+    "headers": {
+      "rank": "ସ୍ଥାନ",
+      "country": "ଦେଶ",
+      "population2025": "ଜନସଂଖ୍ୟା (2025)",
+      "language": "ଭାଷା / ମାତୃଭାଷା",
+      "speakers2011": "ବକ୍ତା ସଂଖ୍ୟା (2011)",
+      "cohortShare": "ଗୋଷ୍ଠୀ ଅଂଶ"
+    }
+  },
+  "messages": {
+    "noRecords": "ସେହି ସତ୍ତା ପାଇଁ ClickHouse ରେ କୌଣସି ମେଳ ଖାଉଥିବା ରେକର୍ଡ ମିଳିଲା ନାହିଁ।",
+    "requestFailed": "ଅନୁରୋଧ ବିଫଳ ହେଲା।",
+    "serverUnreachable": "FastAPI ସର୍ଭର ସହିତ ଯୋଗାଯୋଗ ହୋଇପାରିଲା ନାହିଁ।",
+    "unknownTopic": "ମୁଁ ଆପଣଙ୍କୁ ଦେଶର ଜନସଂଖ୍ୟା ଏବଂ ଭାରତୀୟ ଭାଷାର ପରିସଂଖ୍ୟାନ ଅନୁସନ୍ଧାନ କରିବାରେ ସାହାଯ୍ୟ କରିପାରିବି। କୌଣସି ଦେଶ, ଜନସଂଖ୍ୟା ମାନ୍ୟତା, ଭାରତୀୟ ଭାଷା କିମ୍ବା ରାଜ୍ୟ ବିଷୟରେ ପଚାରିବାକୁ ଚେଷ୍ଟା କରନ୍ତୁ।",
+    "emptyQuestion": "ଦୟାକରି ଏକ ପ୍ରଶ୍ନ ଲେଖନ୍ତୁ",
+    "limitRange": "ଦୟାକରି 1 ରୁ 50 ଫଳାଫଳ ମଧ୍ୟରେ ଅନୁରୋଧ କରନ୍ତୁ",
+    "clarifyCountries": "ଆପଣ ସର୍ବାଧିକ ଜନସଂଖ୍ୟା ବିଶିଷ୍ଟ ଦେଶ, ସର୍ବନିମ୍ନ ଜନସଂଖ୍ୟା ବିଶିଷ୍ଟ ଦେଶ, ନା କୌଣସି ନିର୍ଦ୍ଦିଷ୍ଟ ଦେଶର ଜନସଂଖ୍ୟା ଦେଖିବାକୁ ଚାହୁଁଛନ୍ତି?",
+    "clarifyLanguages": "ଆପଣ ଭାରତରେ ସର୍ବାଧିକ କଥିତ ଭାଷାଗୁଡ଼ିକ ନା କୌଣସି ନିର୍ଦ୍ଦିଷ୍ଟ ରାଜ୍ୟରେ କଥିତ ଭାଷାଗୁଡ଼ିକ ଦେଖିବାକୁ ଚାହୁଁଛନ୍ତି?"
+  },
+  "entities": {
+    "languages": {
+      "HINDI": "ହିନ୍ଦୀ",
+      "BENGALI": "ବଙ୍ଗାଳୀ",
+      "MARATHI": "ମରାଠୀ",
+      "TELUGU": "ତେଲୁଗୁ",
+      "TAMIL": "ତାମିଲ",
+      "GUJARATI": "ଗୁଜୁରାଟୀ",
+      "URDU": "ଉର୍ଦ୍ଦୁ",
+      "KANNADA": "କନ୍ନଡ଼",
+      "ODIA": "ଓଡ଼ିଆ",
+      "MALAYALAM": "ମାଲାୟାଲାମ",
+      "PUNJABI": "ପଞ୍ଜାବୀ",
+      "ASSAMESE": "ଅହମିୟା",
+      "MAITHILI": "ମୈଥିଳୀ",
+      "SANTALI": "ସାନ୍ତାଳୀ",
+      "KASHMIRI": "କାଶ୍ମୀରୀ",
+      "NEPALI": "ନେପାଳୀ",
+      "SINDHI": "ସିନ୍ଧୀ",
+      "KONKANI": "କୋଙ୍କଣୀ",
+      "DOGRI": "ଡୋଗରୀ",
+      "MANIPURI": "ମଣିପୁରୀ",
+      "BODO": "ବୋଡ଼ୋ",
+      "SANSKRIT": "ସଂସ୍କୃତ",
+      "BHOJPURI": "ଭୋଜପୁରୀ"
+    },
+    "areas": {
+      "INDIA": "ଭାରତ",
+      "MAHARASHTRA": "ମହାରାଷ୍ଟ୍ର",
+      "UTTAR PRADESH": "ଉତ୍ତର ପ୍ରଦେଶ",
+      "BIHAR": "ବିହାର",
+      "WEST BENGAL": "ପଶ୍ଚିମବଙ୍ଗ",
+      "TAMIL NADU": "ତାମିଲନାଡୁ",
+      "KARNATAKA": "କର୍ଣ୍ଣାଟକ",
+      "GUJARAT": "ଗୁଜରାଟ",
+      "RAJASTHAN": "ରାଜସ୍ଥାନ",
+      "ANDHRA PRADESH": "ଆନ୍ଧ୍ର ପ୍ରଦେଶ",
+      "MADHYA PRADESH": "ମଧ୍ୟ ପ୍ରଦେଶ",
+      "KERALA": "କେରଳ",
+      "ODISHA": "ଓଡ଼ିଶା",
+      "ASSAM": "ଆସାମ",
+      "PUNJAB": "ପଞ୍ଜାବ",
+      "DELHI": "ଦିଲ୍ଲୀ"
+    },
+    "countries": {
+      "INDIA": "ଭାରତ",
+      "CHINA": "ଚୀନ",
+      "UNITED STATES": "ଯୁକ୍ତରାଷ୍ଟ୍ର ଆମେରିକା",
+      "INDONESIA": "ଇଣ୍ଡୋନେସିଆ",
+      "PAKISTAN": "ପାକିସ୍ତାନ",
+      "NIGERIA": "ନାଇଜେରିଆ",
+      "BRAZIL": "ବ୍ରାଜିଲ",
+      "BANGLADESH": "ବାଂଲାଦେଶ",
+      "RUSSIAN FEDERATION": "ରୁଷିଆ",
+      "RUSSIA": "ରୁଷିଆ",
+      "MEXICO": "ମେକ୍ସିକୋ",
+      "JAPAN": "ଜାପାନ",
+      "ETHIOPIA": "ଇଥିଓପିଆ",
+      "PHILIPPINES": "ଫିଲିପାଇନ୍ସ",
+      "EGYPT": "ଇଜିପ୍ଟ",
+      "VIETNAM": "ଭିଏତନାମ"
+    }
+  }
+}

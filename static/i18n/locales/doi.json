@@ -1,0 +1,165 @@
+{
+  "app": {
+    "title": "TerraStats AI — आबादी ते भाशा विश्लेषण",
+    "brand": "TerraStats AI",
+    "subtitle": "आबादी ते भाशा बुद्धिमत्ता मंच"
+  },
+  "nav": {
+    "indiaLanguages": "भारत दियां भाशां",
+    "worldPopulation": "दुनिया दी आबादी",
+    "selectLanguage": "भाशा चुनो"
+  },
+  "search": {
+    "recent": "ताज़ा:",
+    "placeholder": "जिंवें, भारत दियां शीर्ष 8 भाशां दस्सो, भारत दी आबादी, जां महाराष्ट्र च बोली जाने आह्लीयां भाशां...",
+    "runQuery": "पृच्छा चलाओ",
+    "suggestedLabel": "सुझाए गे सवाल:",
+    "samples": {
+      "topLanguages": "बोलने आह्लें दे हिसाब कन्नै शीर्ष 7 भाशां दस्सो",
+      "indiaPopulation": "भारत दी आबादी दस्सो",
+      "topCountries": "सब तों बद्ध आबादी आह्ले शीर्ष 10 देश दस्सो",
+      "maharashtraLanguages": "महाराष्ट्र च केह्ड़ियां भाशां बोलियां जंदियां न?",
+      "bhojpuriSpeakers": "भोजपुरी किन्ने लोक बोलदे न?"
+    }
+  },
+  "loading": {
+    "title": "मतलब समझया जा करदा ऐ ते ClickHouse च खोज होआ करदी ऐ ...",
+    "subtitle": "Llama 3.2 इकाइयां कड्ढा करदा ऐ ते पैरामीटरीकृत SQL चला करदा ऐ"
+  },
+  "meta": {
+    "domain": "खेत्तर",
+    "domainPopulation": "दुनिया दी आबादी",
+    "domainLanguages": "भारतीय भाशां",
+    "region": "इलाका",
+    "extractedEntity": "पछानी गेदी इकाई",
+    "year": "ब'रा"
+  },
+  "kpi": {
+    "totalCohortVolume": "कुल समूह गिनती",
+    "sumAcrossRows": "मिले दे कतारें दा जोड़",
+    "combinedPopulation": "कुल आबादी",
+    "combinedSpeakers": "कुल बोलने आह्ले",
+    "totalSuffix": "कुल {{value}}",
+    "topRankedLeader": "शीर्ष थ्हार",
+    "mostPopulated": "सब तों बद्ध आबादी",
+    "topLanguage": "शीर्ष भाशा",
+    "cohortAverage": "समूह औसत",
+    "meanPerRecord": "हर रिकार्ड दा औसत",
+    "perEntrySuffix": "हर इंदराज {{value}}",
+    "datasetEngine": "डेटासेट ते इंजन",
+    "clickhouseColumnar": "ClickHouse कॉलमनर",
+    "worldBank2025": "विश्व बैंक 2025",
+    "census2011": "जनगणना 2011",
+    "recordsRetrieved_one": "{{count}} रिकार्ड मिल्लेआ",
+    "recordsRetrieved_other": "{{count}} रिकार्ड मिल्ले"
+  },
+  "hero": {
+    "badge": "सिद्धा मिलान",
+    "verifiedMetric": "तसदीकशुदा आंकड़ा",
+    "nationalPopulationTitle": "{{country}} — राष्ट्रीय आबादी",
+    "totalSpeakersTitle": "{{language}} — कुल बोलने आह्ले ({{area}})",
+    "worldBankSubtitle": "विश्व बैंक जनसांख्यिकीय डेटासेट ({{year}})",
+    "censusSubtitle": "भारत दी जनगणना भाशाई डेटासेट ({{year}})"
+  },
+  "charts": {
+    "rankingBreakdown": "रैंकिंग ब्यौरा",
+    "absoluteVolume": "असल गिनती दा मुकाबला",
+    "horizontalBar": "आड़ी पट्टी",
+    "columnBar": "खड़वीं पट्टी",
+    "proportionalDistribution": "अनुपाती बंड",
+    "shareWithinCohort": "मिले दे समूह च हिस्सा (%)",
+    "topCountriesTitle": "आबादी दे हिसाब कन्नै शीर्ष {{count}} देश",
+    "topLanguagesTitle": "शीर्ष {{count}} भाशां — {{area}}",
+    "worldBankSubtitle": "विश्व बैंक 2025 अंदाज़ा (आज़ाद मुल्क)",
+    "censusSubtitle": "भारतीय जनगणना 2011 मातृभाशा बोलने आह्लें दी गिनती",
+    "populationLabel": "आबादी",
+    "speakersLabel": "बोलने आह्ले"
+  },
+  "table": {
+    "detailedRecords": "ब्योरेवार रिकार्ड",
+    "filterPlaceholder": "कतारें छाणो...",
+    "exportCsv": "CSV",
+    "rowCount": "{{total}} चा {{filtered}}",
+    "headers": {
+      "rank": "रैंक",
+      "country": "देश",
+      "population2025": "आबादी (2025)",
+      "language": "भाशा / मातृभाशा",
+      "speakers2011": "बोलने आह्लें दी गिनती (2011)",
+      "cohortShare": "समूह हिस्सा"
+    }
+  },
+  "messages": {
+    "noRecords": "उस इकाई लेई ClickHouse च कोई मिलदा-जुलदा रिकार्ड नेईं मिल्लेआ।",
+    "requestFailed": "दरखास्त नाकाम रेही।",
+    "serverUnreachable": "FastAPI सर्वर कन्नै राबता नेईं होई सकेआ।",
+    "unknownTopic": "मैं तुसेंगी देश दी आबादी ते भारतीय भाशां दे आंकड़ें दी खोज च मदद करी सकना। किसी देश, आबादी रैंकिंग, भारतीय भाशा जां सूबे बारे पुच्छने दी कोशिश करो।",
+    "emptyQuestion": "किरपा करियै इक सवाल लिखो",
+    "limitRange": "किरपा करियै 1 तों 50 नतीजें दे बिच्च दरखास्त करो",
+    "clarifyCountries": "क्या तुस सब तों बद्ध आबादी आह्ले देश, सब तों घट्ट आबादी आह्ले देश, जां किसी खास देश दी आबादी दिक्खना चांह्दे ओ?",
+    "clarifyLanguages": "क्या तुस भारत च सब तों बद्ध बोलियां जाने आह्लीयां भाशां जां किसी खास सूबे च बोलियां जाने आह्लीयां भाशां दिक्खना चांह्दे ओ?"
+  },
+  "entities": {
+    "languages": {
+      "HINDI": "हिन्दी",
+      "BENGALI": "बंगाली",
+      "MARATHI": "मराठी",
+      "TELUGU": "तेलुगु",
+      "TAMIL": "तमिल",
+      "GUJARATI": "गुजराती",
+      "URDU": "उर्दू",
+      "KANNADA": "कन्नड़",
+      "ODIA": "ओड़िया",
+      "MALAYALAM": "मलयालम",
+      "PUNJABI": "पंजाबी",
+      "ASSAMESE": "असमिया",
+      "MAITHILI": "मैथिली",
+      "SANTALI": "संताली",
+      "KASHMIRI": "कश्मीरी",
+      "NEPALI": "नेपाली",
+      "SINDHI": "सिंधी",
+      "KONKANI": "कोंकणी",
+      "DOGRI": "डोगरी",
+      "MANIPURI": "मणिपुरी",
+      "BODO": "बोडो",
+      "SANSKRIT": "संस्कृत",
+      "BHOJPURI": "भोजपुरी"
+    },
+    "areas": {
+      "INDIA": "भारत",
+      "MAHARASHTRA": "महाराष्ट्र",
+      "UTTAR PRADESH": "उत्तर प्रदेश",
+      "BIHAR": "बिहार",
+      "WEST BENGAL": "पश्चिम बंगाल",
+      "TAMIL NADU": "तमिलनाडु",
+      "KARNATAKA": "कर्नाटक",
+      "GUJARAT": "गुजरात",
+      "RAJASTHAN": "राजस्थान",
+      "ANDHRA PRADESH": "आंध्र प्रदेश",
+      "MADHYA PRADESH": "मध्य प्रदेश",
+      "KERALA": "केरल",
+      "ODISHA": "ओडिशा",
+      "ASSAM": "असम",
+      "PUNJAB": "पंजाब",
+      "DELHI": "दिल्ली"
+    },
+    "countries": {
+      "INDIA": "भारत",
+      "CHINA": "चीन",
+      "UNITED STATES": "संयुक्त राज्य अमेरिका",
+      "INDONESIA": "इंडोनेशिया",
+      "PAKISTAN": "पाकिस्तान",
+      "NIGERIA": "नाइजीरिया",
+      "BRAZIL": "ब्राज़ील",
+      "BANGLADESH": "बांग्लादेश",
+      "RUSSIAN FEDERATION": "रूस",
+      "RUSSIA": "रूस",
+      "MEXICO": "मेक्सिको",
+      "JAPAN": "जापान",
+      "ETHIOPIA": "इथियोपिया",
+      "PHILIPPINES": "फिलीपींस",
+      "EGYPT": "मिस्र",
+      "VIETNAM": "वियतनाम"
+    }
+  }
+}

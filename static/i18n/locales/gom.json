@@ -1,0 +1,165 @@
+{
+  "app": {
+    "title": "TerraStats AI — लोकसंख्या आनी भास विश्र्लेशण",
+    "brand": "TerraStats AI",
+    "subtitle": "लोकसंख्या आनी भास बुद्धिमत्ता मंच"
+  },
+  "nav": {
+    "indiaLanguages": "भारताच्यो भासो",
+    "worldPopulation": "विश्व लोकसंख्या",
+    "selectLanguage": "भास वेंचात"
+  },
+  "search": {
+    "recent": "हालींचे:",
+    "placeholder": "देखीक, भारतांतल्यो शीर्ष 8 भासो दाखयात, भारताची लोकसंख्या, वा महाराष्ट्रांत उलोवपी भासो...",
+    "runQuery": "सवाल चलोवचो",
+    "suggestedLabel": "सुचयिल्ले प्रस्न:",
+    "samples": {
+      "topLanguages": "उलोवप्यां प्रमाणे शीर्ष 7 भासो दाखयात",
+      "indiaPopulation": "भारताची लोकसंख्या दाखयात",
+      "topCountries": "सगळ्यांत चड लोकसंख्येचे शीर्ष 10 देश दाखयात",
+      "maharashtraLanguages": "महाराष्ट्रांत खंयच्यो भासो उलयतात?",
+      "bhojpuriSpeakers": "भोजपुरी कितले लोक उलयतात?"
+    }
+  },
+  "loading": {
+    "title": "हेतूचें विश्र्लेशण आनी ClickHouse सोद चालू आसा ...",
+    "subtitle": "Llama 3.2 घटकां काडटा आनी पॅरामीटरयुक्त SQL चलोवता"
+  },
+  "meta": {
+    "domain": "क्षेत्र",
+    "domainPopulation": "जागतीक लोकसंख्या",
+    "domainLanguages": "भारतीय भासो",
+    "region": "वाठार",
+    "extractedEntity": "सोदिल्लो घटक",
+    "year": "वर्स"
+  },
+  "kpi": {
+    "totalCohortVolume": "एकूण गट प्रमाण",
+    "sumAcrossRows": "मेळिल्ल्या वळींची बेरीज",
+    "combinedPopulation": "एकत्रीत लोकसंख्या",
+    "combinedSpeakers": "एकत्रीत उलोवपी",
+    "totalSuffix": "एकूण {{value}}",
+    "topRankedLeader": "शीर्ष क्रमांक",
+    "mostPopulated": "सगळ्यांत चड लोकसंख्या",
+    "topLanguage": "मुखेल भास",
+    "cohortAverage": "गट सरासरी",
+    "meanPerRecord": "दर नोंदीची सरासरी",
+    "perEntrySuffix": "दर नोंदीक {{value}}",
+    "datasetEngine": "डेटासेट आनी इंजिन",
+    "clickhouseColumnar": "ClickHouse कॉलमनर",
+    "worldBank2025": "विश्व बँक 2025",
+    "census2011": "जनगणना 2011",
+    "recordsRetrieved_one": "{{count}} नोंद मेळ्ळी",
+    "recordsRetrieved_other": "{{count}} नोंदी मेळ्ळ्यो"
+  },
+  "hero": {
+    "badge": "थेट जुळणी",
+    "verifiedMetric": "पडताळिल्लो आंकडो",
+    "nationalPopulationTitle": "{{country}} — राष्ट्रीय लोकसंख्या",
+    "totalSpeakersTitle": "{{language}} — एकूण उलोवपी ({{area}})",
+    "worldBankSubtitle": "विश्व बँक लोकसंख्या डेटासेट ({{year}})",
+    "censusSubtitle": "भारताची जनगणना भाशिक डेटासेट ({{year}})"
+  },
+  "charts": {
+    "rankingBreakdown": "क्रमांक विभागणी",
+    "absoluteVolume": "प्रत्यक्ष प्रमाणाची तुळा",
+    "horizontalBar": "आडवो स्तंभ",
+    "columnBar": "उबो स्तंभ",
+    "proportionalDistribution": "प्रमाणशीर वांटप",
+    "shareWithinCohort": "मेळिल्ल्या गटांतलो वांटो (%)",
+    "topCountriesTitle": "लोकसंख्ये प्रमाणे शीर्ष {{count}} देश",
+    "topLanguagesTitle": "शीर्ष {{count}} भासो — {{area}}",
+    "worldBankSubtitle": "विश्व बँक 2025 अंदाज (सार्वभौम राष्ट्रां)",
+    "censusSubtitle": "भारतीय जनगणना 2011 मायभास उलोवपी मेजणी",
+    "populationLabel": "लोकसंख्या",
+    "speakersLabel": "उलोवपी"
+  },
+  "table": {
+    "detailedRecords": "तपशीलवार नोंदी",
+    "filterPlaceholder": "वळी गाळात...",
+    "exportCsv": "CSV",
+    "rowCount": "{{total}} पैकी {{filtered}}",
+    "headers": {
+      "rank": "क्रमांक",
+      "country": "देश",
+      "population2025": "लोकसंख्या (2025)",
+      "language": "भास / मायभास",
+      "speakers2011": "उलोवपी संख्या (2011)",
+      "cohortShare": "गट वांटो"
+    }
+  },
+  "messages": {
+    "noRecords": "त्या घटका खातीर ClickHouse त जुळपी नोंदी मेळ्ळ्यो नात.",
+    "requestFailed": "विनंती अपेशी जाली.",
+    "serverUnreachable": "FastAPI सर्वरा कडेन संपर्क जावंक शकलो ना.",
+    "unknownTopic": "हांव तुमकां देशांची लोकसंख्या आनी भारतीय भासांच्या आंकड्यांचो सोद घेवपाक मदत करूं शकता. खंयच्याय देशा, लोकसंख्या क्रमांक, भारतीय भास वा राज्या विशीं विचारपाचो यत्न करात.",
+    "emptyQuestion": "कृपा करून एक प्रस्न बरयात",
+    "limitRange": "कृपा करून 1 ते 50 निकाला मदीं विनंती करात",
+    "clarifyCountries": "तुमकां सगळ्यांत चड लोकसंख्येचे देश, सगळ्यांत उण्या लोकसंख्येचे देश, काय एका विशिष्ट देशाची लोकसंख्या पळोवपाची आसा?",
+    "clarifyLanguages": "तुमकां भारतांत सगळ्यांत चड उलोवपी भासो काय एका विशिष्ट राज्यांत उलोवपी भासो पळोवपाच्यो आसात?"
+  },
+  "entities": {
+    "languages": {
+      "HINDI": "हिन्दी",
+      "BENGALI": "बंगाली",
+      "MARATHI": "मराठी",
+      "TELUGU": "तेलुगु",
+      "TAMIL": "तमिल",
+      "GUJARATI": "गुजराती",
+      "URDU": "उर्दू",
+      "KANNADA": "कन्नड़",
+      "ODIA": "ओड़िया",
+      "MALAYALAM": "मलयालम",
+      "PUNJABI": "पंजाबी",
+      "ASSAMESE": "असमिया",
+      "MAITHILI": "मैथिली",
+      "SANTALI": "संताली",
+      "KASHMIRI": "कश्मीरी",
+      "NEPALI": "नेपाली",
+      "SINDHI": "सिंधी",
+      "KONKANI": "कोंकणी",
+      "DOGRI": "डोगरी",
+      "MANIPURI": "मणिपुरी",
+      "BODO": "बोडो",
+      "SANSKRIT": "संस्कृत",
+      "BHOJPURI": "भोजपुरी"
+    },
+    "areas": {
+      "INDIA": "भारत",
+      "MAHARASHTRA": "महाराष्ट्र",
+      "UTTAR PRADESH": "उत्तर प्रदेश",
+      "BIHAR": "बिहार",
+      "WEST BENGAL": "पश्चिम बंगाल",
+      "TAMIL NADU": "तमिलनाडु",
+      "KARNATAKA": "कर्नाटक",
+      "GUJARAT": "गुजरात",
+      "RAJASTHAN": "राजस्थान",
+      "ANDHRA PRADESH": "आंध्र प्रदेश",
+      "MADHYA PRADESH": "मध्य प्रदेश",
+      "KERALA": "केरल",
+      "ODISHA": "ओडिशा",
+      "ASSAM": "असम",
+      "PUNJAB": "पंजाब",
+      "DELHI": "दिल्ली"
+    },
+    "countries": {
+      "INDIA": "भारत",
+      "CHINA": "चीन",
+      "UNITED STATES": "संयुक्त राज्य अमेरिका",
+      "INDONESIA": "इंडोनेशिया",
+      "PAKISTAN": "पाकिस्तान",
+      "NIGERIA": "नाइजीरिया",
+      "BRAZIL": "ब्राज़ील",
+      "BANGLADESH": "बांग्लादेश",
+      "RUSSIAN FEDERATION": "रूस",
+      "RUSSIA": "रूस",
+      "MEXICO": "मेक्सिको",
+      "JAPAN": "जापान",
+      "ETHIOPIA": "इथियोपिया",
+      "PHILIPPINES": "फिलीपींस",
+      "EGYPT": "मिस्र",
+      "VIETNAM": "वियतनाम"
+    }
+  }
+}

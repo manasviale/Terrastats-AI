@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TerraStats AI — Population & Language Intelligence</title>
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Noto+Sans+Gurmukhi:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Noto+Sans+Meetei+Mayek:wght@400;500;600;700&family=Noto+Sans+Ol+Chiki:wght@400;500;600;700&family=Noto+Sans+Oriya:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"
+    integrity="sha384-vsrfeLOOY6KuIYKDlmVH5UiBmgIdB1oEf7p01YgWHuqmOHfZr374+odEv96n9tNC"
+    crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"
+    integrity="sha384-hJnF5AwidE18GSWTAGHv3ByzzvfNZ1Tcx5y1UUV3WkauuMCEzBJBMSwSt/PUPXnM"
+    crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/i18next@23.16.8/i18next.min.js"
+    integrity="sha384-ZB4j+Y4rqTlON+loxr/YKq9WV8qBuZOqKukqmQVgcZ0GFy93B7TMCSezcrRkfJF5"
+    crossorigin="anonymous"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: [
+              'Inter',
+              'Noto Sans Devanagari',
+              'Noto Sans Bengali',
+              'Noto Sans Gujarati',
+              'Noto Sans Gurmukhi',
+              'Noto Sans Kannada',
+              'Noto Sans Malayalam',
+              'Noto Sans Oriya',
+              'Noto Sans Tamil',
+              'Noto Sans Telugu',
+              'Noto Sans Ol Chiki',
+              'Noto Sans Meetei Mayek',
+              'Noto Naskh Arabic',
+              'system-ui',
+              'sans-serif',
+            ],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background-color: #060913;
+      background-image:
+        radial-gradient(at 0% 0%, rgba(6, 182, 212, 0.12) 0px, transparent 50%),
+        radial-gradient(at 100% 0%, rgba(99, 102, 241, 0.12) 0px, transparent 50%);
+    }
+
+    .glass-card {
+      background: rgba(15, 23, 42, 0.68);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(51, 65, 85, 0.65);
+    }
+
+    .glass-card:hover {
+      border-color: rgba(34, 211, 238, 0.35);
+    }
+
+    :focus-visible {
+      outline: 2px solid #22d3ee;
+      outline-offset: 2px;
+    }
+
+    [dir="rtl"] .search-icon {
+      left: auto;
+      right: 1rem;
+    }
+
+    [dir="rtl"] #question-input {
+      padding-left: 1rem;
+      padding-right: 2.75rem;
+    }
+
+    [dir="rtl"] .filter-icon {
+      left: auto;
+      right: 0.75rem;
+    }
+
+    [dir="rtl"] #table-search {
+      padding-left: 0.75rem;
+      padding-right: 2rem;
+    }
+
+    [dir="rtl"] table {
+      text-align: right;
+    }
+
+    [dir="rtl"] .font-mono {
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+
+    @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+      html.has-custom-cursor,
+      html.has-custom-cursor * {
+        cursor: none !important;
+      }
+    }
+
+    .custom-cursor-dot,
+    .custom-cursor-ring {
+      position: fixed;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+      border-radius: 9999px;
+      opacity: 0;
+      z-index: 9999;
+      will-change: transform, opacity;
+      transition: opacity 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .custom-cursor-dot {
+      width: 8px;
+      height: 8px;
+      background-color: #67e8f9;
+      box-shadow: 0 0 0 1.5px rgba(6, 9, 19, 0.75), 0 0 12px rgba(34, 211, 238, 0.55);
+    }
+
+    .custom-cursor-dot.is-pressed {
+      background-color: #a5f3fc;
+    }
+
+    .custom-cursor-ring {
+      width: 32px;
+      height: 32px;
+      border: 1.5px solid rgba(34, 211, 238, 0.75);
+      background-color: rgba(34, 211, 238, 0.05);
+      box-shadow: 0 0 0 1px rgba(6, 9, 19, 0.45);
+    }
+
+    .custom-cursor-ring.is-hovering {
+      border-color: rgba(129, 140, 248, 0.9);
+      background-color: rgba(34, 211, 238, 0.12);
+    }
+
+    .custom-cursor-ring.is-pressed {
+      border-color: rgba(103, 232, 249, 0.95);
+      background-color: rgba(34, 211, 238, 0.18);
+    }
+
+    @media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+      .custom-cursor-dot,
+      .custom-cursor-ring {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body class="text-slate-100 min-h-screen font-sans antialiased selection:bg-cyan-500/30 selection:text-cyan-200">
+  <!-- Top Navigation Bar -->
+  <nav class="sticky top-0 z-30 border-b border-slate-800/80 bg-slate-950/80 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <div
+          class="w-9 h-9 rounded-xl bg-gradient-to-br from-cyan-400 to-indigo-500 flex items-center justify-center shadow-lg shadow-cyan-500/20">
+          <i data-lucide="globe" class="w-5 h-5 text-slate-950"></i>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="font-bold text-base tracking-tight text-white" data-i18n="app.brand">TerraStats AI</span>
+
+          </div>
+          <p class="text-xs text-slate-400 hidden sm:block" data-i18n="app.subtitle">Population & Language Intelligence Platform</p>
+        </div>
+      </div>
+
+      <!-- Quick Dataset Tabs & Language Selector -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <div class="hidden md:flex items-center bg-slate-900/90 p-1 rounded-lg border border-slate-800">
+          <button id="quick-lang-btn" type="button"
+            class="px-3 py-1.5 rounded-md text-xs font-medium transition flex items-center gap-1.5 bg-slate-800 text-cyan-300">
+            <i data-lucide="languages" class="w-3.5 h-3.5"></i>
+            <span data-i18n="nav.indiaLanguages">India Languages</span>
+          </button>
+          <button id="quick-pop-btn" type="button"
+            class="px-3 py-1.5 rounded-md text-xs font-medium transition flex items-center gap-1.5 text-slate-400 hover:text-white">
+            <i data-lucide="globe" class="w-3.5 h-3.5"></i>
+            <span data-i18n="nav.worldPopulation">World Population</span>
+          </button>
+        </div>
+
+        <div
+          class="inline-flex items-center gap-1.5 bg-slate-900/90 px-2.5 py-1.5 rounded-lg border border-slate-800 hover:border-cyan-500/40 transition">
+          <i data-lucide="globe" class="w-3.5 h-3.5 text-cyan-400 shrink-0" aria-hidden="true"></i>
+          <label for="language-select" class="sr-only" data-i18n="nav.selectLanguage">Select language</label>
+          <select id="language-select" data-i18n-aria-label="nav.selectLanguage" aria-label="Select language"
+            class="bg-transparent text-xs font-medium text-slate-200 focus:outline-none cursor-pointer pr-1 max-w-[160px]">
+            <option value="en" class="bg-slate-900 text-slate-200">English</option>
+            <option value="as" class="bg-slate-900 text-slate-200">অসমীয়া (Assamese)</option>
+            <option value="bn" class="bg-slate-900 text-slate-200">বাংলা (Bengali)</option>
+            <option value="brx" class="bg-slate-900 text-slate-200">बर' (Bodo)</option>
+            <option value="doi" class="bg-slate-900 text-slate-200">डोगरी (Dogri)</option>
+            <option value="gom" class="bg-slate-900 text-slate-200">कोंकणी (Konkani)</option>
+            <option value="gu" class="bg-slate-900 text-slate-200">ગુજરાતી (Gujarati)</option>
+            <option value="hi" class="bg-slate-900 text-slate-200">हिन्दी (Hindi)</option>
+            <option value="kn" class="bg-slate-900 text-slate-200">ಕನ್ನಡ (Kannada)</option>
+            <option value="ks" class="bg-slate-900 text-slate-200">کٲشُر (Kashmiri)</option>
+            <option value="mai" class="bg-slate-900 text-slate-200">मैथिली (Maithili)</option>
+            <option value="ml" class="bg-slate-900 text-slate-200">മലയാളം (Malayalam)</option>
+            <option value="mni" class="bg-slate-900 text-slate-200">ꯃꯩꯇꯩꯂꯣꯟ (Manipuri)</option>
+            <option value="mr" class="bg-slate-900 text-slate-200">मराठी (Marathi)</option>
+            <option value="ne" class="bg-slate-900 text-slate-200">नेपाली (Nepali)</option>
+            <option value="or" class="bg-slate-900 text-slate-200">ଓଡ଼ିଆ (Odia)</option>
+            <option value="pa" class="bg-slate-900 text-slate-200">ਪੰਜਾਬੀ (Punjabi)</option>
+            <option value="sa" class="bg-slate-900 text-slate-200">संस्कृतम् (Sanskrit)</option>
+            <option value="sat" class="bg-slate-900 text-slate-200">ᱥᱟᱱᱛᱟᱲᱤ (Santali)</option>
+            <option value="sd" class="bg-slate-900 text-slate-200">سنڌي (Sindhi)</option>
+            <option value="ta" class="bg-slate-900 text-slate-200">தமிழ் (Tamil)</option>
+            <option value="te" class="bg-slate-900 text-slate-200">తెలుగు (Telugu)</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+    <!-- AI Command Bar -->
+    <section class="glass-card rounded-2xl p-5 sm:p-6 shadow-xl">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-2 mb-3">
+        <div class="flex items-center gap-2 text-xs font-medium text-cyan-300">
+
+        </div>
+        <div id="history-bar" class="hidden flex items-center gap-1.5 overflow-x-auto text-xs">
+          <span class="text-slate-500 shrink-0" data-i18n="search.recent">Recent:</span>
+          <div id="history-chips" class="flex items-center gap-1.5"></div>
+        </div>
+      </div>
+
+      <form id="query-form" class="flex flex-col sm:flex-row gap-3">
+        <div class="relative flex-1">
+          <i data-lucide="search" aria-hidden="true"
+            class="search-icon w-4 h-4 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+          <label for="question-input" class="sr-only" data-i18n="search.placeholder">Ask a question</label>
+          <input id="question-input" type="text"
+            data-i18n-placeholder="search.placeholder"
+            placeholder="e.g., Show the top 8 languages in India, Population of India, or Languages spoken in Maharashtra..."
+            class="w-full bg-slate-950/90 border border-slate-700/80 rounded-xl pl-11 pr-4 py-3.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyan-400 focus:ring-2 focus:ring-cyan-400/20 transition"
+            required />
+        </div>
+        <button id="submit-btn" type="submit"
+          class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-cyan-400 to-indigo-500 hover:from-cyan-300 hover:to-indigo-400 disabled:opacity-50 text-slate-950 font-semibold text-sm shadow-lg shadow-cyan-500/20 transition flex items-center justify-center gap-2 cursor-pointer shrink-0">
+          <i data-lucide="send" class="w-4 h-4"></i>
+          <span data-i18n="search.runQuery">Run Query</span>
+        </button>
+      </form>
+
+      <!-- Sample Prompt Chips -->
+      <div class="mt-4 flex flex-wrap items-center gap-2">
+        <span class="text-xs text-slate-500 mr-1" data-i18n="search.suggestedLabel">Suggested queries:</span>
+        <button type="button" data-query="Show the top 7 languages by speakers" data-i18n="search.samples.topLanguages"
+          class="sample-btn text-xs px-3 py-1.5 rounded-lg bg-slate-900/90 hover:bg-slate-800 text-slate-300 hover:text-cyan-300 border border-slate-800 hover:border-cyan-500/40 transition">
+          Show the top 7 languages by speakers
+        </button>
+        <button type="button" data-query="Show the population of India" data-i18n="search.samples.indiaPopulation"
+          class="sample-btn text-xs px-3 py-1.5 rounded-lg bg-slate-900/90 hover:bg-slate-800 text-slate-300 hover:text-cyan-300 border border-slate-800 hover:border-cyan-500/40 transition">
+          Show the population of India
+        </button>
+        <button type="button" data-query="Show the top 10 most populated countries" data-i18n="search.samples.topCountries"
+          class="sample-btn text-xs px-3 py-1.5 rounded-lg bg-slate-900/90 hover:bg-slate-800 text-slate-300 hover:text-cyan-300 border border-slate-800 hover:border-cyan-500/40 transition">
+          Show the top 10 most populated countries
+        </button>
+        <button type="button" data-query="What languages are spoken in Maharashtra?" data-i18n="search.samples.maharashtraLanguages"
+          class="sample-btn text-xs px-3 py-1.5 rounded-lg bg-slate-900/90 hover:bg-slate-800 text-slate-300 hover:text-cyan-300 border border-slate-800 hover:border-cyan-500/40 transition">
+          What languages are spoken in Maharashtra?
+        </button>
+        <button type="button" data-query="How many people speak Bhojpuri?" data-i18n="search.samples.bhojpuriSpeakers"
+          class="sample-btn text-xs px-3 py-1.5 rounded-lg bg-slate-900/90 hover:bg-slate-800 text-slate-300 hover:text-cyan-300 border border-slate-800 hover:border-cyan-500/40 transition">
+          How many people speak Bhojpuri?
+        </button>
+      </div>
+    </section>
+
+    <!-- Loading Skeleton -->
+    <div id="loading-box" class="hidden glass-card rounded-2xl p-8 text-center">
+      <div
+        class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-cyan-500/10 border border-cyan-500/30 mb-3">
+        <div class="w-6 h-6 border-2 border-cyan-400 border-t-transparent rounded-full animate-spin"></div>
+      </div>
+      <p class="text-sm font-medium text-white" data-i18n="loading.title">Analyzing intent &amp; querying ClickHouse ...</p>
+      <p class="text-xs text-slate-400 mt-1" data-i18n="loading.subtitle">Llama 3.2 is extracting entities and executing parameterized SQL</p>
+    </div>
+
+    <!-- Error / Notice Banner -->
+    <div id="message-box" role="status" aria-live="polite" class="hidden rounded-2xl p-4 border text-sm flex items-center gap-3"></div>
+
+    <!-- Main Analytics Workspace -->
+    <section id="results-section" aria-live="polite" class="hidden space-y-6">
+      <!-- Context Breadcrumb & Metadata -->
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div id="meta-bar" class="flex flex-wrap items-center gap-2 text-xs"></div>
+
+      </div>
+
+      <!-- 4-Card KPI Summary Strip -->
+      <div id="kpi-strip" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="glass-card rounded-xl p-4 transition">
+          <div class="flex items-center justify-between text-slate-400 text-xs">
+            <span id="kpi-1-label" data-i18n="kpi.totalCohortVolume">Total Cohort Volume</span>
+            <i data-lucide="sigma" class="w-4 h-4 text-cyan-400"></i>
+          </div>
+          <p id="kpi-1-value" class="text-2xl font-extrabold text-white mt-2 font-mono">—</p>
+          <p id="kpi-1-sub" class="text-[11px] text-slate-400 mt-1" data-i18n="kpi.sumAcrossRows">Sum across returned rows</p>
+        </div>
+
+        <div class="glass-card rounded-xl p-4 transition">
+          <div class="flex items-center justify-between text-slate-400 text-xs">
+            <span id="kpi-2-label" data-i18n="kpi.topRankedLeader">Top Ranked Leader</span>
+            <i data-lucide="trophy" class="w-4 h-4 text-amber-400"></i>
+          </div>
+          <p id="kpi-2-value" class="text-2xl font-extrabold text-white mt-2 truncate">—</p>
+          <p id="kpi-2-sub" class="text-[11px] text-cyan-300 mt-1 font-mono">—</p>
+        </div>
+
+        <div class="glass-card rounded-xl p-4 transition">
+          <div class="flex items-center justify-between text-slate-400 text-xs">
+            <span id="kpi-3-label" data-i18n="kpi.cohortAverage">Cohort Average</span>
+            <i data-lucide="trending-up" class="w-4 h-4 text-indigo-400"></i>
+          </div>
+          <p id="kpi-3-value" class="text-2xl font-extrabold text-white mt-2 font-mono">—</p>
+          <p id="kpi-3-sub" class="text-[11px] text-slate-400 mt-1" data-i18n="kpi.meanPerRecord">Mean per record</p>
+        </div>
+
+        <div class="glass-card rounded-xl p-4 transition">
+          <div class="flex items-center justify-between text-slate-400 text-xs">
+            <span data-i18n="kpi.datasetEngine">Dataset &amp; Engine</span>
+            <i data-lucide="database" class="w-4 h-4 text-emerald-400"></i>
+          </div>
+          <p id="kpi-4-value" class="text-2xl font-extrabold text-white mt-2">—</p>
+          <p id="kpi-4-sub" class="text-[11px] text-slate-400 mt-1" data-i18n="kpi.clickhouseColumnar">ClickHouse Columnar</p>
+        </div>
+      </div>
+
+      <!-- Single-Entity Hero Spotlight (Shown when 1 row is returned) -->
+      <div id="hero-kpi-card"
+        class="hidden glass-card rounded-2xl p-6 sm:p-8 border-cyan-500/40 bg-gradient-to-r from-slate-900/90 via-slate-900/70 to-indigo-950/40">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div>
+            <span id="hero-badge" data-i18n="hero.badge"
+              class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-semibold bg-cyan-500/15 text-cyan-300 border border-cyan-500/30">
+              Direct Entity Match
+            </span>
+            <h2 id="hero-title" class="text-2xl sm:text-3xl font-bold text-white mt-3">—</h2>
+            <p id="hero-subtitle" class="text-sm text-slate-400 mt-1">—</p>
+          </div>
+          <div class="md:text-right">
+            <p class="text-xs uppercase tracking-wider text-slate-400" data-i18n="hero.verifiedMetric">Verified Metric</p>
+            <p id="hero-metric"
+              class="text-4xl sm:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 to-indigo-300 font-mono mt-1">
+              —
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dual Visualization Grid (Shown when > 1 row is returned) -->
+      <div id="charts-grid" class="hidden grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Primary Bar Graph Card -->
+        <div class="lg:col-span-7 glass-card rounded-2xl p-5 sm:p-6 flex flex-col">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+            <div>
+              <h2 id="bar-chart-title" class="text-sm font-semibold text-white" data-i18n="charts.rankingBreakdown">Ranking Breakdown</h2>
+              <p id="bar-chart-subtitle" class="text-xs text-slate-400" data-i18n="charts.absoluteVolume">Absolute volume comparison</p>
+            </div>
+            <!-- Interactive Chart Orientation Switcher -->
+            <div class="inline-flex items-center bg-slate-950/90 p-1 rounded-lg border border-slate-800 text-xs">
+              <button id="btn-horizontal" type="button" data-i18n="charts.horizontalBar"
+                class="px-2.5 py-1 rounded-md font-medium bg-cyan-500/20 text-cyan-300 transition">
+                Horizontal Bar
+              </button>
+              <button id="btn-vertical" type="button" data-i18n="charts.columnBar"
+                class="px-2.5 py-1 rounded-md font-medium text-slate-400 hover:text-white transition">
+                Column Bar
+              </button>
+            </div>
+          </div>
+          <div class="relative h-80 w-full flex-1">
+            <canvas id="bar-chart"></canvas>
+          </div>
+        </div>
+
+        <!-- Secondary Share Doughnut Card -->
+        <div class="lg:col-span-5 glass-card rounded-2xl p-5 sm:p-6 flex flex-col">
+          <div class="mb-4">
+            <h2 id="doughnut-chart-title" class="text-sm font-semibold text-white" data-i18n="charts.proportionalDistribution">Proportional Distribution</h2>
+            <p class="text-xs text-slate-400" data-i18n="charts.shareWithinCohort">Share within returned cohort (%)</p>
+          </div>
+          <div class="relative h-80 w-full flex-1 flex items-center justify-center">
+            <canvas id="doughnut-chart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Structured Data Table -->
+      <div class="glass-card rounded-2xl overflow-hidden">
+        <div
+          class="px-5 py-4 border-b border-slate-800/80 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="table-2" class="w-4 h-4 text-cyan-400"></i>
+            <h3 class="text-sm font-semibold text-white" data-i18n="table.detailedRecords">Detailed Records</h3>
+            <span id="row-count" class="text-xs px-2 py-0.5 rounded-full bg-slate-800 text-slate-300 font-mono"></span>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <div class="relative">
+              <i data-lucide="filter" class="filter-icon w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
+              <input id="table-search" type="text" data-i18n-placeholder="table.filterPlaceholder" placeholder="Filter rows..."
+                class="bg-slate-950/90 border border-slate-800 rounded-lg pl-8 pr-3 py-1.5 text-xs text-slate-200 placeholder-slate-500 focus:outline-none focus:border-cyan-400" />
+            </div>
+            <button id="export-csv-btn" type="button" aria-label="Export CSV"
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-medium text-slate-200 border border-slate-700 transition cursor-pointer">
+              <i data-lucide="download" class="w-3.5 h-3.5"></i>
+              <span data-i18n="table.exportCsv">CSV</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-sm">
+            <thead id="table-head"
+              class="bg-slate-950/70 text-[11px] uppercase tracking-wider text-slate-400 border-b border-slate-800/80">
+            </thead>
+            <tbody id="table-body" class="divide-y divide-slate-800/50"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="custom-cursor-ring" class="custom-cursor-ring" aria-hidden="true"></div>
+  <div id="custom-cursor-dot" class="custom-cursor-dot" aria-hidden="true"></div>
+
+  <script src="/static/i18n/i18n.js?v=4"></script>
+  <script src="/static/app.js?v=5"></script>
+  <script src="/static/cursor.js?v=1"></script>
+</body>
+
+</html>
